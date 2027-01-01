@@ -436,24 +436,38 @@ def save_unified_sqlite(
                 (wid, occ["question_id"], occ["option_label"], occ["surface_text"], 1 if occ["is_phrase_token"] else 0),
             )
 
-    # Populate Track B analyses re-linked to this DB's senses(id) via (answer_lemma, matched_synset_id)
+    # Populate Track B analyses re-linked to this DB's senses(id) via (answer_lemma, matched_synset_id).
+    # Wiktionary senses have no synset_id, so those fall back to matched_sense_id, accepted only when
+    # the row still belongs to the same word and part of speech.
     for q in questions:
         qa = q.get("analysis")
         if not qa:
             continue
         resolved_sense_id = None
+        hit = None
         if qa.get("matched_synset_id") is not None and qa.get("answer_lemma"):
             hit = cur.execute(
                 """
-                SELECT s.id
+                SELECT s.id, s.definition
                 FROM senses s JOIN words w ON w.id = s.word_id
                 WHERE w.word = ? AND s.synset_id = ?
                 LIMIT 1
                 """,
                 (qa["answer_lemma"].lower(), qa["matched_synset_id"]),
             ).fetchone()
-            if hit:
-                resolved_sense_id = hit[0]
+        elif qa.get("matched_sense_id") is not None and qa.get("answer_lemma"):
+            hit = cur.execute(
+                """
+                SELECT s.id, s.definition
+                FROM senses s JOIN words w ON w.id = s.word_id
+                WHERE s.id = ? AND w.word = ? AND s.synset_id IS NULL AND substr(s.pos, 1, 1) = ?
+                """,
+                (qa["matched_sense_id"], qa["answer_lemma"].lower(), (qa.get("pos_in_context") or "")[:1]),
+            ).fetchone()
+        if hit:
+            resolved_sense_id, qa["matched_definition"] = hit
+        elif qa.get("matched_sense_id") is not None:
+            print(f"WARNING: {q['id']}: matched sense for '{qa.get('answer_lemma')}' not found; re-align this question")
         cur.execute(
             """
             INSERT OR REPLACE INTO question_analyses VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
@@ -633,21 +647,13 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
         if qa:
             syn = qa.get("matched_synset_id")
             related_qids = [rq for rq in qids_by_synset.get(syn, []) if rq != q["id"]] if syn is not None else []
-            # Resolve matched definition text directly from words_map so UI can show it immediately
-            matched_def = None
-            lem = (qa.get("answer_lemma") or "").strip().lower()
-            if syn is not None and lem in words_map:
-                for cs in words_map[lem]["senses"]:
-                    if cs.get("synset_id") == syn:
-                        matched_def = cs["def"]
-                        break
             q_copy["analysis"] = {
                 "answer": qa["predicted_answer"],
                 "confidence": qa["confidence"],
                 "needs_review": qa["needs_human_review"],
                 "answer_lemma": qa["answer_lemma"],
                 "matched_synset_id": syn,
-                "matched_def": matched_def,
+                "matched_def": qa.get("matched_definition"),  # set by save_unified_sqlite
                 "fallback_note": qa.get("fallback_usage_note"),
                 "pos": qa.get("pos_in_context"),
                 "collocation": qa.get("collocation_in_stem"),

@@ -127,7 +127,7 @@
 
   function renderHeader() {
     const meta = state.data.meta;
-    els.metaScope.textContent = `${meta.scope} · 點選任一單字查看歷屆考題與語境`;
+    els.metaScope.textContent = `${meta.scope} · 註：L1–L6 為《高中英文參考詞彙表》分級`;
     els.countRoot.textContent = meta.root_count;
     els.countPrefix.textContent = meta.prefix_count;
     els.countSuffix.textContent = meta.suffix_count;
@@ -299,19 +299,18 @@
     // Practice vs Study mode toggle
     if (state.data.meta.analyzed_count > 0) {
       parts.push(
-        `<button class="filter-chip ${state.showAllAnswers ? "active" : ""}" data-action="toggle-answers" title="切換考題卡片預設顯示或隱藏解答">${
-          state.showAllAnswers ? "📖 解析模式（預設展開解答）" : "✏️ 刷題模式（點擊再看解答）"
+        `<button class="filter-chip ${state.showAllAnswers ? "active" : ""}" data-action="toggle-answers" title="切換考題卡片預設顯示或隱藏推導答案（非官方）">${
+          state.showAllAnswers ? "📖 解析模式（預設展開推導答案）" : "✏️ 刷題模式（點擊再看推導答案）"
         }</button>`
       );
     }
 
     if (state.activeTab === "words") {
-      parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">難度：</span>`);
+      parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">高中英文參考詞彙表分級：</span>`);
       const lvls = [
         ["ALL", "全部"],
-        ["GRAD", "超綱 (Beyond 6K)"],
-        ["L56", "大考 L5–6"],
-        ["L14", "大考 L1–4"],
+        ["L14", "L1–L4"],
+        ["L56", "L5–L6"],
       ];
       for (const [val, lbl] of lvls) {
         parts.push(
@@ -320,7 +319,7 @@
       }
       if (state.data.meta.analyzed_count > 0) {
         parts.push(
-          `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看歷屆正解字</button>`
+          `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看推導答案字（非官方）</button>`
         );
       }
     }
@@ -414,12 +413,10 @@
     const examCnt = wObj.occurrences.length;
     const badges = [];
     if (wObj.is_exam_answer) {
-      badges.push(`<span class="pill-badge pill-ans" title="曾為歷屆考題正解">★</span>`);
+      badges.push(`<span class="pill-badge pill-ans" title="曾為歷屆考題推導答案（非官方）">★</span>`);
     }
     if (examCnt > 1) {
       badges.push(`<span class="pill-badge">×${examCnt}</span>`);
-    } else if (wObj.ceec_level === null) {
-      badges.push(`<span class="pill-badge pill-grad">6K+</span>`);
     }
     return `<button class="word-pill ${isSel ? "selected" : ""}" data-word="${esc(w)}">${esc(w)}${badges.join("")}</button>`;
   }
@@ -512,7 +509,6 @@
       .filter((wObj) => {
         if (!wordMatchesExam(wObj)) return false;
         if (state.answerOnly && !wObj.is_exam_answer) return false;
-        if (state.levelFilter === "GRAD" && wObj.ceec_level !== null) return false;
         if (state.levelFilter === "L56" && ![5, 6].includes(wObj.ceec_level)) return false;
         if (state.levelFilter === "L14" && ![1, 2, 3, 4].includes(wObj.ceec_level)) return false;
         if (!wordMatchesQuery(wObj, q)) {
@@ -542,15 +538,15 @@
       ];
       const topDef = wObj.senses[0]?.def || "";
       const lvlTag = wObj.ceec_level
-        ? `<span class="meta-tag ceec">L${wObj.ceec_level}</span>`
-        : `<span class="meta-tag grad">Beyond 6K</span>`;
+        ? `<span class="meta-tag ceec" title="高中英文參考詞彙表第 ${wObj.ceec_level} 級">L${wObj.ceec_level}</span>`
+        : "";
       const examTags = [...new Set(wObj.occurrences.map((o) => formatCompactExamTag(o.exam_id)))].join(" · ");
 
       return `
         <tr class="${state.selectedWord === wObj.word ? "row-highlight" : ""}">
           <td style="white-space:nowrap">
             <button class="word-row-btn" data-word="${esc(wObj.word)}">${esc(wObj.word)}</button>
-            <div style="margin-top:3px">${lvlTag} <span class="morph-origin" style="display:inline;margin-left:4px">${esc(examTags)}</span></div>
+            <div style="margin-top:3px">${lvlTag}<span class="morph-origin" style="display:inline;${lvlTag ? "margin-left:5px" : ""}">${esc(examTags)}</span></div>
           </td>
           <td>
             <div class="mini-morphs">${morphTags.length ? morphTags.join("") : '<span class="mini-tag neutral">simplex</span>'}</div>
@@ -564,7 +560,7 @@
       <table class="morpheme-table words-table">
         <thead>
           <tr>
-            <th>單字 / 難度</th>
+            <th>單字 / 高中詞彙分級 (L1–L6)</th>
             <th>構詞拆解</th>
             <th class="col-meaning">高頻核心定義</th>
           </tr>
@@ -601,8 +597,8 @@
       }
     }
     const lvlBadge = wObj.ceec_level
-      ? `<span class="meta-tag ceec">CEEC Level ${wObj.ceec_level}</span>`
-      : `<span class="meta-tag grad">Beyond CEEC 6K (研究所進階)</span>`;
+      ? `<span class="meta-tag ceec">高中英文參考詞彙表 L${wObj.ceec_level}</span>`
+      : "";
 
     // 2. Interactive Morphology Formula
     const formulaParts = [];
@@ -673,7 +669,7 @@
                   <div class="exam-opt-top">
                     <span class="exam-opt-label">(${esc(o.label)})</span>
                     <span>${esc(o.text)}</span>
-                    ${isAns ? '<span class="ans-check">✓ 正解</span>' : ""}
+                    ${isAns ? '<span class="ans-check">✓ 推導答案（非官方）</span>' : ""}
                   </div>
                   ${optNote ? `<span class="exam-opt-note">${esc(optNote)}</span>` : ""}
                 </div>
@@ -688,6 +684,15 @@
 
         const revealBtnHtml = qa
           ? `<button class="reveal-btn" data-reveal-qid="${esc(qObj.id)}">${isRevealed ? "隱藏解析" : "顯示解析"}</button>`
+          : "";
+
+        const reviewReason = !qa?.needs_review
+          ? ""
+          : qa.confidence !== "high"
+          ? "答案把握不足，請以官方解答為準"
+          : "字典庫無完全對應的義項";
+        const reviewBadgeHtml = reviewReason
+          ? `<span class="review-badge" title="${esc(reviewReason)}">⚠ 需複查</span>`
           : "";
 
         let analysisHtml = "";
@@ -710,11 +715,18 @@
           analysisHtml = `
             <div class="analysis-box">
               <div class="analysis-badges">
-                <span class="ans-badge">正解 (${esc(qa.answer)}) ${esc(qa.answer_lemma || "")}</span>
+                <span class="ans-badge">推導答案（非官方） (${esc(qa.answer)}) ${esc(qa.answer_lemma || "")}</span>
                 ${qa.pos ? `<span class="gram-pill">${esc(qa.pos)}</span>` : ""}
                 ${trapLabel ? `<span class="trap-badge">${esc(trapLabel)}</span>` : ""}
                 ${qa.collocation ? `<span class="colloc-badge">${esc(qa.collocation)}</span>` : ""}
               </div>
+              ${
+                reviewReason
+                  ? `<div class="review-box"><b>⚠ 需複查：</b>${esc(reviewReason)}${
+                      qa.matched_def && qa.fallback_note ? `。${esc(qa.fallback_note)}` : ""
+                    }</div>`
+                  : ""
+              }
               ${
                 qa.matched_def
                   ? `<div class="matched-sense-box"><b>本題命中定義：</b>${esc(qa.matched_def)}</div>`
@@ -732,6 +744,7 @@
             <div class="exam-card-head">
               <span class="exam-id-badge">${esc(formatExamLabel(qObj.exam_id))} · Q${String(qObj.number).padStart(2, "0")}</span>
               <div style="display:flex;align-items:center;gap:8px">
+                ${reviewBadgeHtml}
                 <span class="exam-surface-note">${surfaceHint}</span>
                 ${revealBtnHtml}
               </div>
@@ -833,10 +846,11 @@
           <h2 class="word-head">${esc(wObj.word)}</h2>
           ${wObj.ipa ? `<span class="word-ipa">/${esc(wObj.ipa)}/</span>` : ""}
         </div>
-        <div class="word-meta-badges">
-          ${lvlBadge}
-          ${gBadges.join("")}
-        </div>
+        ${
+          lvlBadge || gBadges.length
+            ? `<div class="word-meta-badges">${lvlBadge}${gBadges.join("")}</div>`
+            : ""
+        }
         ${formulaHtml}
       </div>
 

@@ -30,7 +30,7 @@
 - **字源與構詞關係**：`droher/etymology-db`（源自 Wiktionary）＋ `MorphyNet` ＋ `Open English WordNet 2026` 衍生關聯
 - **依頻率排序的英文定義、動詞 `vt`/`vi` 與形容詞位置（`attributive` / `predicate` / `immediately postnominal`）**：`Open English WordNet 2026`（`tagcount DESC, sensenum ASC`）
 - **名詞可數性（`n[C]` / `n[U]` / `n[S]` / `n[P]`）與現代例句**：`Kaikki.org` 標準英文版 ＋ 簡易英文版 Wiktionary（CC BY-SA）
-- **級別對照**：大考中心 108 課綱高中英文參考詞彙表（Level 1–6 / Beyond 6K）
+- **級別對照**：大考中心 108 課綱《高中英文參考詞彙表》（L1–L6 分級）
 
 ## 本地預覽與重新建置
 
