@@ -13,7 +13,7 @@ Enriches every vocabulary lemma using our offline Track A databases:
 
 Outputs:
   - data/processed/vocab_master.sqlite
-  - docs/data/vocab_data.json
+  - assets/vocab_data.json
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ from exam_bridge import lemmatize_option
 EXAM_DB = BASE_DIR / "data/processed/past_exams/exam_questions.sqlite"
 CEEC_JSON = BASE_DIR / "data/raw/ceec_108_6k.json"
 OUT_SQLITE = BASE_DIR / "data/processed/vocab_master.sqlite"
-OUT_SITE_JSON = BASE_DIR / "docs/data/vocab_data.json"
+OUT_SITE_JSON = BASE_DIR / "assets/vocab_data.json"
 
 STOP_WORDS = {
     "a", "an", "the", "it", "to", "of", "in", "on", "at", "by", "for",

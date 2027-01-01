@@ -92,11 +92,11 @@
 
   async function init() {
     try {
-      const resp = await fetch("./data/vocab_data.json");
+      const resp = await fetch("./assets/vocab_data.json");
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       state.data = await resp.json();
     } catch (err) {
-      els.listContainer.innerHTML = `<div class="empty-table">無法載入資料檔 (<code>./data/vocab_data.json</code>)。若在本地預覽，請啟動靜態伺服器（例如 <code>python3 -m http.server -d docs 8000</code>）。<br/><small>${esc(err.message)}</small></div>`;
+      els.listContainer.innerHTML = `<div class="empty-table">無法載入資料檔 (<code>./assets/vocab_data.json</code>)。若在本地預覽，請啟動靜態伺服器（例如 <code>python3 -m http.server 8000</code>）。<br/><small>${esc(err.message)}</small></div>`;
       return;
     }
 
