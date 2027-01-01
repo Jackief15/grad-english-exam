@@ -1,17 +1,31 @@
-/* NTU Graduate English Vocabulary — Morphology & Past Exam Explorer */
+/* Graduate English Vocabulary — Morphology & Past Exam Explorer */
 (function () {
   "use strict";
 
   const state = {
     data: null,
+    examLookup: {},
     morphemeLookup: { prefix: {}, root: {}, suffix: {} },
     activeTab: "root",          // "root" | "prefix" | "suffix" | "words"
     query: "",
     rootMultiOnly: true,        // Default to showing multi-word root families first
-    examFilter: "ALL",          // "ALL" or "NTU_111" .. "NTU_115"
+    schoolFilter: "ALL",        // "ALL" or exact school name
+    yearFilter: "ALL",          // "ALL" or numeric ROC year
     levelFilter: "ALL",         // "ALL" | "GRAD" | "L56" | "L14"
+    answerOnly: false,          // In All Words tab: show only past-exam correct-answer words
+    showAllAnswers: false,      // Practice mode (false) vs Study mode (true)
+    revealedQids: new Set(),    // Individual questions manually revealed in Practice mode
     selectedWord: null,
     highlightMorphemeKey: null,
+  };
+
+  const TRAP_LABELS = {
+    same_root_confusable: "同字根易混淆",
+    near_synonym: "近義詞辨析",
+    collocation_idiom: "搭配詞 / 片語",
+    look_alike_spelling: "形近字辨析",
+    grammar_pos: "文法 / 詞性",
+    context_logic: "語境邏輯",
   };
 
   const els = {
@@ -42,9 +56,38 @@
     return esc(stem).replace(/_{3,}/g, '<span class="exam-blank">_____</span>');
   }
 
+  const SCHOOL_SHORT_MAP = {
+    "國立臺灣大學": "臺大",
+    "國立台灣大學": "臺大",
+    "國立政治大學": "政大",
+    "國立清華大學": "清大",
+    "國立陽明交通大學": "陽明交大",
+    "國立交通大學": "交大",
+    "國立成功大學": "成大",
+    "國立中央大學": "中央",
+    "國立中山大學": "中山",
+    "國立中興大學": "中興",
+    "國立中正大學": "中正",
+    "國立臺灣師範大學": "臺師大",
+  };
+
+  function shortSchoolName(school) {
+    if (!school) return "";
+    return SCHOOL_SHORT_MAP[school] || school.replace(/^國立/, "").replace(/大學$/, "");
+  }
+
   function formatExamLabel(examId) {
-    const m = examId.match(/^NTU_(\d+)$/);
-    return m ? `臺大 ${m[1]} 英文(B)` : examId;
+    const ex = state.examLookup[examId];
+    if (!ex) return examId;
+    const sc = shortSchoolName(ex.school);
+    const subj = ex.subject ? ` ${ex.subject}` : "";
+    return `${sc} ${ex.year_roc}${subj}`.trim();
+  }
+
+  function formatCompactExamTag(examId) {
+    const ex = state.examLookup[examId];
+    if (!ex) return examId;
+    return `${shortSchoolName(ex.school)}${ex.year_roc}`;
   }
 
   async function init() {
@@ -57,7 +100,10 @@
       return;
     }
 
-    // Build quick morpheme lookup
+    // Build quick exam and morpheme lookups
+    for (const ex of state.data.exams) {
+      state.examLookup[ex.id] = ex;
+    }
     for (const kind of ["prefix", "root", "suffix"]) {
       for (const m of state.data.morphemes[kind]) {
         state.morphemeLookup[kind][m.key] = m;
@@ -81,14 +127,14 @@
 
   function renderHeader() {
     const meta = state.data.meta;
-    els.metaScope.textContent = `${meta.scope} · 點選任一單字查看臺大歷屆考題與語境`;
+    els.metaScope.textContent = `${meta.scope} · 點選任一單字查看歷屆考題與語境`;
     els.countRoot.textContent = meta.root_count;
     els.countPrefix.textContent = meta.prefix_count;
     els.countSuffix.textContent = meta.suffix_count;
     els.countWords.textContent = meta.word_count;
 
     els.statsStrip.innerHTML = [
-      `<span class="stat-pill">試卷 <strong>${meta.exam_count}</strong> 年</span>`,
+      `<span class="stat-pill">試卷 <strong>${meta.exam_count}</strong> 份</span>`,
       `<span class="stat-pill">字彙題 <strong>${meta.question_count}</strong> 題</span>`,
       `<span class="stat-pill">收錄單字 <strong>${meta.word_count}</strong></span>`,
       `<span class="stat-pill">多字字根家族 <strong>${meta.multi_word_root_count}</strong></span>`,
@@ -228,12 +274,34 @@
       );
     }
 
-    // Exam year filter applies to all tabs
+    // School filter (auto-shown whenever multiple schools exist in exams)
+    const schools = [...new Set(state.data.exams.map((e) => e.school).filter(Boolean))];
+    if (schools.length > 1) {
+      parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">學校：</span>`);
+      parts.push(`<button class="filter-chip ${state.schoolFilter === "ALL" ? "active" : ""}" data-school="ALL">全部</button>`);
+      for (const sc of schools) {
+        parts.push(
+          `<button class="filter-chip ${state.schoolFilter === sc ? "active" : ""}" data-school="${esc(sc)}">${esc(shortSchoolName(sc))}</button>`
+        );
+      }
+    }
+
+    // Year filter dynamically built from exams present in the database
+    const years = [...new Set(state.data.exams.map((e) => e.year_roc).filter(Boolean))].sort((a, b) => a - b);
     parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">年份：</span>`);
-    parts.push(`<button class="filter-chip ${state.examFilter === "ALL" ? "active" : ""}" data-exam="ALL">全部 (111–115)</button>`);
-    for (const ex of state.data.exams) {
+    parts.push(`<button class="filter-chip ${state.yearFilter === "ALL" ? "active" : ""}" data-year="ALL">全部</button>`);
+    for (const yr of years) {
       parts.push(
-        `<button class="filter-chip ${state.examFilter === ex.id ? "active" : ""}" data-exam="${esc(ex.id)}">${ex.year_roc} 年</button>`
+        `<button class="filter-chip ${String(state.yearFilter) === String(yr) ? "active" : ""}" data-year="${yr}">${yr} 年</button>`
+      );
+    }
+
+    // Practice vs Study mode toggle
+    if (state.data.meta.analyzed_count > 0) {
+      parts.push(
+        `<button class="filter-chip ${state.showAllAnswers ? "active" : ""}" data-action="toggle-answers" title="切換考題卡片預設顯示或隱藏解答">${
+          state.showAllAnswers ? "📖 解析模式（預設展開解答）" : "✏️ 刷題模式（點擊再看解答）"
+        }</button>`
       );
     }
 
@@ -250,9 +318,14 @@
           `<button class="filter-chip ${state.levelFilter === val ? "active" : ""}" data-level="${val}">${lbl}</button>`
         );
       }
+      if (state.data.meta.analyzed_count > 0) {
+        parts.push(
+          `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看歷屆正解字</button>`
+        );
+      }
     }
 
-    parts.push(`<span class="subbar-hint">點擊單字卡片即可展開臺大歷屆考題</span>`);
+    parts.push(`<span class="subbar-hint">點擊單字卡片即可展開歷屆考題</span>`);
     els.subbar.innerHTML = parts.join("");
 
     els.subbar.querySelectorAll("[data-action='root-multi']").forEach((b) =>
@@ -269,9 +342,30 @@
         renderList();
       })
     );
-    els.subbar.querySelectorAll("[data-exam]").forEach((b) =>
+    els.subbar.querySelectorAll("[data-action='toggle-answers']").forEach((b) =>
       b.addEventListener("click", () => {
-        state.examFilter = b.dataset.exam;
+        state.showAllAnswers = !state.showAllAnswers;
+        renderSubbar();
+        renderDetail();
+      })
+    );
+    els.subbar.querySelectorAll("[data-action='answer-only']").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.answerOnly = !state.answerOnly;
+        renderSubbar();
+        renderList();
+      })
+    );
+    els.subbar.querySelectorAll("[data-school]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.schoolFilter = b.dataset.school;
+        renderSubbar();
+        renderList();
+      })
+    );
+    els.subbar.querySelectorAll("[data-year]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.yearFilter = b.dataset.year;
         renderSubbar();
         renderList();
       })
@@ -286,8 +380,14 @@
   }
 
   function wordMatchesExam(wObj) {
-    if (state.examFilter === "ALL") return true;
-    return wObj.occurrences.some((o) => o.exam_id === state.examFilter);
+    if (state.schoolFilter === "ALL" && state.yearFilter === "ALL") return true;
+    return wObj.occurrences.some((o) => {
+      const ex = state.examLookup[o.exam_id];
+      if (!ex) return false;
+      const okSchool = state.schoolFilter === "ALL" || ex.school === state.schoolFilter;
+      const okYear = state.yearFilter === "ALL" || String(ex.year_roc) === String(state.yearFilter);
+      return okSchool && okYear;
+    });
   }
 
   function wordMatchesQuery(wObj, q) {
@@ -312,13 +412,16 @@
     const wObj = state.data.words[w];
     const isSel = state.selectedWord === w;
     const examCnt = wObj.occurrences.length;
-    const badge =
-      examCnt > 1
-        ? `<span class="pill-badge">×${examCnt}</span>`
-        : wObj.ceec_level === null
-        ? `<span class="pill-badge pill-grad">6K+</span>`
-        : "";
-    return `<button class="word-pill ${isSel ? "selected" : ""}" data-word="${esc(w)}">${esc(w)}${badge}</button>`;
+    const badges = [];
+    if (wObj.is_exam_answer) {
+      badges.push(`<span class="pill-badge pill-ans" title="曾為歷屆考題正解">★</span>`);
+    }
+    if (examCnt > 1) {
+      badges.push(`<span class="pill-badge">×${examCnt}</span>`);
+    } else if (wObj.ceec_level === null) {
+      badges.push(`<span class="pill-badge pill-grad">6K+</span>`);
+    }
+    return `<button class="word-pill ${isSel ? "selected" : ""}" data-word="${esc(w)}">${esc(w)}${badges.join("")}</button>`;
   }
 
   function renderList() {
@@ -395,7 +498,7 @@
           <tr>
             <th class="col-morpheme">${headLabel}</th>
             <th class="col-meaning">核心字義</th>
-            <th class="col-words">收錄單字（點擊查看臺大歷屆考題）</th>
+            <th class="col-words">收錄單字（點擊查看歷屆考題）</th>
           </tr>
         </thead>
         <tbody>${rowsHtml.join("")}</tbody>
@@ -408,6 +511,7 @@
     const allWords = Object.values(state.data.words)
       .filter((wObj) => {
         if (!wordMatchesExam(wObj)) return false;
+        if (state.answerOnly && !wObj.is_exam_answer) return false;
         if (state.levelFilter === "GRAD" && wObj.ceec_level !== null) return false;
         if (state.levelFilter === "L56" && ![5, 6].includes(wObj.ceec_level)) return false;
         if (state.levelFilter === "L14" && ![1, 2, 3, 4].includes(wObj.ceec_level)) return false;
@@ -440,13 +544,13 @@
       const lvlTag = wObj.ceec_level
         ? `<span class="meta-tag ceec">L${wObj.ceec_level}</span>`
         : `<span class="meta-tag grad">Beyond 6K</span>`;
-      const examTags = [...new Set(wObj.occurrences.map((o) => o.exam_id.replace("NTU_", "")))].join(", ");
+      const examTags = [...new Set(wObj.occurrences.map((o) => formatCompactExamTag(o.exam_id)))].join(" · ");
 
       return `
         <tr class="${state.selectedWord === wObj.word ? "row-highlight" : ""}">
           <td style="white-space:nowrap">
             <button class="word-row-btn" data-word="${esc(wObj.word)}">${esc(wObj.word)}</button>
-            <div style="margin-top:3px">${lvlTag} <span class="morph-origin" style="display:inline;margin-left:4px">${esc(examTags)}年</span></div>
+            <div style="margin-top:3px">${lvlTag} <span class="morph-origin" style="display:inline;margin-left:4px">${esc(examTags)}</span></div>
           </td>
           <td>
             <div class="mini-morphs">${morphTags.length ? morphTags.join("") : '<span class="mini-tag neutral">simplex</span>'}</div>
@@ -476,7 +580,7 @@
       els.detailContent.innerHTML = `
         <div class="empty-detail">
           <p class="empty-title">點選左側任一單字</p>
-          <p class="empty-desc">立即檢視其字首／字根／字尾拆解、臺大歷屆考題原句與四個選項、依使用頻率排序的英文定義與現代例句。</p>
+          <p class="empty-desc">立即檢視其字首／字根／字尾拆解、研究所歷屆考題原句與四個選項、依使用頻率排序的英文定義與現代例句。</p>
         </div>`;
       return;
     }
@@ -543,24 +647,36 @@
           <div class="formula-note">單純詞（Simplex / 非詞綴構詞）${wObj.pie_roots.length ? ` · PIE <code>${esc(wObj.pie_roots[0])}</code>` : ""}</div>
         </div>`;
 
-    // 3. Past Exam Questions (Priority Section!)
+    // 3. Past Exam Questions (Priority Section, with Practice/Reveal toggle + Grounded Analysis!)
     const examCardsHtml = wObj.occurrences
       .map((occ) => {
         const qObj = state.data.questions[occ.qid];
         if (!qObj) return "";
-        const isLongOpts = qObj.options.some((o) => o.text.length > 22);
+        const qa = qObj.analysis;
+        const isRevealed = Boolean(qa && (state.showAllAnswers || state.revealedQids.has(qObj.id)));
+        const isLongOpts = isRevealed || qObj.options.some((o) => o.text.length > 22);
+
         const optHtml = qObj.options
           .map((o) => {
             const isCur = o.label === occ.label;
+            const isAns = Boolean(isRevealed && qa && qa.answer === o.label);
             const targetLemma = o.lemmas && o.lemmas.length ? o.lemmas[0] : "";
             const canClick = targetLemma && state.data.words[targetLemma] && !isCur;
+            const optNote = isRevealed && qa?.option_notes ? qa.option_notes[o.label] : "";
+
             return `
               <button
-                class="exam-opt ${isCur ? "current" : ""}"
+                class="exam-opt ${isCur ? "current" : ""} ${isAns ? "is-answer" : ""}"
                 ${canClick ? `data-jump-word="${esc(targetLemma)}" title="點此切換檢視選項單字 ${esc(targetLemma)}"` : ""}
               >
-                <span class="exam-opt-label">(${esc(o.label)})</span>
-                <span>${esc(o.text)}</span>
+                <div class="exam-opt-wrap">
+                  <div class="exam-opt-top">
+                    <span class="exam-opt-label">(${esc(o.label)})</span>
+                    <span>${esc(o.text)}</span>
+                    ${isAns ? '<span class="ans-check">✓ 正解</span>' : ""}
+                  </div>
+                  ${optNote ? `<span class="exam-opt-note">${esc(optNote)}</span>` : ""}
+                </div>
               </button>`;
           })
           .join("");
@@ -570,31 +686,78 @@
             ? `原題選項：<code>${esc(occ.surface)}</code> (${esc(occ.label)})`
             : `出現於選項 (${esc(occ.label)})`;
 
+        const revealBtnHtml = qa
+          ? `<button class="reveal-btn" data-reveal-qid="${esc(qObj.id)}">${isRevealed ? "隱藏解析" : "顯示解析"}</button>`
+          : "";
+
+        let analysisHtml = "";
+        if (isRevealed && qa) {
+          const trapLabel = TRAP_LABELS[qa.trap_type] || qa.trap_type || "";
+          const relatedHtml =
+            qa.related_qids && qa.related_qids.length
+              ? `<div><b>同概念類似題：</b>${qa.related_qids
+                  .map((rqid) => {
+                    const rq = state.data.questions[rqid];
+                    const rLem = rq?.analysis?.answer_lemma || "";
+                    const lbl = rq ? `${formatCompactExamTag(rq.exam_id)} Q${String(rq.number).padStart(2, "0")}` : rqid;
+                    return rLem && state.data.words[rLem]
+                      ? `<button class="inline-chip linkable" data-jump-word="${esc(rLem)}">${esc(lbl)} (${esc(rLem)})</button>`
+                      : `<span class="inline-chip">${esc(lbl)}</span>`;
+                  })
+                  .join(" ")}</div>`
+              : "";
+
+          analysisHtml = `
+            <div class="analysis-box">
+              <div class="analysis-badges">
+                <span class="ans-badge">正解 (${esc(qa.answer)}) ${esc(qa.answer_lemma || "")}</span>
+                ${qa.pos ? `<span class="gram-pill">${esc(qa.pos)}</span>` : ""}
+                ${trapLabel ? `<span class="trap-badge">${esc(trapLabel)}</span>` : ""}
+                ${qa.collocation ? `<span class="colloc-badge">${esc(qa.collocation)}</span>` : ""}
+              </div>
+              ${
+                qa.matched_def
+                  ? `<div class="matched-sense-box"><b>本題命中定義：</b>${esc(qa.matched_def)}</div>`
+                  : qa.fallback_note
+                  ? `<div class="matched-sense-box"><b>片語／用法說明：</b>${esc(qa.fallback_note)}</div>`
+                  : ""
+              }
+              ${qa.cue ? `<div><b>語境線索：</b>${esc(qa.cue)}</div>` : ""}
+              ${relatedHtml}
+            </div>`;
+        }
+
         return `
           <div class="exam-card">
             <div class="exam-card-head">
               <span class="exam-id-badge">${esc(formatExamLabel(qObj.exam_id))} · Q${String(qObj.number).padStart(2, "0")}</span>
-              <span class="exam-surface-note">${surfaceHint}</span>
+              <div style="display:flex;align-items:center;gap:8px">
+                <span class="exam-surface-note">${surfaceHint}</span>
+                ${revealBtnHtml}
+              </div>
             </div>
             <p class="exam-stem">${highlightBlank(qObj.stem)}</p>
             <div class="exam-options-grid ${isLongOpts ? "single-col" : ""}">${optHtml}</div>
+            ${analysisHtml}
           </div>`;
       })
       .join("");
 
-    // 4. Frequency-ranked Definitions
+    // 4. Frequency-ranked Definitions (highlighting tested senses!)
     const sensesHtml = wObj.senses
       .map((s) => {
         const tagHtml = (s.tags || [])
           .map((t) => `<span class="gram-pill">${esc(t)}</span>`)
           .join("");
+        const testedHtml = s.tested ? `<span class="tested-badge">★ 歷屆考點</span>` : "";
         const freqHtml =
           s.src === "OEWN"
             ? `<span class="freq-pill">#${s.sensenum ?? "-"} · freq ${s.tagcount ?? 0}</span>`
             : `<span class="freq-pill">${esc(s.src)}</span>`;
         return `
-          <li class="sense-item">
+          <li class="sense-item ${s.tested ? "tested-sense" : ""}">
             <div class="sense-meta">
+              ${testedHtml}
               <span class="pos-pill">${esc(s.pos)}</span>
               ${tagHtml}
               ${freqHtml}
@@ -612,7 +775,7 @@
               `<li class="example-item">“${esc(ex.sentence)}”<span class="example-src">— ${esc(ex.source)}</span></li>`
           )
           .join("")}</ul>`
-      : `<div class="formula-note">目前離線例句庫無含此字之現代例句（可優先參考上方臺大歷屆考題原句）。</div>`;
+      : `<div class="formula-note">目前離線例句庫無含此字之現代例句（可優先參考上方歷屆考題原句）。</div>`;
 
     // 6. Usage, Synonyms, Derivatives, Etymology Lineage
     const usageRows = [];
@@ -679,7 +842,7 @@
 
       <div class="detail-section">
         <h3 class="section-heading">
-          <span>臺大歷屆考題（點擊其他選項可交互比較）</span>
+          <span>歷屆考題（點擊其他選項可交互比較）</span>
           <span class="section-count">${wObj.occurrences.length} 題</span>
         </h3>
         ${examCardsHtml}
@@ -711,7 +874,7 @@
       }
     `;
 
-    // Bind interactive morpheme & option jump buttons inside detail pane
+    // Bind interactive morpheme, reveal, and option jump buttons inside detail pane
     els.detailContent.querySelectorAll("[data-jump-kind]").forEach((btn) => {
       btn.addEventListener("click", () =>
         jumpToMorpheme(btn.dataset.jumpKind, btn.dataset.jumpKey)
@@ -719,6 +882,21 @@
     });
     els.detailContent.querySelectorAll("[data-jump-word]").forEach((btn) => {
       btn.addEventListener("click", () => selectWord(btn.dataset.jumpWord, true));
+    });
+    els.detailContent.querySelectorAll("[data-reveal-qid]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qid = btn.dataset.revealQid;
+        if (state.showAllAnswers) {
+          state.showAllAnswers = false;
+          state.revealedQids.clear();
+          renderSubbar();
+        } else if (state.revealedQids.has(qid)) {
+          state.revealedQids.delete(qid);
+        } else {
+          state.revealedQids.add(qid);
+        }
+        renderDetail();
+      });
     });
   }
 

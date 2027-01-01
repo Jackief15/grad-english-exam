@@ -1,6 +1,6 @@
-"""Build unified NTU Part I Vocabulary SQLite database and export static JSON for GitHub Pages.
+"""Build unified Graduate English Vocabulary SQLite database and export static JSON for GitHub Pages.
 
-Reads all Part I vocabulary questions (section_type = 'vocabulary') from:
+Reads all Part I vocabulary questions (section_type = 'vocabulary') across all schools/years from:
   data/processed/past_exams/exam_questions.sqlite
 
 Enriches every vocabulary lemma using our offline Track A databases:
@@ -12,7 +12,7 @@ Enriches every vocabulary lemma using our offline Track A databases:
   - CEEC 108 Edition 6K Reference Vocabulary List (Level 1-6 badges)
 
 Outputs:
-  - data/processed/vocab_ntu.sqlite
+  - data/processed/vocab_master.sqlite
   - docs/data/vocab_data.json
 """
 from __future__ import annotations
@@ -35,7 +35,7 @@ from exam_bridge import lemmatize_option
 
 EXAM_DB = BASE_DIR / "data/processed/past_exams/exam_questions.sqlite"
 CEEC_JSON = BASE_DIR / "data/raw/ceec_108_6k.json"
-OUT_SQLITE = BASE_DIR / "data/processed/vocab_ntu.sqlite"
+OUT_SQLITE = BASE_DIR / "data/processed/vocab_master.sqlite"
 OUT_SITE_JSON = BASE_DIR / "docs/data/vocab_data.json"
 
 STOP_WORDS = {
@@ -44,7 +44,6 @@ STOP_WORDS = {
     "into", "from", "over", "under", "that", "this", "these", "those",
 }
 
-# Preferred spelling canonicalization for rare spelling-variant lemmatizations
 LEMMA_OVERRIDES = {
     "tiro": "tyro",
     "hurdles": "hurdle",
@@ -63,8 +62,8 @@ def load_ceec_levels() -> dict[str, dict[str, Any]]:
     return out
 
 
-def extract_ntu_part1_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) -> tuple[list[dict], list[dict], dict[str, list[dict]]]:
-    """Return (exams_list, questions_list, word_occurrences_map)."""
+def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) -> tuple[list[dict], list[dict], dict[str, list[dict]]]:
+    """Extract all exams, Part I vocabulary questions, and lemmatized option occurrences."""
     exams = [
         {
             "id": r[0],
@@ -75,37 +74,59 @@ def extract_ntu_part1_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cur
             "subject": r[5],
         }
         for r in exam_conn.execute(
-            "SELECT id, school, exam, year_roc, year_ad, subject FROM exams ORDER BY year_roc"
+            "SELECT id, school, exam, year_roc, year_ad, subject FROM exams ORDER BY school, year_roc"
         )
     ]
 
-    # Check whether Track B question_analyses exists in exam_questions.sqlite
+    # Load Track B question analyses & option analyses if present in exam_questions.sqlite
     has_qa = bool(
         exam_conn.execute(
             "SELECT 1 FROM sqlite_master WHERE type='table' AND name='question_analyses'"
         ).fetchone()
     )
+    has_qoa = bool(
+        exam_conn.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='question_option_analyses'"
+        ).fetchone()
+    )
+    qoa_map: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
+    if has_qoa:
+        for r in exam_conn.execute(
+            "SELECT question_id, label, text, lemma, is_correct, brief_note FROM question_option_analyses"
+        ):
+            qoa_map[r[0]][r[1]] = {
+                "label": r[1],
+                "text": r[2],
+                "lemma": r[3],
+                "is_correct": bool(r[4]),
+                "brief_note": r[5],
+            }
+
     qa_map: dict[str, dict[str, Any]] = {}
     if has_qa:
         for r in exam_conn.execute(
             """
-            SELECT question_id, predicted_answer, confidence, needs_human_review,
-                   answer_lemma, matched_sense_id, matched_synset_id,
-                   pos_in_context, collocation_in_stem, context_cue, trap_type
+            SELECT question_id, model_name, predicted_answer, confidence, needs_human_review,
+                   answer_text, answer_lemma, matched_sense_id, matched_synset_id,
+                   fallback_usage_note, pos_in_context, collocation_in_stem, context_cue, trap_type
             FROM question_analyses
             """
         ):
             qa_map[r[0]] = {
-                "predicted_answer": r[1],
-                "confidence": r[2],
-                "needs_human_review": bool(r[3]),
-                "answer_lemma": r[4],
-                "matched_sense_id": r[5],
-                "matched_synset_id": r[6],
-                "pos_in_context": r[7],
-                "collocation_in_stem": r[8],
-                "context_cue": r[9],
-                "trap_type": r[10],
+                "model_name": r[1],
+                "predicted_answer": r[2],
+                "confidence": r[3],
+                "needs_human_review": bool(r[4]),
+                "answer_text": r[5],
+                "answer_lemma": r[6],
+                "matched_sense_id": r[7],
+                "matched_synset_id": r[8],
+                "fallback_usage_note": r[9],
+                "pos_in_context": r[10],
+                "collocation_in_stem": r[11],
+                "context_cue": r[12],
+                "trap_type": r[13],
+                "option_notes": qoa_map.get(r[0], {}),
             }
 
     q_rows = exam_conn.execute(
@@ -114,7 +135,7 @@ def extract_ntu_part1_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cur
         FROM exam_questions q
         JOIN exams e ON e.id = q.exam_id
         WHERE q.section_type = 'vocabulary'
-        ORDER BY e.year_roc, q.number
+        ORDER BY e.school, e.year_roc, q.number
         """
     ).fetchall()
 
@@ -148,7 +169,7 @@ def extract_ntu_part1_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cur
                         }
                     )
             else:
-                # Extract high-value academic vocabulary words from multi-word academic phrases (e.g., NTU_115_Q18-Q20)
+                # Extract academic content words from multi-word vocabulary phrases
                 toks = re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)?", clean.lower())
                 if any(len(t) >= 7 for t in toks):
                     for tok in toks:
@@ -289,11 +310,37 @@ def save_unified_sqlite(
             is_phrase_token INTEGER NOT NULL DEFAULT 0,
             PRIMARY KEY (word_id, question_id, option_label)
         );
+        CREATE TABLE question_analyses (
+            question_id TEXT PRIMARY KEY REFERENCES exam_questions(id),
+            model_name TEXT,
+            predicted_answer TEXT,
+            confidence TEXT,
+            needs_human_review INTEGER NOT NULL DEFAULT 0,
+            answer_text TEXT,
+            answer_lemma TEXT,
+            matched_sense_id INTEGER REFERENCES senses(id),
+            matched_synset_id INTEGER,
+            fallback_usage_note TEXT,
+            pos_in_context TEXT,
+            collocation_in_stem TEXT,
+            context_cue TEXT,
+            trap_type TEXT
+        );
+        CREATE TABLE question_option_analyses (
+            question_id TEXT NOT NULL REFERENCES exam_questions(id),
+            label TEXT NOT NULL,
+            text TEXT,
+            lemma TEXT,
+            is_correct INTEGER NOT NULL DEFAULT 0,
+            brief_note TEXT,
+            PRIMARY KEY (question_id, label)
+        );
         CREATE INDEX idx_senses_word_freq ON senses(word_id, tagcount DESC, sensenum ASC);
         CREATE INDEX idx_senses_synset ON senses(synset_id);
         CREATE INDEX idx_wm_morpheme ON word_morphemes(morpheme_id);
         CREATE INDEX idx_occ_word ON word_exam_occurrences(word_id);
         CREATE INDEX idx_occ_q ON word_exam_occurrences(question_id);
+        CREATE INDEX idx_qa_synset ON question_analyses(matched_synset_id);
         """
     )
 
@@ -389,8 +436,68 @@ def save_unified_sqlite(
                 (wid, occ["question_id"], occ["option_label"], occ["surface_text"], 1 if occ["is_phrase_token"] else 0),
             )
 
+    # Populate Track B analyses re-linked to this DB's senses(id) via (answer_lemma, matched_synset_id)
+    for q in questions:
+        qa = q.get("analysis")
+        if not qa:
+            continue
+        resolved_sense_id = None
+        if qa.get("matched_synset_id") is not None and qa.get("answer_lemma"):
+            hit = cur.execute(
+                """
+                SELECT s.id
+                FROM senses s JOIN words w ON w.id = s.word_id
+                WHERE w.word = ? AND s.synset_id = ?
+                LIMIT 1
+                """,
+                (qa["answer_lemma"].lower(), qa["matched_synset_id"]),
+            ).fetchone()
+            if hit:
+                resolved_sense_id = hit[0]
+        cur.execute(
+            """
+            INSERT OR REPLACE INTO question_analyses VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+            """,
+            (
+                q["id"],
+                qa.get("model_name"),
+                qa.get("predicted_answer"),
+                qa.get("confidence"),
+                1 if qa.get("needs_human_review") else 0,
+                qa.get("answer_text"),
+                qa.get("answer_lemma"),
+                resolved_sense_id,
+                qa.get("matched_synset_id"),
+                qa.get("fallback_usage_note"),
+                qa.get("pos_in_context"),
+                qa.get("collocation_in_stem"),
+                qa.get("context_cue"),
+                qa.get("trap_type"),
+            ),
+        )
+        for lbl, oa in (qa.get("option_notes") or {}).items():
+            cur.execute(
+                "INSERT OR REPLACE INTO question_option_analyses VALUES (?,?,?,?,?,?)",
+                (
+                    q["id"],
+                    lbl,
+                    oa.get("text"),
+                    oa.get("lemma"),
+                    1 if oa.get("is_correct") else 0,
+                    oa.get("brief_note"),
+                ),
+            )
+
     conn.commit()
     conn.close()
+
+
+def build_dynamic_scope(exams: list[dict]) -> str:
+    schools = sorted({e["school"] for e in exams if e.get("school")})
+    years = sorted({e["year_roc"] for e in exams if e.get("year_roc")})
+    yr_str = f"{years[0]}–{years[-1]} 年" if len(years) >= 2 else (f"{years[0]} 年" if years else "")
+    school_str = "、".join(schools) if len(schools) <= 3 else f"{len(schools)} 所大學研究所"
+    return f"收錄 {school_str}（{yr_str}）共 {len(exams)} 份研究所英文試卷 · 字彙大題"
 
 
 def export_site_json(exams: list[dict], questions: list[dict], records: list[dict[str, Any]]) -> None:
@@ -401,13 +508,44 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
         "suffix": {},
     }
 
+    # Precompute which synset_ids were tested as correct answers per word, plus cross-question synset index
+    tested_synsets_by_word: dict[str, set[int]] = defaultdict(set)
+    answer_qids_by_word: dict[str, list[str]] = defaultdict(list)
+    qids_by_synset: dict[int, list[str]] = defaultdict(list)
+    for q in questions:
+        qa = q.get("analysis")
+        if not qa:
+            continue
+        lem = (qa.get("answer_lemma") or "").strip().lower()
+        syn = qa.get("matched_synset_id")
+        if lem:
+            answer_qids_by_word[lem].append(q["id"])
+        if syn is not None:
+            qids_by_synset[syn].append(q["id"])
+            if lem:
+                tested_synsets_by_word[lem].add(syn)
+
     words_map: dict[str, dict[str, Any]] = {}
     for r in records:
         w = r["word"]
-        # Keep top 5 frequency-ranked OEWN senses + 1 Simple English gloss for fast web UI payload
-        oewn_senses = [s for s in r["senses"] if s["source"] == "Open English WordNet"][:5]
+        tested_syns = tested_synsets_by_word.get(w, set())
+        all_oewn = [s for s in r["senses"] if s["source"] == "Open English WordNet"]
+        # Always include any OEWN sense tested in past exams, plus top 5 by frequency
+        oewn_senses = list(all_oewn[:5])
+        included_syns = {s.get("synset_id") for s in oewn_senses}
+        for s in all_oewn[5:]:
+            if s.get("synset_id") in tested_syns and s.get("synset_id") not in included_syns:
+                oewn_senses.append(s)
+                included_syns.add(s.get("synset_id"))
+        # Sort tested senses first when present, preserving tagcount order otherwise
+        oewn_senses.sort(key=lambda s: (0 if s.get("synset_id") in tested_syns else 1))
+
         simple_senses = [s for s in r["senses"] if s["source"] == "Simple English Wiktionary"][:1]
-        kaikki_fallback = [s for s in r["senses"] if s["source"] == "Wiktionary (Kaikki)"][:2] if not (oewn_senses or simple_senses) else []
+        kaikki_fallback = (
+            [s for s in r["senses"] if s["source"] == "Wiktionary (Kaikki)"][:2]
+            if not (oewn_senses or simple_senses)
+            else []
+        )
 
         compact_senses = [
             {
@@ -416,6 +554,7 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
                 "sensenum": s.get("sensenum"),
                 "tagcount": s.get("tagcount"),
                 "synset_id": s.get("synset_id"),
+                "tested": bool(s.get("synset_id") and s.get("synset_id") in tested_syns),
                 "def": s["definition"],
                 "src": "OEWN" if s["source"] == "Open English WordNet" else ("SimpleWikt" if s["source"] == "Simple English Wiktionary" else "Wiktionary"),
             }
@@ -429,6 +568,7 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
             "ipa": r["ipa"],
             "grammar_profile": r["grammar_profile"],
             "morph_type": m["morphology_type"],
+            "is_exam_answer": bool(answer_qids_by_word.get(w)),
             "prefixes": [p["key"] for p in m["prefixes"]],
             "roots": [rt["key"] for rt in m["roots"]],
             "suffixes": [s["key"] for s in m["suffixes"]],
@@ -477,7 +617,6 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
             if w not in entry["words"]:
                 entry["words"].append(w)
 
-    # Sort morphemes by word count DESC, then canonical alphabetically
     morpheme_lists = {}
     for kind in ("root", "prefix", "suffix"):
         items = list(morphemes_by_kind[kind].values())
@@ -487,14 +626,53 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
         items.sort(key=lambda x: (-x["count"], 0 if x["meaning"] else 1, x["canonical"].lower()))
         morpheme_lists[kind] = items
 
-    questions_map = {q["id"]: q for q in questions}
+    questions_map = {}
+    for q in questions:
+        q_copy = dict(q)
+        qa = q.get("analysis")
+        if qa:
+            syn = qa.get("matched_synset_id")
+            related_qids = [rq for rq in qids_by_synset.get(syn, []) if rq != q["id"]] if syn is not None else []
+            # Resolve matched definition text directly from words_map so UI can show it immediately
+            matched_def = None
+            lem = (qa.get("answer_lemma") or "").strip().lower()
+            if syn is not None and lem in words_map:
+                for cs in words_map[lem]["senses"]:
+                    if cs.get("synset_id") == syn:
+                        matched_def = cs["def"]
+                        break
+            q_copy["analysis"] = {
+                "answer": qa["predicted_answer"],
+                "confidence": qa["confidence"],
+                "needs_review": qa["needs_human_review"],
+                "answer_lemma": qa["answer_lemma"],
+                "matched_synset_id": syn,
+                "matched_def": matched_def,
+                "fallback_note": qa.get("fallback_usage_note"),
+                "pos": qa.get("pos_in_context"),
+                "collocation": qa.get("collocation_in_stem"),
+                "cue": qa.get("context_cue"),
+                "trap_type": qa.get("trap_type"),
+                "related_qids": related_qids,
+                "option_notes": {
+                    lbl: oa.get("brief_note", "")
+                    for lbl, oa in (qa.get("option_notes") or {}).items()
+                },
+            }
+        questions_map[q["id"]] = q_copy
+
+    schools = sorted({e["school"] for e in exams if e.get("school")})
+    analyzed_count = sum(1 for q in questions_map.values() if q.get("analysis"))
 
     payload = {
         "meta": {
-            "title": "NTU Graduate English Vocabulary — Morphology & Past Exam Explorer",
-            "scope": "NTU 111–115 碩士班英文(B) Part I Vocabulary",
+            "title": "Graduate English Vocabulary — Morphology & Past Exam Explorer",
+            "scope": build_dynamic_scope(exams),
+            "schools": schools,
+            "school_count": len(schools),
             "exam_count": len(exams),
             "question_count": len(questions),
+            "analyzed_count": analyzed_count,
             "word_count": len(words_map),
             "root_count": len(morpheme_lists["root"]),
             "prefix_count": len(morpheme_lists["prefix"]),
@@ -523,7 +701,7 @@ def main() -> None:
     kaikki_cur = kaikki_conn.cursor()
 
     ceec_levels = load_ceec_levels()
-    exams, questions, word_occurrences = extract_ntu_part1_vocab(exam_conn, oewn_cur)
+    exams, questions, word_occurrences = extract_exam_vocab(exam_conn, oewn_cur)
     target_words = sorted(word_occurrences.keys())
 
     morphynet = pl.load_morphynet()
@@ -573,21 +751,8 @@ def main() -> None:
     export_site_json(exams, questions, records)
 
     elapsed = time.time() - t0
-    print(f"\nBuilt NTU Part I database for {len(records)} words across {len(questions)} questions in {elapsed:.2f}s!")
+    print(f"\nBuilt Graduate English database for {len(records)} words across {len(questions)} questions ({len(exams)} exams) in {elapsed:.2f}s!")
     print(f"SQLite -> {OUT_SQLITE} ({OUT_SQLITE.stat().st_size / 1024:.1f} KB)")
-
-    # Print concise quality stats
-    has_p = sum(1 for r in records if r["morphology"]["prefixes"])
-    has_r = sum(1 for r in records if r["morphology"]["roots"])
-    has_s = sum(1 for r in records if r["morphology"]["suffixes"])
-    has_c = sum(1 for r in records if r["morphology"]["compounds"])
-    has_any = sum(1 for r in records if r["morphology"]["prefixes"] or r["morphology"]["roots"] or r["morphology"]["suffixes"] or r["morphology"]["compounds"])
-    has_def = sum(1 for r in records if r["senses"])
-    has_ex = sum(1 for r in records if r["examples"])
-    beyond_6k = sum(1 for r in records if r["ceec_level"] is None)
-    print(f"Stats: prefix={has_p}, root={has_r}, suffix={has_s}, compound={has_c}, any_morph={has_any}/{len(records)} ({has_any*100/len(records):.1f}%)")
-    print(f"       definitions={has_def}/{len(records)} ({has_def*100/len(records):.1f}%), modern_examples={has_ex}/{len(records)} ({has_ex*100/len(records):.1f}%)")
-    print(f"       CEEC Beyond-6K (Graduate-only words): {beyond_6k}/{len(records)} ({beyond_6k*100/len(records):.1f}%)")
 
 
 if __name__ == "__main__":

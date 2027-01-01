@@ -31,7 +31,7 @@ Run [exam_bridge.py](./scripts/exam_bridge.py) to extract unanswered (or targete
 ```bash
 python3 ".agents/skills/exam-vocab-analyzer/scripts/exam_bridge.py" prepare \
   --exam-db "data/processed/past_exams/exam_questions.sqlite" \
-  --vocab-db "data/processed/vocab_poc_50.sqlite" \
+  --vocab-db "data/processed/vocab_master.sqlite" \
   --section vocabulary \
   --limit 10 \
   --out "data/processed/batch_payload.json"
@@ -52,7 +52,7 @@ Import the LLM JSON output with automated referential integrity checks (verifies
 ```bash
 python3 ".agents/skills/exam-vocab-analyzer/scripts/exam_bridge.py" import \
   --exam-db "data/processed/past_exams/exam_questions.sqlite" \
-  --vocab-db "data/processed/vocab_poc_50.sqlite" \
+  --vocab-db "data/processed/vocab_master.sqlite" \
   --in "data/processed/batch_results.json"
 ```
 
