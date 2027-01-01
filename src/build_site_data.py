@@ -169,12 +169,19 @@ def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) 
                         }
                     )
             else:
-                # Extract academic content words from multi-word vocabulary phrases
+                # Multi-word options:
+                # - Skip phrasal verbs, idioms, and long phrases (>= 3 words, e.g. 115 Q16-Q18, 114 Q02).
+                # - ONLY extract the two key content words from exact 2-word Adv(-ly) + Verb/Adj collocation pairs
+                #   (e.g. 115 Q19 'selectively integrates', 115 Q20 'explicitly prescriptive').
                 toks = re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)?", clean.lower())
-                if any(len(t) >= 7 for t in toks):
+                if (
+                    len(toks) == 2
+                    and toks[0].endswith("ly")
+                    and len(toks[0]) >= 5
+                    and toks[1] not in STOP_WORDS
+                    and len(toks[1]) >= 4
+                ):
                     for tok in toks:
-                        if tok in STOP_WORDS or len(tok) < 5:
-                            continue
                         lem = lemmatize_option(tok, set(), oewn_cur)
                         lem = LEMMA_OVERRIDES.get(lem, lem)
                         if lem and lem not in linked_lemmas:
@@ -456,14 +463,28 @@ def save_unified_sqlite(
                 (qa["answer_lemma"].lower(), qa["matched_synset_id"]),
             ).fetchone()
         elif qa.get("matched_sense_id") is not None and qa.get("answer_lemma"):
+            pos_initial = (qa.get("pos_in_context") or "")[:1]
             hit = cur.execute(
                 """
                 SELECT s.id, s.definition
                 FROM senses s JOIN words w ON w.id = s.word_id
                 WHERE s.id = ? AND w.word = ? AND s.synset_id IS NULL AND substr(s.pos, 1, 1) = ?
                 """,
-                (qa["matched_sense_id"], qa["answer_lemma"].lower(), (qa.get("pos_in_context") or "")[:1]),
+                (qa["matched_sense_id"], qa["answer_lemma"].lower(), pos_initial),
             ).fetchone()
+            # If autoincrement senses.id shifted after vocabulary list changes, fall back when there is a
+            # unique Wiktionary (synset_id IS NULL) sense for that word and part of speech.
+            if not hit and pos_initial:
+                cands = cur.execute(
+                    """
+                    SELECT s.id, s.definition
+                    FROM senses s JOIN words w ON w.id = s.word_id
+                    WHERE w.word = ? AND s.synset_id IS NULL AND substr(s.pos, 1, 1) = ?
+                    """,
+                    (qa["answer_lemma"].lower(), pos_initial),
+                ).fetchall()
+                if len(cands) == 1:
+                    hit = cands[0]
         if hit:
             resolved_sense_id, qa["matched_definition"] = hit
         elif qa.get("matched_sense_id") is not None:

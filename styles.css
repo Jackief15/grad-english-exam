@@ -272,6 +272,15 @@ html, body {
   font-weight: 600;
 }
 
+.filter-chip.excluded {
+  background: #f4f4f5;
+  color: var(--ink-muted);
+  border-style: dashed;
+  border-color: var(--border-strong);
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
 .subbar-hint {
   margin-left: auto;
   color: var(--ink-muted);

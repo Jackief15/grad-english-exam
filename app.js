@@ -10,9 +10,9 @@
     query: "",
     rootMultiOnly: true,        // Default to showing multi-word root families first
     schoolFilter: "ALL",        // "ALL" or exact school name
-    yearFilter: "ALL",          // "ALL" or numeric ROC year
-    levelFilter: "ALL",         // "ALL" | "GRAD" | "L56" | "L14"
-    answerOnly: false,          // In All Words tab: show only past-exam correct-answer words
+    selectedYears: new Set(),   // Empty = all years; non-empty = multi-selected ROC years
+    levelBuckets: { L14: true, L56: true, NONE: true }, // Independent include/exclude toggles across ALL tabs
+    answerOnly: false,          // In All Words tab: show only past-exam inferred-answer words
     showAllAnswers: false,      // Practice mode (false) vs Study mode (true)
     revealedQids: new Set(),    // Individual questions manually revealed in Practice mode
     selectedWord: null,
@@ -286,13 +286,31 @@
       }
     }
 
-    // Year filter dynamically built from exams present in the database
+    // Year filter (multi-selectable!) dynamically built from exams present in the database
     const years = [...new Set(state.data.exams.map((e) => e.year_roc).filter(Boolean))].sort((a, b) => a - b);
-    parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">年份：</span>`);
-    parts.push(`<button class="filter-chip ${state.yearFilter === "ALL" ? "active" : ""}" data-year="ALL">全部</button>`);
+    const allYearsOn = state.selectedYears.size === 0;
+    parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">年份（可複選）：</span>`);
+    parts.push(`<button class="filter-chip ${allYearsOn ? "active" : ""}" data-year="ALL">全部</button>`);
     for (const yr of years) {
+      const isYrAct = state.selectedYears.has(String(yr));
       parts.push(
-        `<button class="filter-chip ${String(state.yearFilter) === String(yr) ? "active" : ""}" data-year="${yr}">${yr} 年</button>`
+        `<button class="filter-chip ${isYrAct ? "active" : ""}" data-year="${yr}">${yr} 年</button>`
+      );
+    }
+
+    // Independent include/exclude level toggles across ALL tabs (Roots / Prefixes / Suffixes / All Words)
+    parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">高中英文參考詞彙表分級（點擊開關）：</span>`);
+    const buckets = [
+      ["L14", "L1–L4"],
+      ["L56", "L5–L6"],
+      ["NONE", "未列於表"],
+    ];
+    for (const [bkey, blbl] of buckets) {
+      const on = state.levelBuckets[bkey];
+      parts.push(
+        `<button class="filter-chip ${on ? "active" : "excluded"}" data-bucket="${bkey}" title="${
+          on ? `點擊排除 ${blbl}` : `點擊包含 ${blbl}`
+        }">${on ? "✓" : "✕"} ${blbl}</button>`
       );
     }
 
@@ -305,23 +323,10 @@
       );
     }
 
-    if (state.activeTab === "words") {
-      parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">高中英文參考詞彙表分級：</span>`);
-      const lvls = [
-        ["ALL", "全部"],
-        ["L14", "L1–L4"],
-        ["L56", "L5–L6"],
-      ];
-      for (const [val, lbl] of lvls) {
-        parts.push(
-          `<button class="filter-chip ${state.levelFilter === val ? "active" : ""}" data-level="${val}">${lbl}</button>`
-        );
-      }
-      if (state.data.meta.analyzed_count > 0) {
-        parts.push(
-          `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看推導答案字（非官方）</button>`
-        );
-      }
+    if (state.activeTab === "words" && state.data.meta.analyzed_count > 0) {
+      parts.push(
+        `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看推導答案字（非官方）</button>`
+      );
     }
 
     parts.push(`<span class="subbar-hint">點擊單字卡片即可展開歷屆考題</span>`);
@@ -364,27 +369,46 @@
     );
     els.subbar.querySelectorAll("[data-year]").forEach((b) =>
       b.addEventListener("click", () => {
-        state.yearFilter = b.dataset.year;
+        const y = b.dataset.year;
+        if (y === "ALL") {
+          state.selectedYears.clear();
+        } else if (state.selectedYears.has(y)) {
+          state.selectedYears.delete(y);
+        } else {
+          state.selectedYears.add(y);
+          if (state.selectedYears.size === years.length) {
+            state.selectedYears.clear();
+          }
+        }
         renderSubbar();
         renderList();
       })
     );
-    els.subbar.querySelectorAll("[data-level]").forEach((b) =>
+    els.subbar.querySelectorAll("[data-bucket]").forEach((b) =>
       b.addEventListener("click", () => {
-        state.levelFilter = b.dataset.level;
+        const k = b.dataset.bucket;
+        state.levelBuckets[k] = !state.levelBuckets[k];
         renderSubbar();
         renderList();
       })
     );
   }
 
+  function wordMatchesLevel(wObj) {
+    const lvl = wObj.ceec_level;
+    if (lvl === null || lvl === undefined) return state.levelBuckets.NONE;
+    if (lvl >= 1 && lvl <= 4) return state.levelBuckets.L14;
+    if (lvl >= 5 && lvl <= 6) return state.levelBuckets.L56;
+    return true;
+  }
+
   function wordMatchesExam(wObj) {
-    if (state.schoolFilter === "ALL" && state.yearFilter === "ALL") return true;
+    if (state.schoolFilter === "ALL" && state.selectedYears.size === 0) return true;
     return wObj.occurrences.some((o) => {
       const ex = state.examLookup[o.exam_id];
       if (!ex) return false;
       const okSchool = state.schoolFilter === "ALL" || ex.school === state.schoolFilter;
-      const okYear = state.yearFilter === "ALL" || String(ex.year_roc) === String(state.yearFilter);
+      const okYear = state.selectedYears.size === 0 || state.selectedYears.has(String(ex.year_roc));
       return okSchool && okYear;
     });
   }
@@ -440,8 +464,11 @@
     const rowsHtml = [];
 
     for (const m of items) {
-      // Filter words inside this morpheme by exam year
-      let matchedWords = m.words.filter((w) => wordMatchesExam(state.data.words[w]));
+      // Filter words inside this morpheme by exam year AND CEEC level toggles
+      let matchedWords = m.words.filter((w) => {
+        const wObj = state.data.words[w];
+        return wordMatchesExam(wObj) && wordMatchesLevel(wObj);
+      });
       if (matchedWords.length === 0) continue;
 
       // Apply multi-word filter for root tab when no search query is active
@@ -508,9 +535,8 @@
     const allWords = Object.values(state.data.words)
       .filter((wObj) => {
         if (!wordMatchesExam(wObj)) return false;
+        if (!wordMatchesLevel(wObj)) return false;
         if (state.answerOnly && !wObj.is_exam_answer) return false;
-        if (state.levelFilter === "L56" && ![5, 6].includes(wObj.ceec_level)) return false;
-        if (state.levelFilter === "L14" && ![1, 2, 3, 4].includes(wObj.ceec_level)) return false;
         if (!wordMatchesQuery(wObj, q)) {
           // Also match morpheme names
           const mHit = [

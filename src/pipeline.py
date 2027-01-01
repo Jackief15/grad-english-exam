@@ -205,9 +205,9 @@ def normalize_classical_lemma(lang: str, term: str) -> tuple[str, str]:
     lang_norm = lang.lower()
     if "latin" in lang_norm:
         lang_norm = "latin"
-    # Distinguish Latin lēgō (long ē, from lēx 'law') vs legō (short e, 'choose/read')
+    # Distinguish Latin lēgō (long ē, 1st conj. 'to depute/send', from lēx 'law') vs legō (short e, 'choose/read')
     raw_low = term.strip().lower().strip("-")
-    if lang_norm == "latin" and raw_low in ("lēgō", "lēgāre", "lēgātus"):
+    if lang_norm == "latin" and raw_low in ("lēgō", "lēgāre", "lēgātus", "relēgō", "relēgātus", "dēlēgō", "allēgō"):
         return "latin", "lex"
     t = clean_morpheme_token(term).strip("-")
     if lang_norm == "latin" and t in LATIN_STEM_CANONICAL:
@@ -216,6 +216,8 @@ def normalize_classical_lemma(lang: str, term: str) -> tuple[str, str]:
         t = GREEK_STEM_CANONICAL[t]
     elif lang_norm in ("old french", "middle french", "french") and t in ("poser", "pose"):
         lang_norm, t = "latin", "pono"
+    elif lang_norm in ("old french", "middle french", "french") and t in ("grever", "grief"):
+        lang_norm, t = "latin", "gravis"
     return lang_norm, t
 
 
@@ -896,11 +898,27 @@ def analyze_word_morphology(
                 if not is_prefix_token(p1, "") and not is_suffix_token(p2, "") and not p1.startswith("-") and not p2.startswith("-"):
                     compounds = [p1, p2]
 
-        # Extract prefix / suffix / classical root from affix groups
+        # Extract prefix / suffix / classical root from affix groups.
+        # If a macron-stripped Latin homograph node (e.g. Latin:relego) emits BOTH short 'legō' and long 'lēgō',
+        # disambiguate using the accented Latin term that led here (e.g. relēgō/relēgātus -> lēgō; sēligō -> legō).
+        affix_terms_lower = {rterm.strip().lower() for _, _, rterm in affix_items if rterm}
+        has_both_lego_homographs = ("legō" in affix_terms_lower and "lēgō" in affix_terms_lower)
+        prefer_long_lego = bool(
+            "lēg" in term.lower()
+            or any("lēg" in ct.lower() for _, ct, _ in classical_candidates if ct)
+            or word.endswith("legate")
+        )
+
         group_types = {r[5]: r[0] for r in rows if r[5]}
         for rt, rl, rterm in affix_items:
             if not rterm:
                 continue
+            if has_both_lego_homographs and rl == "Latin":
+                rt_low = rterm.strip().lower()
+                if prefer_long_lego and rt_low == "legō":
+                    continue
+                if not prefer_long_lego and rt_low == "lēgō":
+                    continue
             src = f"etymology-db ({lang}:{term})"
             if is_prefix_token(rterm, rt):
                 add_prefix(rterm, rl or lang, src)
@@ -934,11 +952,22 @@ def analyze_word_morphology(
                         affix_components_found = True
 
         # Continue BFS upstream to Latin / Greek / French ancestors to find hidden classical affixes & roots.
-        # CRITICAL: Never expand prefix/suffix tokens, never follow sideways `group_related_root` edges,
-        # and only descend into Middle English when no direct classical ancestor is already listed on the node
-        # (avoids Middle English spelling homographs like ME 'alien' = 'foreign' vs 'to ally').
+        # CRITICAL:
+        # 1. Never expand prefix/suffix tokens or sideways `group_related_root` clusters.
+        # 2. If a node already has direct ancestral edges (inherited_from / borrowed_from / derived_from)
+        #    to a classical language, NEVER follow cross-language `etymologically_related_to` edges on that node
+        #    (fixes Old French 'grief' inherited_from Latin 'gravis' vs sideways etymologically_related_to 'levis').
+        # 3. Only descend into Middle English when no direct classical ancestor is already listed.
+        DIRECT_ANCESTRAL_RELS = {
+            "inherited_from",
+            "borrowed_from",
+            "derived_from",
+            "learned_borrowing_from",
+            "semi_learned_borrowing_from",
+            "unadapted_borrowing_from",
+        }
         has_direct_classical = any(
-            rl in CLASSICAL_LANGS and rt in WALKABLE_RELTYPES and group_types.get(pt) != "group_related_root"
+            rl in CLASSICAL_LANGS and rt in DIRECT_ANCESTRAL_RELS and group_types.get(pt) != "group_related_root"
             for rt, rl, rterm, _rtid, _pos, _gt, pt, _ppos in rows
             if rterm and rl
         )
@@ -958,6 +987,12 @@ def analyze_word_morphology(
                     if is_prefix_token(rterm, rt) or is_suffix_token(rterm, rt):
                         continue
                     if rl in CLASSICAL_LANGS:
+                        # When a non-Latin node (e.g. Old French 'grief') already has a direct inherited/borrowed/derived
+                        # ancestor (Latin 'gravis'), skip cross-language `etymologically_related_to` (Latin 'levis').
+                        if rt == "etymologically_related_to" and has_direct_classical and lang != rl and not (
+                            lang == "English" and "Latin" in rl
+                        ):
+                            continue
                         # Avoid jumping sideways across languages via loose etymologically_related_to
                         if lang in CLASSICAL_LANGS and rt == "etymologically_related_to":
                             if ("Latin" in lang and "Latin" not in rl) or ("Greek" in lang and "Greek" not in rl):
@@ -1019,8 +1054,8 @@ def analyze_word_morphology(
                     add_suffix("-" + end, "English/Latin", "surface_suffix_alignment")
                     break
 
-    # Clean mutually redundant Latin root pairs (e.g., caedo 'cut' supersedes cado 'fall' on concise/decisive;
-    # libro 'weigh' supersedes libero 'free' on deliberate; specio supersedes spes on speculate)
+    # Clean mutually redundant Latin root pairs (only when etymologically superseded;
+    # lego vs lex is now disambiguated accurately via accented lēg vs leg above!)
     root_keys_set = {r["key"] for r in roots}
     if "latin:caedo" in root_keys_set and "latin:cado" in root_keys_set:
         roots = [r for r in roots if r["key"] != "latin:cado"]
@@ -1029,7 +1064,10 @@ def analyze_word_morphology(
     if "latin:specio" in root_keys_set and "latin:spes" in root_keys_set:
         roots = [r for r in roots if r["key"] != "latin:spes"]
     if "latin:lego" in root_keys_set and "latin:lex" in root_keys_set:
-        roots = [r for r in roots if r["key"] != "latin:lex"]
+        # Fallback disambiguation if both entered via different hops
+        has_long_leg = any("lēg" in ct.lower() for _, ct, _ in classical_candidates if ct) or word.endswith("legate")
+        drop_key = "latin:lego" if has_long_leg else "latin:lex"
+        roots = [r for r in roots if r["key"] != drop_key]
 
     # Determine morphology type
     if compounds:
