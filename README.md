@@ -4,7 +4,7 @@
 
 - **線上互動網站**：https://jackief15.github.io/grad-english-exam/
 
-新增任何學校或年份的試卷至 `exam_questions.sqlite` 後，只需重跑一次建置腳本即可自動納入字庫與前端篩選器。
+新增任何學校或年份的試卷至 `exam_questions.sqlite` 後，只需重跑一次建置腳本即可自動納入字庫與前端篩選器。完整步驟見下方「新增考卷」。
 
 ## 專案結構
 
@@ -15,6 +15,7 @@
 ├── .nojekyll
 ├── assets/vocab_data.json               # 由 SQLite 匯出的前端靜態索引
 ├── src/
+│   ├── build_exam_import.py             # 考卷 Markdown → exam_questions.sqlite / .json
 │   ├── build_etymology_index.py         # droher/etymology-db CSV → 本地 SQLite 索引
 │   ├── build_kaikki_index.py            # Kaikki English JSONL.gz → 本地 SQLite 索引
 │   ├── morpheme_glossary.py             # 字首 / 字根 / 字尾規範化與核心字義對照
@@ -25,8 +26,24 @@
 │   └── processed/
 │       ├── past_exams/                  # 各校歷屆考古題與 exam_questions.sqlite
 │       └── vocab_master.sqlite          # 統一 SQLite（單字 + 構詞 + 頻率義項 + 歷屆考題關聯）
-└── .agents/skills/exam-vocab-analyzer/  # Track B：LLM 解題與資料庫義項選號 Skill & Prompt 規格
+└── .agents/skills/                      # 可重複執行的 Skill 與 Prompt（.claude/skills 是指向這裡的連結）
+    ├── exam-pipeline/                   # 總流程：轉錄 → 匯入 → 解題 → 重建 → 驗證 → 發布
+    ├── exam-transcriber/                # 掃描 PDF → Markdown，並以 OCR 交叉比對
+    └── exam-vocab-analyzer/             # Track B：LLM 解題與資料庫義項選號
 ```
+
+## 新增考卷
+
+把 PDF 放進 `past exams/`，再對 Claude Code（或其他支援 Skill 的工具）說：
+
+| 想做的事 | 範例 prompt |
+|---|---|
+| 全部做完 | 用 exam-pipeline 處理 `past exams/NCCU_115.pdf`，做到第 7 步，先不要推送。 |
+| 只轉錄 | 用 exam-transcriber 轉錄 `NCCU_114.pdf` 的英文 A，只轉錄和檢查。 |
+| 只解題 | 用 exam-vocab-analyzer 解 `NCCU_A_115` 的字彙題。 |
+| 補官方解答 | 這是官方解答，填進 `answers.csv`，列出和推導答案不同的題目。 |
+
+解題結果都是推導答案，不是官方解答。轉錄的 OCR 比對需要 macOS 與 Ghostscript。
 
 ## 資料來源（100% 開源離線資料庫）
 

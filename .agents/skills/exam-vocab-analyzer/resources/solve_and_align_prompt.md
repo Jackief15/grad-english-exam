@@ -16,10 +16,21 @@ Your task for each multiple-choice question is TWO-FOLD:
 STRICT GROUNDING RULES:
 - NEVER invent a new `sense_id`. You MUST choose an integer `sense_id` verbatim from the correct option's `candidate_senses` list.
 - Prefer an Open English WordNet sense (which carries a `synset_id`) whenever it accurately matches the contextual meaning, because `synset_id` enables cross-question linking of synonymous exam items.
+- A Wiktionary sense (no `synset_id`) is allowed when it fits clearly better than every WordNet sense, e.g. debut = "a person's first time doing something in public".
 - Set `matched_sense_id = null` ONLY when:
   (a) the question tests a multi-word idiom/phrasal expression not represented in single-word senses (e.g., "just about", "stepping stone"), OR
-  (b) the correct option is missing from `candidate_senses`.
-  In both cases, set `needs_human_review = true` and explain concisely in `fallback_usage_note`.
+  (b) the correct option is missing from `candidate_senses`, OR
+  (c) no candidate expresses the tested meaning, e.g. "pivot to" (change strategy) when only "turn on a pivot" is listed, or the verb "leverage" (use to advantage) when only financial senses are listed. Never force a literal or wrong-part-of-speech sense.
+  In all three cases, set `needs_human_review = true`, and in `fallback_usage_note` give the meaning and the nearest `sense_id`.
+- `answer_lemma` = the option's `lemma` from the payload, exactly. Only for a fixed expression (a) use the whole expression ("just about", "stepping stone").
+
+ANSWER RULES:
+- Your answers are derived, not official. Never state or imply that they come from an answer key.
+- Work out each answer from the sentence before reading `official_answer`.
+- `confidence` is about the answer only: use "medium" or "low" when another option is also defensible, name that option in `fallback_usage_note`, and set `needs_human_review = true`.
+- Check that the chosen form fits the blank (number, tense, a/an, transitivity). If only one option fits grammatically, say so.
+- The stem is the original text and may contain typos. Do not correct it.
+- If the stem has no blank, it asks for a synonym of the underlined or bold word: match the sense the word has in that sentence, and use the printed words for `collocation_in_stem`.
 - Use ONLY the standardized grammatical labels below for `pos_in_context`:
   - Nouns: `n[C]`, `n[U]`, `n[S]`, `n[P]` (combine with `/` if needed, e.g., `n[C/U]`)
   - Verbs: `vt`, `vi`, `vt/vi`, `v[link]`
@@ -42,7 +53,7 @@ Decision checklist per question:
 1. Determine the required part of speech and grammatical slot at the blank (e.g., singular/plural `n[C]` vs `n[U]`, `vt` vs `vi`, `attributive` vs `predicate` adjective).
 2. Choose the single best option (`predicted_answer`).
 3. Among that option's `candidate_senses`, select the exact `matched_sense_id` matching the sentence meaning.
-4. Extract the exact `collocation_in_stem` (2-5 words around the filled blank, e.g., "The omicron variant", "flight disruptions", "be accessible to").
+4. Extract the exact `collocation_in_stem`: 2-5 consecutive words of the completed sentence that include the answer, e.g., "The omicron variant", "Flight disruptions", "adhering to these precautions". Do not change the word forms.
 5. Classify the main exam trap (`trap_type`):
    - `same_root_confusable`: distractors share a root/stem with the answer (e.g., variance vs variant)
    - `near_synonym`: distractors are semantically close but differ in register/nuance
@@ -50,7 +61,8 @@ Decision checklist per question:
    - `look_alike_spelling`: visually/phonetically similar unrelated words (e.g., cup/coup/cap/cop)
    - `grammar_pos`: tested grammatical form, countability, transitivity, or adj position
    - `context_logic`: pure semantic/contextual reasoning
-6. Write a concise 1-line `brief_note` for EVERY option (A-D) explaining why it fits or fails.
+6. Write `context_cue`: the words in the question that decide the answer. Put double quotes only around words copied from the question.
+7. Write a concise 1-line `brief_note` for EVERY option explaining why it fits or fails: its meaning first, then the reason. Use plain English that a learner can follow. Some questions have three options.
 
 INPUT BATCH JSON:
 {{BATCH_PAYLOAD_JSON}}

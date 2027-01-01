@@ -9,7 +9,7 @@
     "subject_no": 9,
     "session": 5,
     "pages": 8,
-    "source": "past exams/NTU_111.pdf",
+    "source": "past exams/NTU_B_111.pdf",
     "pdf_page_offset": 0,
     "passages": [
       {
@@ -974,7 +974,7 @@
     "subject_no": 9,
     "session": 5,
     "pages": 7,
-    "source": "past exams/NTU_112.pdf",
+    "source": "past exams/NTU_B_112.pdf",
     "pdf_page_offset": 0,
     "passages": [
       {
@@ -1924,7 +1924,7 @@
     "session": 5,
     "pages": 6,
     "pdf_page_offset": 1,
-    "source": "past exams/NTU_113.pdf",
+    "source": "past exams/NTU_B_113.pdf",
     "passages": [
       {
         "id": "NTU_113_P21",
@@ -2858,7 +2858,7 @@
     "subject_no": 9,
     "session": 5,
     "pages": 10,
-    "source": "past exams/NTU_114.pdf",
+    "source": "past exams/NTU_B_114.pdf",
     "pdf_page_offset": 0,
     "passages": [
       {
@@ -3831,7 +3831,7 @@
     "subject_no": 9,
     "session": 5,
     "pages": 8,
-    "source": "past exams/NTU_115.pdf",
+    "source": "past exams/NTU_B_115.pdf",
     "pdf_page_offset": 0,
     "passages": [
       {

@@ -140,6 +140,19 @@ def cmd_prepare(args: argparse.Namespace) -> None:
     ensure_track_b_tables(exam_conn)
 
     vocab_words = {r[0].lower() for r in vocab_conn.execute("SELECT word FROM words")}
+    # build_site_data.py already linked each one-word option to its headword (hurdles -> hurdle, tyros -> tyro)
+    linked: dict[tuple[str, str], str] = {}
+    if vocab_conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'word_exam_occurrences'").fetchone():
+        linked = {
+            (qid, label): word
+            for qid, label, word in vocab_conn.execute(
+                """
+                SELECT o.question_id, o.option_label, w.word
+                FROM word_exam_occurrences o JOIN words w ON w.id = o.word_id
+                WHERE o.is_phrase_token = 0
+                """
+            )
+        }
 
     where_clauses = ["1=1"]
     params: list[Any] = []
@@ -174,7 +187,7 @@ def cmd_prepare(args: argparse.Namespace) -> None:
 
         options_out = []
         for label, otext in opt_rows:
-            lemma = lemmatize_option(otext, vocab_words, oewn_cur)
+            lemma = linked.get((qid, label)) or lemmatize_option(otext, vocab_words, oewn_cur)
             senses_rows = vocab_conn.execute(
                 """
                 SELECT s.id, s.synset_id, s.pos, s.grammar_tags, s.sensenum, s.tagcount, s.definition, s.source

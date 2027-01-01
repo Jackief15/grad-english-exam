@@ -7,3 +7,5 @@ __pycache__/
 .DS_Store
 *.pdf
 past exams/
+# Page images and OCR rendered from exam PDFs
+data/work/

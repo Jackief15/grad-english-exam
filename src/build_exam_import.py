@@ -1,12 +1,16 @@
-"""Convert data/processed/past_exams/NTU_*.md into importable JSON and SQLite.
+"""Convert data/processed/past_exams/<SCHOOL>_*.md into importable JSON and SQLite.
+
+File format: .agents/skills/exam-transcriber/resources/markdown_format.md
 
 Outputs (same folder, exam tables rebuilt on every run):
   exam_questions.json    nested: exam -> sections / passages / questions
   exam_questions.sqlite  exams, exam_passages, exam_questions, exam_options
 
 Answers are never inferred. They are read from answers.csv
-(question_id,answer,answer_source), which is created blank once and
-never overwritten afterwards. Blank answers become NULL.
+(question_id,answer,answer_source). Questions missing from that file are
+appended blank; existing rows are never changed. Blank answers become NULL.
+
+Writing prompts stay in the Markdown only; they have no options to import.
 
 Usage: python3 src/build_exam_import.py [folder]
 """
@@ -19,8 +23,15 @@ from pathlib import Path
 
 DEFAULT_DIR = Path(__file__).resolve().parent.parent / "data" / "processed" / "past_exams"
 INT_FIELDS = {"year_roc", "year_ad", "subject_no", "session", "pages", "pdf_page_offset", "questions"}
-# Checked in order against the section title.
-SECTION_TYPES = [("vocabulary", "vocabulary"), ("structure", "grammar"), ("cloze", "cloze"), ("reading", "reading")]
+EXAM_FILE = re.compile(r"[A-Z]+(_[A-Z0-9]+)*_\d{3}\.md")
+# Checked in order against the lower-cased section title.
+SECTION_TYPES = [
+    ("vocabulary", "vocabulary"), ("詞彙", "vocabulary"), ("字彙", "vocabulary"),
+    ("structure", "grammar"), ("grammar", "grammar"), ("文法", "grammar"),
+    ("cloze", "cloze"), ("綜合測驗", "cloze"), ("克漏字", "cloze"),
+    ("reading", "reading"), ("閱讀", "reading"),
+    ("writing", "writing"), ("essay", "writing"), ("composition", "writing"), ("作文", "writing"), ("寫作", "writing"),
+]
 
 PAGE = re.compile(r"<!-- p\.(\d+) -->")
 SECTION = re.compile(r"## (.+)")
@@ -104,6 +115,8 @@ def parse(path):
             exam["passages"].append(passage)
         elif m := QUESTION.fullmatch(line):
             number = int(m[1])
+            if section["type"] == "writing":
+                raise ValueError(f"{path.name}: Q{number} is inside writing section {section['title']!r}")
             if passage and not passage["q_from"] <= number <= passage["q_to"]:
                 raise ValueError(f"{path.name}: Q{number} is outside {passage['label']}")
             buffer = []
@@ -115,7 +128,7 @@ def parse(path):
         elif question and (m := OPTION.fullmatch(line)):
             question["options"][m[1]] = clean([m[2]])
         elif section and line.startswith("> "):
-            section["instruction"] = line[2:]
+            section["instruction"] = "\n".join(filter(None, [section["instruction"], line[2:]]))
         else:
             buffer.append(line)
         for m in PAGE.finditer(line):
@@ -138,10 +151,14 @@ def parse(path):
 def apply_answers(exams, path):
     questions = {q["id"]: q for e in exams for q in e["questions"]}
     if not path.exists():
-        with path.open("w", encoding="utf-8", newline="") as f:
-            writer = csv.writer(f)
-            writer.writerow(["question_id", "answer", "answer_source"])
-            writer.writerows([qid, "", ""] for qid in questions)
+        path.write_bytes(b"question_id,answer,answer_source\r\n")
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        listed = {row["question_id"] for row in csv.DictReader(f)}
+    if missing := [qid for qid in questions if qid not in listed]:
+        existing = path.read_text(encoding="utf-8-sig")
+        with path.open("a", encoding="utf-8", newline="") as f:
+            f.write("" if existing.endswith("\n") else "\r\n")
+            csv.writer(f).writerows([qid, "", ""] for qid in missing)
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             answer = (row["answer"] or "").strip().upper()
@@ -183,9 +200,10 @@ def write_sqlite(exams, path):
 
 def main():
     folder = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DIR
-    exams = [parse(p) for p in sorted(folder.glob("NTU_*.md"))]
-    if not exams:
-        raise SystemExit(f"No NTU_*.md files in {folder}")
+    files = [p for p in sorted(folder.glob("*.md")) if EXAM_FILE.fullmatch(p.name)]
+    if not files:
+        raise SystemExit(f"No exam files such as NTU_B_115.md in {folder}")
+    exams = [parse(p) for p in files]
     apply_answers(exams, folder / "answers.csv")
     (folder / "exam_questions.json").write_text(json.dumps(exams, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_sqlite(exams, folder / "exam_questions.sqlite")
