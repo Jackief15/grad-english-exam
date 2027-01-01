@@ -1,0 +1,9 @@
+# Large raw offline databases & intermediate indexes (keep local; do not push to GitHub)
+data/raw/
+data/processed/etymology_index.sqlite
+data/processed/kaikki_english_index.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf
+past exams/

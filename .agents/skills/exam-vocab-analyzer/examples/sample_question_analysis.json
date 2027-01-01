@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "model_name": "example-reference",
+  "analyses": [
+    {
+      "question_id": "NTU_111_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "variant",
+      "answer_lemma": "variant",
+      "matched_sense_id": 1042,
+      "matched_synset_id": 105421,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "The omicron variant",
+        "context_cue": "Refers to a specific mutated form/strain of a virus ('first identified... sent infections soaring'), requiring a countable noun designating a distinct version.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "variance",
+          "lemma": "variance",
+          "is_correct": false,
+          "brief_note": "Same Latin root (vari-), but denotes statistical dispersion or disagreement rather than a mutated biological strain."
+        },
+        {
+          "label": "B",
+          "text": "difference",
+          "lemma": "difference",
+          "is_correct": false,
+          "brief_note": "Abstract noun meaning unlikeness; does not collocate with a viral strain name."
+        },
+        {
+          "label": "C",
+          "text": "variant",
+          "lemma": "variant",
+          "is_correct": true,
+          "brief_note": "Countable noun for a distinct form or version of a virus ('omicron variant')."
+        },
+        {
+          "label": "D",
+          "text": "deviation",
+          "lemma": "deviation",
+          "is_correct": false,
+          "brief_note": "Refers to departure from a norm or standard, not a biological strain."
+        }
+      ]
+    }
+  ]
+}

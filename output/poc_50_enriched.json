@@ -1,0 +1,7336 @@
+[
+  {
+    "word": "perspective",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "pɚˈspɛktɪv",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "per-",
+          "canonical": "per-",
+          "raw": "per-",
+          "lang": "Latin",
+          "meaning": "through, thoroughly",
+          "source": "etymology-db (English:perspective)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:specio",
+          "canonical": "-spect- / -spec- / -spic-",
+          "classical": "Latin speciō / specere",
+          "meaning": "to look, see, observe",
+          "source": "etymology-db (English:perspective)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ive",
+          "canonical": "-ive",
+          "raw": "-ive",
+          "lang": "English/Latin",
+          "pos_effect": "adj. / n.",
+          "meaning": "tending to, having the nature of",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*speḱ-"
+      ],
+      "lineage": [
+        "Middle English: perspective",
+        "Medieval Latin: perspectiva",
+        "Latin: perspectivus",
+        "Proto-Italic: *spekjō",
+        "Proto-Indo-European: *spéḱyeti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 119051,
+        "synset_id": 65862,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 6,
+        "definition": "a way of regarding situations or topics etc.",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 119050,
+        "synset_id": 58330,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "the appearance of things relative to one another as determined by their distance from the viewer",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A perspective is a way of looking at or thinking about something.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Perspective is the ability to think about things in a reasonable way.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The book provides a fresh perspective on the lives of young airmen during the war.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The British media give a completely different perspective from CNN.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "linear perspective",
+        "position",
+        "view"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "prospect",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ˈpɹɑspɛkt",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "pro-",
+          "canonical": "pro-",
+          "raw": "pro",
+          "lang": "Latin",
+          "meaning": "forward, forth, in front of",
+          "source": "etymology-db (English:prospect)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:specio",
+          "canonical": "-spect- / -spec- / -spic-",
+          "classical": "Latin speciō / specere",
+          "meaning": "to look, see, observe",
+          "source": "etymology-db (English:prospect)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*speḱ-"
+      ],
+      "lineage": [
+        "Latin: prospectus",
+        "Proto-Italic: *spekjō",
+        "Proto-Indo-European: *spéḱyeti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 127630,
+        "synset_id": 100058,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 10,
+        "definition": "the possibility of future success",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127628,
+        "synset_id": 64767,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 3,
+        "definition": "belief about (or mental picture of) the future",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127629,
+        "synset_id": 81542,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "someone who is considered for something (for an office or prize or honor etc.)",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127632,
+        "synset_id": 35438,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "search for something desirable",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127631,
+        "synset_id": 13679,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "explore for useful or valuable things or substances, such as minerals",
+        "vframes": [
+          "Somebody ----s"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127627,
+        "synset_id": 64708,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "the visual percept of a region",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 127626,
+        "synset_id": 3213,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "a prediction of the course of a disease",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A prospect is what you think will happen in the future.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Your prospects are your chances of moving forward in your job or in your life.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "There's a good prospect of this building being converted into a school.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Immigrants face the prospect of having to accept unskilled jobs at lower wages.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "medical prognosis",
+        "prognosis",
+        "aspect",
+        "panorama",
+        "scene",
+        "view",
+        "vista",
+        "expectation"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "prospector"
+      ]
+    }
+  },
+  {
+    "word": "respective",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ɹɪˈspɛktɪv",
+    "grammar_profile": {
+      "adj": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "re-",
+          "canonical": "re-",
+          "raw": "re-",
+          "lang": "Latin",
+          "meaning": "back, again",
+          "source": "etymology-db (English:respect)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:specio",
+          "canonical": "-spect- / -spec- / -spic-",
+          "classical": "Latin speciō / specere",
+          "meaning": "to look, see, observe",
+          "source": "etymology-db (English:respect)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ive",
+          "canonical": "-ive",
+          "raw": "ive",
+          "lang": "English",
+          "pos_effect": "adj. / n.",
+          "meaning": "tending to, having the nature of",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*speḱ-"
+      ],
+      "lineage": [
+        "Medieval Latin: respectivus",
+        "Latin: respectus"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 135658,
+        "synset_id": 11022,
+        "pos": "adjective satellite",
+        "grammar_tags": [
+          "attributive"
+        ],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "considered individually",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If something is said to be respective, it is relating to particular persons or things.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Adam and Novikovas swapped long-range efforts, neither of which troubled the respective keepers.",
+        "source": "Wiktionary (Kaikki)"
+      },
+      {
+        "sentence": "They returned to their respective places of abode.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "several",
+        "various"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "spectacular",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "spɛkˈtæk.jə.lɚ",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:specio",
+          "canonical": "-spect- / -spec- / -spic-",
+          "classical": "Latin speciō / specere",
+          "meaning": "to look, see, observe",
+          "source": "etymology-db (Latin:spectāculum)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ar",
+          "canonical": "-ar",
+          "raw": "ar",
+          "lang": "English",
+          "pos_effect": "adj.",
+          "meaning": "of the nature of, pertaining to",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*speḱ-"
+      ],
+      "lineage": [],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 153221,
+        "synset_id": 23399,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "sensational in appearance or thrilling in effect",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 153220,
+        "synset_id": 15909,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "characteristic of spectacles or drama",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 153218,
+        "synset_id": 69267,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "a lavishly produced performance",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 153219,
+        "synset_id": 12632,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "having a quality that thrusts itself into attention",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "When something is spectacular, it is very amazing and fascinating, making people surprised and excited about it.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The bridge is spectacular! I have never seen something like it before!",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "a spectacular display of northern lights",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "outstanding",
+        "prominent",
+        "salient",
+        "striking",
+        "dramatic"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "spectacle"
+      ]
+    }
+  },
+  {
+    "word": "conceive",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "kənˈsiːv",
+    "grammar_profile": {
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "com-",
+          "canonical": "com- / con-",
+          "raw": "con-",
+          "lang": "Latin",
+          "meaning": "with, together, thoroughly (col-, cor-, co-)",
+          "source": "etymology-db (English:conceive)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:capio",
+          "canonical": "-cap- / -cep- / -cip- / -ceiv-",
+          "classical": "Latin capiō",
+          "meaning": "to take, seize, hold",
+          "source": "etymology-db (English:conceive)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*keh₂p-",
+        "*-tus"
+      ],
+      "lineage": [
+        "Middle English: conceyven",
+        "Old French: concevoir",
+        "Latin: concipio",
+        "Proto-Italic: *kapjō",
+        "Proto-Indo-European: *kh₂pyéti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 35511,
+        "synset_id": 28179,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 21,
+        "definition": "have the idea for",
+        "vframes": [
+          "Somebody ----s PP",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 35510,
+        "synset_id": 14330,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 10,
+        "definition": "judge or regard; look upon; judge",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Something ----s something Adjective/Noun"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 35509,
+        "synset_id": 980,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 3,
+        "tagcount": 2,
+        "definition": "become pregnant; undergo conception",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you can conceive of a certain situation, you can imagine it.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Someone conceives of an idea when they think of the idea for the first time, and it's their idea: they thought of it themselves, no one told them.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Can you conceive what life would have been like in that time?",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The planners first conceived of the idea of making a large, curved building here in 1998.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s something",
+        "Somebody ----s somebody",
+        "Something ----s something Adjective/Noun"
+      ],
+      "usages": [],
+      "synonyms": [
+        "believe",
+        "consider",
+        "think",
+        "conceptualise",
+        "conceptualize",
+        "gestate"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "concept",
+        "conceiver",
+        "conception",
+        "conceptive"
+      ]
+    }
+  },
+  {
+    "word": "perceive",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "pɚˈsiv",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "per-",
+          "canonical": "per-",
+          "raw": "per",
+          "lang": "Latin",
+          "meaning": "through, thoroughly",
+          "source": "etymology-db (English:perceive)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:capio",
+          "canonical": "-cap- / -cep- / -cip- / -ceiv-",
+          "classical": "Latin capiō",
+          "meaning": "to take, seize, hold",
+          "source": "etymology-db (English:perceive)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*keh₂p-"
+      ],
+      "lineage": [
+        "Middle English: perceiven",
+        "Old French: percevoir",
+        "Latin: percipiō",
+        "Proto-Italic: *kapjō",
+        "Proto-Indo-European: *kh₂pyéti"
+      ],
+      "doublets_related_en": [
+        "capable",
+        "conceive",
+        "deceive",
+        "receive"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 118415,
+        "synset_id": 34707,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 26,
+        "definition": "to become aware of through the senses",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 118414,
+        "synset_id": 12783,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 9,
+        "definition": "become conscious of",
+        "vframes": [
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you perceive something, you notice it through one of your senses (you see it, touch it, smell it, hear it, or taste it); to be aware of something.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you perceive something, you believe it or understand it.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "He was unable to perceive any difference at all in the room after the changes.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Education is widely perceived as a powerful way to improve the quality of life.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s something",
+        "Somebody ----s somebody"
+      ],
+      "usages": [],
+      "synonyms": [
+        "comprehend"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "perceiver",
+        "percipient",
+        "perceptive",
+        "perception",
+        "perceptible"
+      ]
+    }
+  },
+  {
+    "word": "anticipate",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ænˈtɪs.ə.peɪt",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ante-",
+          "canonical": "ante-",
+          "raw": "ante-",
+          "lang": "Latin",
+          "meaning": "before, in front of",
+          "source": "etymology-db (Latin:anticipo)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:capio",
+          "canonical": "-cap- / -cep- / -cip- / -ceiv-",
+          "classical": "Latin capiō",
+          "meaning": "to take, seize, hold",
+          "source": "etymology-db (Latin:anticipo)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ate",
+          "canonical": "-ate",
+          "raw": "-ate",
+          "lang": "English/Latin",
+          "pos_effect": "v. / adj.",
+          "meaning": "to make, cause, or act upon",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*keh₂p-"
+      ],
+      "lineage": [
+        "Latin: anticipātus",
+        "Proto-Italic: *kapjō",
+        "Proto-Indo-European: *kh₂pyéti"
+      ],
+      "doublets_related_en": [
+        "capable"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 7445,
+        "synset_id": 14777,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 8,
+        "definition": "regard something as probable or likely",
+        "vframes": [
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s to INFINITIVE",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 7449,
+        "synset_id": 41316,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 5,
+        "definition": "act in advance of; deal with ahead of time",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 7446,
+        "synset_id": 14790,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 4,
+        "definition": "realize beforehand",
+        "vframes": [
+          "Somebody ----s that CLAUSE"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 7447,
+        "synset_id": 17722,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 3,
+        "definition": "make a prediction about; tell in advance",
+        "vframes": [
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 7448,
+        "synset_id": 30500,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 5,
+        "tagcount": 2,
+        "definition": "be excited or anxious about",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 7444,
+        "synset_id": 7543,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 6,
+        "tagcount": 1,
+        "definition": "be a forerunner of or occur earlier than",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you anticipate something, you think or do something about it before it happens.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The airport will be expanded to meet anticipated growth in air traffic.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "We do not anticipate any major problems with the new system.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something",
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s to INFINITIVE"
+      ],
+      "usages": [],
+      "synonyms": [
+        "expect",
+        "foreknow",
+        "foresee",
+        "previse",
+        "call",
+        "forebode",
+        "foretell",
+        "predict"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "anticipator",
+        "anticipatory",
+        "anticipative"
+      ]
+    }
+  },
+  {
+    "word": "recipient",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ɹəˈsɪp.i.ənt",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "re-",
+          "canonical": "re-",
+          "raw": "re-",
+          "lang": "Latin",
+          "meaning": "back, again",
+          "source": "etymology-db (English:receive)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:capio",
+          "canonical": "-cap- / -cep- / -cip- / -ceiv-",
+          "classical": "Latin capiō",
+          "meaning": "to take, seize, hold",
+          "source": "etymology-db (English:receive)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ent/-ant",
+          "canonical": "-ent / -ant",
+          "raw": "-ent",
+          "lang": "English/Latin",
+          "pos_effect": "n. / adj.",
+          "meaning": "one who performs, or having the quality of",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*keh₂p-"
+      ],
+      "lineage": [
+        "Middle French: récipient",
+        "Latin: recipiēns"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 132716,
+        "synset_id": 80008,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "a person who receives something",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 132715,
+        "synset_id": 66464,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "the semantic role of the animate entity that is passively involved in the happening denoted by the verb in the clause",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A recipient is someone who receives, such as one who receives money, goods or awards.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A recipient is person receiving donor organs or tissues.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "She was the recipient of a new heart after a long operation.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The green colored liquid slowly dripped into the recipient.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "recipient role",
+        "receiver"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "receive"
+      ]
+    }
+  },
+  {
+    "word": "accessible",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "əkˈsɛs.ə.bəl",
+    "grammar_profile": {
+      "adj": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ad-",
+          "canonical": "ad-",
+          "raw": "ad",
+          "lang": "Latin",
+          "meaning": "to, toward (assimilates to ac-, af-, ag-, al-, ap-, ar-, as-, at-)",
+          "source": "etymology-db (English:access)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:cedo",
+          "canonical": "-ced- / -ceed- / -cess-",
+          "classical": "Latin cēdō",
+          "meaning": "to go, yield, withdraw",
+          "source": "etymology-db (English:access)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-able/-ible",
+          "canonical": "-able / -ible",
+          "raw": "ible",
+          "lang": "English",
+          "pos_effect": "adj.",
+          "meaning": "capable of being, worthy of",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Late Latin: accessibilis"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 1264,
+        "synset_id": 286,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "capable of being reached",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 1267,
+        "synset_id": 11847,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "capable of being read with comprehension",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 1266,
+        "synset_id": 3907,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "easily obtained",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 1265,
+        "synset_id": 2772,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "easy to get along with or talk to; friendly",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If something is accessible, you can use it, look at it, enter it, etc.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If someone is accessible, they are friendly and easy to talk to.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "To make it accessible, we'll need to take off some other pieces that are in the way.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The building has been changed to make it wheelchair accessible.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "approachable"
+      ],
+      "antonyms": [
+        "inaccessible"
+      ],
+      "derivatives": [
+        "access",
+        "accessibility"
+      ]
+    }
+  },
+  {
+    "word": "concede",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "kənˈsiːd",
+    "grammar_profile": {
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "com-",
+          "canonical": "com- / con-",
+          "raw": "con-",
+          "lang": "Latin",
+          "meaning": "with, together, thoroughly (col-, cor-, co-)",
+          "source": "etymology-db (English:concede)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:cedo",
+          "canonical": "-ced- / -ceed- / -cess-",
+          "classical": "Latin cēdō",
+          "meaning": "to go, yield, withdraw",
+          "source": "etymology-db (English:concede)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Old French: conceder",
+        "Latin: concēdō",
+        "Proto-Indo-European: *ked-",
+        "Proto-Italic: *kezdō",
+        "Proto-Indo-European: *ḱyesdʰ-",
+        "Proto-Indo-European: *ḱye",
+        "Proto-Indo-European: *ḱe"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 35492,
+        "synset_id": 16231,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 10,
+        "definition": "admit (to a wrongdoing)",
+        "vframes": [
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 35493,
+        "synset_id": 16047,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 6,
+        "definition": "be willing to concede",
+        "vframes": [
+          "Somebody ----s somebody something",
+          "Somebody ----s",
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s to somebody",
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 35495,
+        "synset_id": 37761,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 4,
+        "definition": "give over; surrender or relinquish to the physical control of another",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 35494,
+        "synset_id": 20833,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "acknowledge defeat",
+        "vframes": [
+          "Somebody ----s"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you concede, you admit to something after resisting it.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Kendall conceded defeat once she realized she could not win in a battle of wits.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "He conceded the race once it was clear he could not win.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s something",
+        "Somebody ----s somebody something",
+        "Somebody ----s"
+      ],
+      "usages": [],
+      "synonyms": [
+        "confess",
+        "profess",
+        "grant",
+        "yield",
+        "cede"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "conceding",
+        "concessive",
+        "concession"
+      ]
+    }
+  },
+  {
+    "word": "precede",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "pɹəˈsiːd",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "pre-",
+          "canonical": "pre- (prae-)",
+          "raw": "prae-",
+          "lang": "Latin",
+          "meaning": "before, earlier",
+          "source": "etymology-db (English:precede)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:cedo",
+          "canonical": "-ced- / -ceed- / -cess-",
+          "classical": "Latin cēdō",
+          "meaning": "to go, yield, withdraw",
+          "source": "etymology-db (English:precede)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Proto-Italic: *kezdō",
+        "Proto-Indo-European: *ḱyesdʰ-",
+        "Proto-Indo-European: *ḱye",
+        "Proto-Indo-European: *ḱe"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 125243,
+        "synset_id": 43609,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 9,
+        "definition": "be earlier in time; go back further",
+        "vframes": [
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125244,
+        "synset_id": 43254,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 6,
+        "definition": "come before",
+        "vframes": [
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125242,
+        "synset_id": 39104,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 3,
+        "tagcount": 3,
+        "definition": "be the predecessor of",
+        "vframes": [
+          "Somebody ----s PP",
+          "Somebody ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125241,
+        "synset_id": 33125,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 4,
+        "tagcount": 1,
+        "definition": "move ahead (of others) in time or space",
+        "vframes": [
+          "Somebody ----s",
+          "Something ----s",
+          "Somebody ----s somebody",
+          "Somebody ----s something",
+          "Something ----s somebody",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125240,
+        "synset_id": 17479,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "furnish with a preface or introduction",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "to come before.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "More change has happened in the last 20 years than in the preceding 100.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Each of the above exercises should be immediately preceded by taking a deep breath.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something",
+        "Somebody ----s",
+        "Something ----s",
+        "Somebody ----s somebody"
+      ],
+      "usages": [],
+      "synonyms": [
+        "introduce",
+        "preface",
+        "premise",
+        "lead",
+        "come before",
+        "antecede",
+        "antedate",
+        "forego"
+      ],
+      "antonyms": [
+        "follow",
+        "succeed"
+      ],
+      "derivatives": [
+        "precedent",
+        "precedency",
+        "precedence",
+        "precession",
+        "predecessor"
+      ]
+    }
+  },
+  {
+    "word": "recession",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ɹɪˈsɛʃn̩",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "re-",
+          "canonical": "re-",
+          "raw": "re-",
+          "lang": "Latin",
+          "meaning": "back, again",
+          "source": "etymology-db (English:recession)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:cedo",
+          "canonical": "-ced- / -ceed- / -cess-",
+          "classical": "Latin cēdō",
+          "meaning": "to go, yield, withdraw",
+          "source": "etymology-db (English:recession)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ion/-ation",
+          "canonical": "-ion / -tion / -sion / -ation",
+          "raw": "tiō",
+          "lang": "Latin",
+          "pos_effect": "n.",
+          "meaning": "act, process, result, or state",
+          "source": "etymology-db (Latin:recessiō)"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Latin: recessiō",
+        "Proto-Italic: *kezdō",
+        "Proto-Indo-European: *ḱyesdʰ-",
+        "Proto-Indo-European: *ḱye",
+        "Proto-Indo-European: *ḱe"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 132693,
+        "synset_id": 97521,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "the state of the economy declines; a widespread decline in the GDP and employment and trade lasting from six months to a year",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 132692,
+        "synset_id": 96777,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "a small concavity",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 132691,
+        "synset_id": 77782,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "the withdrawal of the clergy and choir from the chancel to the vestry at the end of a church service",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 132690,
+        "synset_id": 22921,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "the act of ceding back",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 132689,
+        "synset_id": 1082,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "the act of becoming more distant",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A recession is a time when there is less economic activity.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The government is trying to help those who are hard hit by the recession.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "It's difficult to get any work during this recession.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "receding",
+        "ceding back",
+        "recessional",
+        "corner",
+        "niche",
+        "recess"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "recede",
+        "recessional"
+      ]
+    }
+  },
+  {
+    "word": "adverse",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ˈæd.və(ɹ)s",
+    "grammar_profile": {
+      "adj": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ad-",
+          "canonical": "ad-",
+          "raw": "ad-",
+          "lang": "Latin",
+          "meaning": "to, toward (assimilates to ac-, af-, ag-, al-, ap-, ar-, as-, at-)",
+          "source": "etymology-db (English:adverse)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:verto",
+          "canonical": "-vert- / -vers-",
+          "classical": "Latin vertō / vertere",
+          "meaning": "to turn",
+          "source": "etymology-db (English:adverse)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*wert-"
+      ],
+      "lineage": [
+        "Old French: avers",
+        "Latin: adversus",
+        "Proto-Italic: *adwertō",
+        "Proto-Italic: *wertō",
+        "Proto-Indo-European: *wértti"
+      ],
+      "doublets_related_en": [
+        "versus"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 2894,
+        "synset_id": 18925,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "contrary to your interests or welfare",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 2893,
+        "synset_id": 18905,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "in an opposing direction",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If A has an adverse effect on B, A is an unfavorable condition that prevents B from doing something successfully.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Northbound expresses have the hardest work to perform, with adverse grades predominating from Willesden to Tring.",
+        "source": "Wiktionary (Kaikki)"
+      },
+      {
+        "sentence": "adverse circumstances",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "contrary",
+        "inauspicious",
+        "untoward"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "adversity"
+      ]
+    }
+  },
+  {
+    "word": "controversial",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ˌkɑn.tɹəˈvɝ.ʃəl",
+    "grammar_profile": {
+      "adj": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "contra-",
+          "canonical": "contra- / contro-",
+          "raw": "contro-",
+          "lang": "Latin",
+          "meaning": "against, opposite",
+          "source": "prefix_stem_alignment (Latin:controversia)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:verto",
+          "canonical": "-vert- / -vers-",
+          "classical": "Latin vertō / vertere",
+          "meaning": "to turn",
+          "source": "etymology-db (Latin:versus)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-al",
+          "canonical": "-al / -ial / -ual",
+          "raw": "al",
+          "lang": "English",
+          "pos_effect": "adj. / n.",
+          "meaning": "pertaining to, relating to",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Latin: controversia"
+      ],
+      "doublets_related_en": [
+        "controversy"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 37308,
+        "synset_id": 12977,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "marked by or capable of arousing controversy",
+        "vframes": [],
+        "source": "Open English WordNet"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "\"La Traviata\" was more controversial in its day than \"Aida\".",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Brangelina is the most controversial couple in Hollywood.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [],
+      "antonyms": [
+        "uncontroversial"
+      ],
+      "derivatives": [
+        "controversy"
+      ]
+    }
+  },
+  {
+    "word": "divert",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "daɪˈvɝt",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "dis-",
+          "canonical": "dis- / di-",
+          "raw": "di-",
+          "lang": "Latin",
+          "meaning": "apart, away, not (dif-)",
+          "source": "etymology-db (English:divert)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:verto",
+          "canonical": "-vert- / -vers-",
+          "classical": "Latin vertō / vertere",
+          "meaning": "to turn",
+          "source": "etymology-db (English:divert)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*wert-"
+      ],
+      "lineage": [
+        "Middle English: diverten",
+        "Old French: divertir",
+        "Latin: di-",
+        "Proto-Italic: *wertō",
+        "Proto-Indo-European: *wértti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 49036,
+        "synset_id": 34053,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "turn aside; turn away from",
+        "vframes": [
+          "Somebody ----s",
+          "Something ----s"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 49037,
+        "synset_id": 32486,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 2,
+        "definition": "send on a course or in a direction different from the planned or intended one",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Somebody ----s somebody PP",
+          "Somebody ----s something",
+          "Somebody ----s something PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 49039,
+        "synset_id": 40344,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "occupy in an agreeable, entertaining or pleasant fashion",
+        "vframes": [
+          "Somebody ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 49038,
+        "synset_id": 37697,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "withdraw (money) and move into a different location, often secretly and with dishonest intentions",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you divert something, you change its path or flow so that it avoids a place it would have gone.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you try to divert someone, you try to amuse them.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Money and resources were diverted from education into the war effort.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The farmers were diverting water from the river.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Something ----s",
+        "Somebody ----s somebody",
+        "Somebody ----s somebody PP"
+      ],
+      "usages": [],
+      "synonyms": [
+        "deviate",
+        "hive off",
+        "amuse",
+        "disport"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "diversion"
+      ]
+    }
+  },
+  {
+    "word": "versatile",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ˈvɝsətl̩",
+    "grammar_profile": {
+      "adj": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:verto",
+          "canonical": "-vert- / -vers-",
+          "classical": "Latin vertō / vertere",
+          "meaning": "to turn",
+          "source": "etymology-db (ancestor Latin:versātus)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ile",
+          "canonical": "-ile",
+          "raw": "-ile",
+          "lang": "English/Latin",
+          "pos_effect": "adj.",
+          "meaning": "capable of, apt to, relating to",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*wert-"
+      ],
+      "lineage": [
+        "Proto-Italic: *wertō",
+        "Proto-Indo-European: *wértti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 177293,
+        "synset_id": 40606,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "having great diversity or variety",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 177292,
+        "synset_id": 40576,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "changeable or inconstant",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 177291,
+        "synset_id": 36567,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "competent in many areas and able to turn with ease from one thing to another",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 177290,
+        "synset_id": 26678,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "able to move freely in all directions",
+        "vframes": [],
+        "source": "Open English WordNet"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The writer is versatile because he can write romance stories, science fiction stories, and action stories.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "An insect's versatile antennae can move up and down or laterally.",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "various"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "versatility"
+      ]
+    }
+  },
+  {
+    "word": "submit",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "səbˈmɪt",
+    "grammar_profile": {
+      "verb": [
+        "vi",
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "sub-",
+          "canonical": "sub-",
+          "raw": "sub",
+          "lang": "Latin",
+          "meaning": "under, below, up from under (suc-, suf-, sup-, sus-)",
+          "source": "etymology-db (English:submit)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:mitto",
+          "canonical": "-mit- / -miss-",
+          "classical": "Latin mittō",
+          "meaning": "to send, let go",
+          "source": "etymology-db (English:submit)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*mey- (change)"
+      ],
+      "lineage": [
+        "Middle English: submitten",
+        "Latin: submittere",
+        "Proto-Italic: *meitō",
+        "Proto-Indo-European: *meytH-",
+        "Proto-Indo-European: *(s)meyt-"
+      ],
+      "doublets_related_en": [
+        "upsend"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 158875,
+        "synset_id": 17106,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 12,
+        "definition": "refer for judgment or consideration",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158874,
+        "synset_id": 17097,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 8,
+        "definition": "put before",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158877,
+        "synset_id": 20838,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 3,
+        "tagcount": 6,
+        "definition": "yield to the control of another",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158879,
+        "synset_id": 37006,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 4,
+        "definition": "hand over formally",
+        "vframes": [
+          "Somebody ----s somebody with something",
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158881,
+        "synset_id": 41648,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 5,
+        "tagcount": 2,
+        "definition": "refer to another person for decision or judgment",
+        "vframes": [
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158876,
+        "synset_id": 17100,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 6,
+        "tagcount": 2,
+        "definition": "yield to another's wish or opinion",
+        "vframes": [
+          "Somebody ----s to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158873,
+        "synset_id": 14016,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 7,
+        "tagcount": 2,
+        "definition": "accept or undergo, often unwillingly",
+        "vframes": [
+          "Somebody ----s PP",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158878,
+        "synset_id": 20134,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 8,
+        "tagcount": 1,
+        "definition": "make an application as for a job or funding",
+        "vframes": [
+          "Somebody ----s"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158880,
+        "synset_id": 37676,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 9,
+        "tagcount": 0,
+        "definition": "make over as a return",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158872,
+        "synset_id": 14968,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 10,
+        "tagcount": 0,
+        "definition": "accept as inevitable",
+        "vframes": [
+          "Somebody ----s somebody PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you submit something, usually a piece of writing, you give it to somebody to be checked or accepted.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you submit to some authority, you accept that they have power over you.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "They submitted their final report together with recommendations to the president.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Students will submit their application with examples of work already done by March 31.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s somebody PP",
+        "Somebody ----s PP",
+        "Somebody ----s something",
+        "Somebody ----s something to somebody"
+      ],
+      "usages": [],
+      "synonyms": [
+        "reconcile",
+        "resign",
+        "take",
+        "posit",
+        "put forward",
+        "state",
+        "accede",
+        "bow"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "submitter",
+        "submission",
+        "submissive"
+      ]
+    }
+  },
+  {
+    "word": "transmit",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "tɹænsˈmɪt",
+    "grammar_profile": {
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "trans-",
+          "canonical": "trans-",
+          "raw": "trāns-",
+          "lang": "Latin",
+          "meaning": "across, through, beyond",
+          "source": "etymology-db (Latin:trānsmittō)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:mitto",
+          "canonical": "-mit- / -miss-",
+          "classical": "Latin mittō",
+          "meaning": "to send, let go",
+          "source": "etymology-db (Latin:trānsmittō)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle English: transmitten",
+        "Latin: trānsmittō"
+      ],
+      "doublets_related_en": [
+        "oversend"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 168800,
+        "synset_id": 36572,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "transfer to another",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something to somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 168799,
+        "synset_id": 34247,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 2,
+        "definition": "transmit or serve as the medium for transmission",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 168797,
+        "synset_id": 18536,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 2,
+        "definition": "broadcast over the airwaves, as in radio or television",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something PP",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 168798,
+        "synset_id": 25446,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 1,
+        "definition": "send from one person or place to another",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something PP",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you transmit signals or a message, you send it somewhere else electronically.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The radio station will transmit radio waves.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "They transmit the information to them",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something",
+        "Somebody ----s something PP",
+        "Something ----s something",
+        "Somebody ----s something to somebody"
+      ],
+      "usages": [],
+      "synonyms": [
+        "air",
+        "beam",
+        "broadcast",
+        "send",
+        "channel",
+        "channelise",
+        "channelize",
+        "transfer"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "transmitter",
+        "transmittal",
+        "transmission",
+        "transmitting",
+        "transmissible"
+      ]
+    }
+  },
+  {
+    "word": "emission",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ɪˈmɪʃən",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ex-",
+          "canonical": "ex- / e-",
+          "raw": "ex",
+          "lang": "Latin",
+          "meaning": "out, out of, from (ef-)",
+          "source": "etymology-db (English:emission)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:mitto",
+          "canonical": "-mit- / -miss-",
+          "classical": "Latin mittō",
+          "meaning": "to send, let go",
+          "source": "etymology-db (English:emission)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ion/-ation",
+          "canonical": "-ion / -tion / -sion / -ation",
+          "raw": "-sion",
+          "lang": "English/Latin",
+          "pos_effect": "n.",
+          "meaning": "act, process, result, or state",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*mey- (change)"
+      ],
+      "lineage": [
+        "Middle French: émission",
+        "Latin: ēmissiō",
+        "Proto-Italic: *meitō",
+        "Proto-Indo-European: *meytH-",
+        "Proto-Indo-European: *(s)meyt-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 54286,
+        "synset_id": 22977,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 6,
+        "definition": "the act of emitting; causing to flow forth",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 54290,
+        "synset_id": 102053,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "a substance that is emitted or released",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 54288,
+        "synset_id": 94491,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "the release of electrons from parent atoms",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 54289,
+        "synset_id": 94452,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "any of several bodily processes by which substances go out of the body",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 54287,
+        "synset_id": 72270,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "the occurrence of a flow of water (as from a pipe)",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Emissions are the gas, light, sound, etc. that are sent out.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Emission is the sending out of gas, light, sound, etc.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The change prevented the emission of 51.8 million tons of carbon dioxide.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Just over half of the total emissions is due to human activity.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "emanation",
+        "discharge",
+        "expelling"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "emit"
+      ]
+    }
+  },
+  {
+    "word": "permissible",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "pɚˈmɪsɪbl̩",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "per-",
+          "canonical": "per-",
+          "raw": "per",
+          "lang": "Latin",
+          "meaning": "through, thoroughly",
+          "source": "etymology-db (English:permit)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:mitto",
+          "canonical": "-mit- / -miss-",
+          "classical": "Latin mittō",
+          "meaning": "to send, let go",
+          "source": "etymology-db (English:permit)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-able/-ible",
+          "canonical": "-able / -ible",
+          "raw": "-ible",
+          "lang": "English/Latin",
+          "pos_effect": "adj.",
+          "meaning": "capable of being, worthy of",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*mey- (change)"
+      ],
+      "lineage": [
+        "Middle English: permyssyble",
+        "Old French: permissible",
+        "Medieval Latin: permissibilis"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 118808,
+        "synset_id": 29923,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "that may be permitted especially as according to rule",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 118809,
+        "synset_id": 29936,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "that may be accepted or conceded",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If something is permissible, it is permitted to be done.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "a kind of speculation that was permissible in cosmology but inadmissible in medicine",
+        "source": "Open English WordNet"
+      },
+      {
+        "sentence": "The units will be allowed to run up to 90 m.p.h. between Chelmsford and Colchester, but their maximum speed of 100 m.p.h. is not permissible on the G.E. line.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "allowable"
+      ],
+      "antonyms": [
+        "impermissible"
+      ],
+      "derivatives": [
+        "permit",
+        "permissibility"
+      ]
+    }
+  },
+  {
+    "word": "prescribe",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "pɹɪˈskɹaɪb",
+    "grammar_profile": {
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "pre-",
+          "canonical": "pre- (prae-)",
+          "raw": "prae",
+          "lang": "Latin",
+          "meaning": "before, earlier",
+          "source": "etymology-db (Latin:praescribere)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:scribo",
+          "canonical": "-scrib- / -script-",
+          "classical": "Latin scrībō",
+          "meaning": "to write",
+          "source": "etymology-db (Latin:praescribere)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*(s)kreybʰ-"
+      ],
+      "lineage": [
+        "Latin: praescribere",
+        "Proto-Italic: *skreiβō",
+        "Proto-Indo-European: *(s)kreybʰ-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 125751,
+        "synset_id": 15204,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 7,
+        "definition": "issue commands or orders for",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125753,
+        "synset_id": 20125,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "recommend as beneficial",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 125752,
+        "synset_id": 20121,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "(medicine) order the use of (a treatment, medicine, etc.), usually by written prescription",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If a doctor prescribes you a medicine or treatment, they tell you what medicine or treatment to use.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If someone prescribes a rule or a way to do something, they are telling people to follow that rule or do something a certain way.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The doctor will prescribe me some tablets.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "We have to follow what the law prescribes.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "dictate",
+        "order"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "prescriptive",
+        "prescription"
+      ]
+    }
+  },
+  {
+    "word": "subscribe",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "səbˈskɹaɪb",
+    "grammar_profile": {
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "sub-",
+          "canonical": "sub-",
+          "raw": "sub-",
+          "lang": "Latin",
+          "meaning": "under, below, up from under (suc-, suf-, sup-, sus-)",
+          "source": "etymology-db (Latin:subscrībō)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:scribo",
+          "canonical": "-scrib- / -script-",
+          "classical": "Latin scrībō",
+          "meaning": "to write",
+          "source": "etymology-db (Latin:subscrībō)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*(s)kreybʰ-"
+      ],
+      "lineage": [
+        "Middle English: subscriben",
+        "Latin: subscrībō"
+      ],
+      "doublets_related_en": [
+        "underwrite"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 158938,
+        "synset_id": 37504,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "offer to buy, as of stocks and shares",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158935,
+        "synset_id": 18897,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "mark with one's signature; write one's name (on)",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s PP",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158936,
+        "synset_id": 16051,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "adopt as a belief",
+        "vframes": [
+          "Somebody ----s PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158939,
+        "synset_id": 37507,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "pay (an amount of money) as a contribution to a charity or service, especially at regular intervals",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158937,
+        "synset_id": 36262,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "receive or obtain regularly",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "To sign up to have copies of a publication, such as a newspaper or a magazine, delivered for a period of time.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "To pay for the provision of a service, such as Internet access or a cell phone plan.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Would you like to subscribe or subscribe a friend to our new magazine, Lexicography Illustrated?",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "I don’t subscribe to that theory.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s PP",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "sign",
+        "support",
+        "subscribe to",
+        "take",
+        "pledge"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "subscriber",
+        "subscription"
+      ]
+    }
+  },
+  {
+    "word": "manuscript",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ˈmænjəˌskɹɪpt",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "classical_compound",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:manus",
+          "canonical": "manu- / -man-",
+          "classical": "Latin manus",
+          "meaning": "hand",
+          "source": "etymology-db (English:manuscript)"
+        },
+        {
+          "key": "latin:scribo",
+          "canonical": "-scrib- / -script-",
+          "classical": "Latin scrībō",
+          "meaning": "to write",
+          "source": "etymology-db (English:manuscript)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Medieval Latin: manuscriptum",
+        "Proto-Italic: *manus",
+        "Proto-Indo-European: *méh₂r̥",
+        "Proto-Indo-European: *meh₂-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 98516,
+        "synset_id": 66855,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "the form of a literary work submitted for publication",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 98517,
+        "synset_id": 66857,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "handwritten book or document",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A manuscript is something that is written by hand instead of being printed by machines.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A book or any other document written by hand, not made by a machine",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "ms",
+        "holograph"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "abrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "əˈbɹʌpt",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ],
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ab-",
+          "canonical": "ab-",
+          "raw": "ab",
+          "lang": "Latin",
+          "meaning": "away, from, off",
+          "source": "etymology-db (English:abrupt)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:rumpo",
+          "canonical": "-rupt-",
+          "classical": "Latin rumpō",
+          "meaning": "to break, burst",
+          "source": "etymology-db (English:abrupt)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*Hrewp-"
+      ],
+      "lineage": [
+        "Latin: abruptus",
+        "Proto-Italic: *rumpō",
+        "Proto-Indo-European: *Hrunépti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 836,
+        "synset_id": 37477,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 3,
+        "definition": "marked by sudden changes in subject and sharp transitions",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 838,
+        "synset_id": 21257,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 2,
+        "definition": "exceedingly sudden and unexpected",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 837,
+        "synset_id": 21285,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "dangerously steep",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 835,
+        "synset_id": 13584,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "surprisingly and unceremoniously brusque in manner",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "An abrupt action is one that is sudden, or not expected.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "An abrupt landscape is one with sudden steep changes.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "We came to a halt because we could not pass the abrupt cliffs.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "There was an abrupt change in the weather, and it started raining before we could get home.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "disconnected",
+        "precipitous",
+        "sharp"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "abruptness"
+      ]
+    }
+  },
+  {
+    "word": "corrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "kəˈɹʌpt",
+    "grammar_profile": {
+      "adj": [],
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "com-",
+          "canonical": "com- / con-",
+          "raw": "com-",
+          "lang": "Latin",
+          "meaning": "with, together, thoroughly (col-, cor-, co-)",
+          "source": "etymology-db (English:corrupt)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:rumpo",
+          "canonical": "-rupt-",
+          "classical": "Latin rumpō",
+          "meaning": "to break, burst",
+          "source": "etymology-db (English:corrupt)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*Hrewp-"
+      ],
+      "lineage": [
+        "Middle English: corrupten",
+        "Latin: corruptus",
+        "Proto-Italic: *rumpō",
+        "Proto-Indo-European: *Hrunépti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 38355,
+        "synset_id": 13288,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 3,
+        "definition": "lacking in integrity",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38354,
+        "synset_id": 41512,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "corrupt morally or by intemperance or sensuality",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Something ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38353,
+        "synset_id": 37302,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "make illegal payments to in exchange for favors or influence",
+        "vframes": [
+          "Somebody ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38356,
+        "synset_id": 37841,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "not straight; dishonest or immoral or evasive",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38352,
+        "synset_id": 26846,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "place under suspicion or cast doubt upon",
+        "vframes": [
+          "Somebody ----s something",
+          "Something ----s somebody",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38357,
+        "synset_id": 29811,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "containing errors or alterations",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38351,
+        "synset_id": 4333,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "alter from the original",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38358,
+        "synset_id": 20123,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "touched by rot or decay",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If someone is corrupt, they are weak in morals; it is depraved or perverted.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If something is corrupt, it is not correct; it is with lots of errors in it.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "It turned out that the program was corrupt – that's why it wouldn't open.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The Government here is corrupt, so we'll move to escape them.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something",
+        "Something ----s somebody",
+        "Something ----s something",
+        "Somebody ----s somebody"
+      ],
+      "usages": [
+        "‘corrupt’ is archaic"
+      ],
+      "synonyms": [
+        "spoil",
+        "cloud",
+        "defile",
+        "sully",
+        "taint",
+        "bribe",
+        "buy",
+        "grease one's palms"
+      ],
+      "antonyms": [
+        "incorrupt"
+      ],
+      "derivatives": [
+        "corruption",
+        "corruptive",
+        "corruptible",
+        "corruptness"
+      ]
+    }
+  },
+  {
+    "word": "disrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "dɪsˈɹʌpt",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "dis-",
+          "canonical": "dis- / di-",
+          "raw": "di-",
+          "lang": "Latin",
+          "meaning": "apart, away, not (dif-)",
+          "source": "etymology-db (English:disrupt)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:rumpo",
+          "canonical": "-rupt-",
+          "classical": "Latin rumpō",
+          "meaning": "to break, burst",
+          "source": "etymology-db (English:disrupt)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*Hrewp-"
+      ],
+      "lineage": [
+        "Latin: disruptus",
+        "Proto-Italic: *rumpō",
+        "Proto-Indo-European: *Hrunépti"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 48566,
+        "synset_id": 15637,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 5,
+        "definition": "make a break in",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s somebody",
+          "Somebody ----s something",
+          "Something ----s somebody",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 48565,
+        "synset_id": 12183,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 2,
+        "definition": "throw into disorder",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Somebody ----s something",
+          "Something ----s somebody",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 48564,
+        "synset_id": 11635,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "interfere in someone else's activity",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "When you disrupt something, you interrupt it, causing it to be paused or even stopped.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The strike disrupted the normal livelihood of the people working here.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The heavy snow disrupted the operations of the airport.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s somebody",
+        "Somebody ----s something",
+        "Something ----s somebody",
+        "Something ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "interrupt",
+        "break up",
+        "cut off"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "disruption",
+        "disruptive"
+      ]
+    }
+  },
+  {
+    "word": "induce",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "ɪnˈduːs",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "in-",
+          "canonical": "in- / im-",
+          "raw": "in",
+          "lang": "Latin",
+          "meaning": "in, into, on (or 'not' as negative prefix)",
+          "source": "etymology-db (English:induce)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:duco",
+          "canonical": "-duc- / -duct-",
+          "classical": "Latin dūcō",
+          "meaning": "to lead, bring",
+          "source": "etymology-db (English:induce)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*dewk-"
+      ],
+      "lineage": [
+        "Middle English: enducen",
+        "Latin: indūcere",
+        "Proto-Italic: *doukō",
+        "Proto-Indo-European: *déwkti"
+      ],
+      "doublets_related_en": [
+        "abduce",
+        "adduce",
+        "conduce",
+        "deduce",
+        "produce",
+        "reduce"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 83149,
+        "synset_id": 28317,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 11,
+        "definition": "cause to arise",
+        "vframes": [
+          "Somebody ----s something",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 83148,
+        "synset_id": 15521,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 6,
+        "definition": "cause to do; cause to act in a specified manner",
+        "vframes": [
+          "Somebody ----s somebody INFINITIVE",
+          "Somebody ----s somebody to INFINITIVE"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 83150,
+        "synset_id": 28324,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 5,
+        "definition": "cause to occur rapidly",
+        "vframes": [
+          "Somebody ----s something",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 83147,
+        "synset_id": 13502,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 2,
+        "definition": "reason or establish by induction",
+        "vframes": [
+          "Somebody ----s that CLAUSE"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 83151,
+        "synset_id": 29587,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "produce electric current by electrostatic or magnetic processes",
+        "vframes": [
+          "Somebody ----s something",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you induce something, you make it happen.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Soft lighting is often used for in restaurants to induce a feeling of relaxation.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "He was given a drug which would normally induce sleep, but it had no effect on him.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s somebody INFINITIVE",
+        "Somebody ----s somebody to INFINITIVE",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "cause",
+        "get",
+        "have",
+        "make",
+        "stimulate",
+        "bring on",
+        "hasten",
+        "rush"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "inducer",
+        "inducing",
+        "inducive",
+        "induction",
+        "inducement"
+      ]
+    }
+  },
+  {
+    "word": "contradict",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "kɒntɹəˈdɪkt",
+    "grammar_profile": {
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "contra-",
+          "canonical": "contra- / contro-",
+          "raw": "contrā-",
+          "lang": "Latin",
+          "meaning": "against, opposite",
+          "source": "etymology-db (Latin:contrādīcō)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:dico",
+          "canonical": "-dict-",
+          "classical": "Latin dīcō",
+          "meaning": "to say, speak, declare",
+          "source": "etymology-db (Latin:contrādīcō)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*deyḱ-"
+      ],
+      "lineage": [
+        "Latin: contradictus"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 37162,
+        "synset_id": 42748,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 5,
+        "definition": "be in contradiction with",
+        "vframes": [
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 37160,
+        "synset_id": 16298,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "deny the truth of",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 37161,
+        "synset_id": 15601,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "be resistant to",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 37159,
+        "synset_id": 13972,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "prove negative; show to be false",
+        "vframes": [
+          "Somebody ----s that CLAUSE",
+          "Somebody ----s something",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you contradict something, you deny the truth of a statement.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The prime minister contradicted herself during her speech.",
+        "source": "Wiktionary (Kaikki)"
+      },
+      {
+        "sentence": "Everything he says contradicts me.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s something",
+        "Something ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "negate",
+        "contravene",
+        "controvert",
+        "oppose",
+        "belie"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "contradictory",
+        "contradiction"
+      ]
+    }
+  },
+  {
+    "word": "distract",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "dɪsˈtɹækt",
+    "grammar_profile": {
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "dis-",
+          "canonical": "dis- / di-",
+          "raw": "dis-",
+          "lang": "Latin",
+          "meaning": "apart, away, not (dif-)",
+          "source": "etymology-db (English:distract)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:traho",
+          "canonical": "-tract-",
+          "classical": "Latin trahō",
+          "meaning": "to draw, pull, drag",
+          "source": "etymology-db (English:distract)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Latin: distractus",
+        "Proto-Italic: *traɣō",
+        "Proto-Indo-European: *tregʰ-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 48817,
+        "synset_id": 30317,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 3,
+        "definition": "draw someone's attention away from something",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Something ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 48818,
+        "synset_id": 29947,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "disturb in mind or make uneasy or cause to be worried or alarmed",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Something ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you distract someone, you make them pay attention to something different than what they were paying attention to before.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The crowd was distracted by a helicopter hovering over the stadium when the only goal of the game was scored.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The performance is likely to distract Sue",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s somebody",
+        "Something ----s somebody"
+      ],
+      "usages": [],
+      "synonyms": [
+        "deflect",
+        "cark",
+        "disorder",
+        "disquiet",
+        "perturb",
+        "trouble",
+        "unhinge"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "distraction"
+      ]
+    }
+  },
+  {
+    "word": "subjective",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark",
+    "ipa": "səbˈdʒɛktɪv",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "sub-",
+          "canonical": "sub-",
+          "raw": "sub",
+          "lang": "Latin",
+          "meaning": "under, below, up from under (suc-, suf-, sup-, sus-)",
+          "source": "etymology-db (English:subject)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:iacio",
+          "canonical": "-ject-",
+          "classical": "Latin iaciō",
+          "meaning": "to throw, cast",
+          "source": "etymology-db (English:subject)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ive",
+          "canonical": "-ive",
+          "raw": "ive",
+          "lang": "English",
+          "pos_effect": "adj. / n.",
+          "meaning": "tending to, having the nature of",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*(H)yeh₁-"
+      ],
+      "lineage": [],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 158753,
+        "synset_id": 27964,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 10,
+        "definition": "taking place within the mind and modified by individual bias",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 158754,
+        "synset_id": 23298,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "of a mental act performed entirely within the mind",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Related to subjects, not objects. (A subject is one who perceives or is aware; an object is the thing perceived or the thing that the subject is aware of.)",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Formed, as in opinions, by feelings or intuition, not by seeing or reasoning.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "a subjective judgment",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "immanent"
+      ],
+      "antonyms": [
+        "objective"
+      ],
+      "derivatives": [
+        "subjectivity",
+        "subjectiveness"
+      ]
+    }
+  },
+  {
+    "word": "aggression",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "əˈɡɹɛʃən",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "ad-",
+          "canonical": "ad-",
+          "raw": "ad",
+          "lang": "Latin",
+          "meaning": "to, toward (assimilates to ac-, af-, ag-, al-, ap-, ar-, as-, at-)",
+          "source": "etymology-db (English:aggress)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:gradior",
+          "canonical": "-grad- / -gress-",
+          "classical": "Latin gradior",
+          "meaning": "to step, walk, go",
+          "source": "etymology-db (English:aggress)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ion/-ation",
+          "canonical": "-ion / -tion / -sion / -ation",
+          "raw": "ion",
+          "lang": "English",
+          "pos_effect": "n.",
+          "meaning": "act, process, result, or state",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle French: aggression",
+        "Latin: aggressio"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 3584,
+        "synset_id": 58245,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "a disposition to behave aggressively",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 3585,
+        "synset_id": 72924,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "a feeling of hostility that arouses thoughts of attack",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 3581,
+        "synset_id": 18425,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "violent action that is hostile and usually unprovoked",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 3583,
+        "synset_id": 22706,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "the act of initiating hostilities",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 3582,
+        "synset_id": 22454,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "deliberately unfriendly behavior",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Aggression is a forceful and unprovoked attack, either verbal or physical.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "When he shouted at her, it was a kind of aggression.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Control, dispossession, violence, and tyranny are not “defensive”: they are part of an organized, ongoing aggression.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "hostility",
+        "aggressiveness"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "aggress"
+      ]
+    }
+  },
+  {
+    "word": "browse",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "bɹaʊz",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ],
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "old french:brost",
+          "canonical": "Old French: brost",
+          "classical": "Old French brost",
+          "meaning": "",
+          "source": "etymology-db (ancestor Old French:brost)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle English: browsen",
+        "Old French: brouster",
+        "Frankish: *brust",
+        "Proto-Germanic: *brustiz",
+        "Proto-Indo-European: *bʰrews-"
+      ],
+      "doublets_related_en": [
+        "brut",
+        "breast",
+        "brush"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 21998,
+        "synset_id": 77824,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "vegetation (such as young shoots, twigs, and leaves) that is suitable for animals to eat",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 22002,
+        "synset_id": 37906,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "shop around; not necessarily buying",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 21997,
+        "synset_id": 67695,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "reading superficially or at random",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 22001,
+        "synset_id": 27368,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "feed as in a meadow or pasture",
+        "vframes": [
+          "Something ----s"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 21996,
+        "synset_id": 16518,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "the act of feeding by continual nibbling",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 22000,
+        "synset_id": 23741,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "look around casually and randomly, without seeking anything in particular",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 21999,
+        "synset_id": 21718,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "eat lightly, try different dishes",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "When you browse something, you will quickly look through it in a casual manner without actually knowing what you are looking for.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "When you browse the Internet, you look through websites with a web browser.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "I was browsing the store's catalog when I saw a sofa on sale.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "I went to the library and browsed the physics section.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s PP",
+        "Somebody ----s something",
+        "Something ----s"
+      ],
+      "usages": [],
+      "synonyms": [
+        "browsing",
+        "graze",
+        "surf",
+        "crop",
+        "pasture",
+        "range",
+        "shop"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "browser"
+      ]
+    }
+  },
+  {
+    "word": "canvas",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈkæn.vəs",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "ancient greek:κανναβις",
+          "canonical": "Ancient Greek: κάνναβις",
+          "classical": "Ancient Greek κάνναβις",
+          "meaning": "",
+          "source": "etymology-db (ancestor Ancient Greek:κάνναβις)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle English: canevas",
+        "Old Northern French: canevas",
+        "Latin: cannabis",
+        "Ancient Greek: κάνναβις"
+      ],
+      "doublets_related_en": [
+        "cannabis",
+        "hemp",
+        "canvass"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 25157,
+        "synset_id": 46930,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 7,
+        "definition": "a heavy, closely woven fabric",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25161,
+        "synset_id": 46934,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 3,
+        "definition": "an oil painting on canvas fabric",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25162,
+        "synset_id": 100220,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "the setting for a narrative or fictional or dramatic account",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25159,
+        "synset_id": 46936,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 4,
+        "tagcount": 1,
+        "definition": "a tent made of canvas fabric",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25163,
+        "synset_id": 23224,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "cover with canvas",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25160,
+        "synset_id": 55152,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "a large piece of fabric (usually canvas fabric) by means of which wind is used to propel a sailing vessel",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 25158,
+        "synset_id": 46932,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 6,
+        "tagcount": 0,
+        "definition": "the mat that forms the floor of the ring in which boxers or professional wrestlers compete",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A canvas is a type of hard, rough cloth used for making sails, tents, and painted on.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Canvas that is stretched out on a frame to be painted on.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The life in rural France served as a canvas for Ted F. Adams' Around the Tree.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "A good artist chooses his or her own canvas.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "canvass",
+        "canvas tent",
+        "sail",
+        "sheet"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "clause",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "klɔːz",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:claudo",
+          "canonical": "-clud- / -clus- / -claus-",
+          "classical": "Latin claudō",
+          "meaning": "to shut, close",
+          "source": "etymology-db (Latin:clausula)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*(s)kleh₂w-"
+      ],
+      "lineage": [
+        "Middle English: clause",
+        "Old French: clause",
+        "Medieval Latin: clausa",
+        "Latin: clausus",
+        "Proto-Italic: *klaudō",
+        "Proto-Indo-European: *(s)kleh₂w-"
+      ],
+      "doublets_related_en": [
+        "close"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 31532,
+        "synset_id": 66368,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "(grammar) an expression including a subject and predicate functioning as a part of a complex sentence",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 31533,
+        "synset_id": 66783,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "a separate section of a legal document (as a statute or contract or will)",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A clause is a section in a contract or other legal document.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A clause is a group of words that usually includes a subject and a predicate. In English, the subject usually comes before the predicate.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The author's contract contained a clause giving him creative control over the films.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The last clause in the sentence is hard to understand without knowing some background.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "article"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "clausal"
+      ]
+    }
+  },
+  {
+    "word": "correspondent",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˌkɔɹɪˈspɑndənt",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "com-",
+          "canonical": "com- / con-",
+          "raw": "com-",
+          "lang": "Latin",
+          "meaning": "with, together, thoroughly (col-, cor-, co-)",
+          "source": "etymology-db (English:correspond)"
+        },
+        {
+          "key": "re-",
+          "canonical": "re-",
+          "raw": "re",
+          "lang": "Latin",
+          "meaning": "back, again",
+          "source": "etymology-db (Latin:respondeo)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:spondeo",
+          "canonical": "-spond- / -spons-",
+          "classical": "Latin spondeō",
+          "meaning": "to pledge, promise, answer",
+          "source": "etymology-db (Latin:respondeo)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ent/-ant",
+          "canonical": "-ent / -ant",
+          "raw": "ent",
+          "lang": "English",
+          "pos_effect": "n. / adj.",
+          "meaning": "one who performs, or having the quality of",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*spend-"
+      ],
+      "lineage": [
+        "Medieval Latin: correspondēns"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 38311,
+        "synset_id": 81979,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 3,
+        "definition": "someone who communicates by means of letters",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38312,
+        "synset_id": 81980,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 2,
+        "definition": "a journalist employed to provide news stories for newspapers or broadcast media",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 38313,
+        "synset_id": 34183,
+        "pos": "adjective satellite",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "similar or equivalent in some respects though otherwise dissimilar",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A correspondent is a journalist who is hired to report for a newspaper or any other broadcasting organization.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Both kála and kalánka have widespread correspondents in the western Mediterranean Romance languages.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "letter writer",
+        "newswriter",
+        "analogous"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "correspond",
+        "correspondence"
+      ]
+    }
+  },
+  {
+    "word": "debris",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "dəˈbɹiː",
+    "grammar_profile": {
+      "noun": [
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "de-",
+          "canonical": "de-",
+          "raw": "dé-",
+          "lang": "Latin / French",
+          "meaning": "down, away, off, completely",
+          "source": "etymology-db (English:debris)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "old french:brisier",
+          "canonical": "-bris-",
+          "classical": "Old French brisier",
+          "meaning": "to break, crush",
+          "source": "etymology-db (English:debris)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "French: débris",
+        "Middle French: debriser",
+        "Old French: debrisier",
+        "Frankish: *bristijan",
+        "Proto-Germanic: *brestaną",
+        "Proto-Indo-European: *bʰrest-",
+        "Frankish: *bristan"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 43508,
+        "synset_id": 102085,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 5,
+        "definition": "the remains of something that has been destroyed or broken up",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "The bits of something that are left after an object has been destroyed; rubble, wreckage.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Litter or trash that has been discarded.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "There was a lot of debris after the building was demolished.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Look at all the debris in the gutters!.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "detritus",
+        "dust",
+        "junk",
+        "rubble"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "dialect",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈdaɪ.əˌlɛkt",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "dia-",
+          "canonical": "dia-",
+          "raw": "διά",
+          "lang": "Ancient Greek",
+          "meaning": "through, across, between",
+          "source": "etymology-db (English:dialect)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "ancient greek:λεγω",
+          "canonical": "-lect- / -log-",
+          "classical": "Ancient Greek λέγω (légō)",
+          "meaning": "to speak, choose, gather",
+          "source": "etymology-db (English:dialect)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*leǵ-"
+      ],
+      "lineage": [
+        "Middle French: dialecte",
+        "Latin: dialectos",
+        "Ancient Greek: διάλεκτος",
+        "Latin: dialectus",
+        "Proto-Hellenic: *légō",
+        "Proto-Indo-European: *leǵ-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 46464,
+        "synset_id": 70781,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 6,
+        "definition": "the usage or vocabulary that is characteristic of a specific group of people",
+        "vframes": [],
+        "source": "Open English WordNet"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The dialect of the southern United States is quite different from that of the North.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "It has been said that a language is a dialect with an army and navy.",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "accent",
+        "idiom"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "dialectal"
+      ]
+    }
+  },
+  {
+    "word": "productivity",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˌpɹoʊdʌkˈtɪvəti",
+    "grammar_profile": {
+      "noun": [
+        "n[U]",
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "pro-",
+          "canonical": "pro-",
+          "raw": "prō-",
+          "lang": "Latin",
+          "meaning": "forward, forth, in front of",
+          "source": "etymology-db (English:produce)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:duco",
+          "canonical": "-duc- / -duct-",
+          "classical": "Latin dūcō",
+          "meaning": "to lead, bring",
+          "source": "etymology-db (English:produce)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ive",
+          "canonical": "-ive",
+          "raw": "ive",
+          "lang": "English",
+          "pos_effect": "adj. / n.",
+          "meaning": "tending to, having the nature of",
+          "source": "MorphyNet"
+        },
+        {
+          "key": "-ity",
+          "canonical": "-ity",
+          "raw": "ity",
+          "lang": "English",
+          "pos_effect": "n.",
+          "meaning": "state, condition, or quality",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*dewk-",
+        "*pro-"
+      ],
+      "lineage": [],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 126900,
+        "synset_id": 60733,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 13,
+        "definition": "the quality of being productive or having the power to produce",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 126901,
+        "synset_id": 96500,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "(economics) the ratio of the quantity and quality of units produced to the labor per unit of time",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Productivity is the said to be how productive or efficient something or someone is.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "You can see the computer age everywhere but in the productivity statistics.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "productiveness"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "productive"
+      ]
+    }
+  },
+  {
+    "word": "sensation",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "sɛnˈseɪʃən",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:sentio",
+          "canonical": "-sent- / -sens-",
+          "classical": "Latin sentiō",
+          "meaning": "to feel, perceive",
+          "source": "etymology-db (Latin:sensatio)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ion/-ation",
+          "canonical": "-ion / -tion / -sion / -ation",
+          "raw": "ation",
+          "lang": "English",
+          "pos_effect": "n.",
+          "meaning": "act, process, result, or state",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*sent- (feel)",
+        "*-tus"
+      ],
+      "lineage": [
+        "Latin: sensus"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 144587,
+        "synset_id": 63630,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 14,
+        "definition": "an unelaborated elementary awareness of stimulation",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144590,
+        "synset_id": 80800,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "someone who is dazzlingly skilled in any field",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144589,
+        "synset_id": 72739,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "a general feeling of excitement and heightened interest",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144591,
+        "synset_id": 97647,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "a state of widespread public excitement and interest",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144588,
+        "synset_id": 63321,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "the faculty through which the external world is apprehended",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A sensation is a feeling one experiences.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A sensation is a widespread reaction of interest or excitement.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Her debut created a sensation among theatre-goers.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "I have a tingling sensation in my arm.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "aesthesis",
+        "esthesis",
+        "sense datum",
+        "sense experience",
+        "sense impression",
+        "sense",
+        "sensory faculty",
+        "sentience"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "sense"
+      ]
+    }
+  },
+  {
+    "word": "sequence",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈsiːkwəns",
+    "grammar_profile": {
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ],
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:sequor",
+          "canonical": "-sequ- / -secut-",
+          "classical": "Latin sequor",
+          "meaning": "to follow",
+          "source": "etymology-db (ancestor Latin:sequēns)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ence/-ance",
+          "canonical": "-ence / -ance",
+          "raw": "-ence",
+          "lang": "English/Latin",
+          "pos_effect": "n.",
+          "meaning": "state, quality, or action",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*sekʷ-"
+      ],
+      "lineage": [
+        "Middle English: sequence",
+        "French: sequence",
+        "Late Latin: sequentia",
+        "Latin: sequens",
+        "Proto-Italic: *sekʷōr",
+        "Proto-Indo-European: *sekʷ-"
+      ],
+      "doublets_related_en": [
+        "sequent"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 144903,
+        "synset_id": 77875,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 13,
+        "definition": "serial arrangement in which things follow in logical order or a recurrent pattern",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144901,
+        "synset_id": 60212,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 2,
+        "tagcount": 3,
+        "definition": "a following of one thing after another in time",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144900,
+        "synset_id": 55417,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 3,
+        "tagcount": 3,
+        "definition": "film consisting of a succession of related shots that develop a given subject in a movie",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144899,
+        "synset_id": 19121,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[U]"
+        ],
+        "sensenum": 4,
+        "tagcount": 3,
+        "definition": "the action of following in order",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144904,
+        "synset_id": 13869,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "arrange in a sequence",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144905,
+        "synset_id": 17760,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "determine the order of constituents in",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 144902,
+        "synset_id": 71768,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "several repetitions of a melodic phrase in different keys",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A sequence is a set of things in a specific order.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A sequence is a part of a movie or a story.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The sequence of feelings is: anger followed by sadness and finally calm.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "Unless the data is sent in the correct sequence, it will not be usable.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "succession",
+        "episode",
+        "chronological sequence",
+        "chronological succession",
+        "successiveness"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "sequencer",
+        "sequential"
+      ]
+    }
+  },
+  {
+    "word": "airway",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈɛə.weɪ",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "compound",
+      "prefixes": [],
+      "roots": [],
+      "suffixes": [],
+      "compounds": [
+        "air",
+        "way"
+      ],
+      "pie_roots": [],
+      "lineage": [],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 4088,
+        "synset_id": 43177,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "a duct that provides ventilation (as in mines)",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 4090,
+        "synset_id": 78039,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "a designated route followed by airplanes in flying from one airport to another",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 4089,
+        "synset_id": 62584,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "the passages through which air enters and leaves the body",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 4087,
+        "synset_id": 43160,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 4,
+        "tagcount": 0,
+        "definition": "a commercial enterprise that provides scheduled flights for passengers",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "The airway in our body refers to the trachea.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "An airway is a path an aircraft takes.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "But British Airways Flight 112 made the trek in under five hours, setting a new record for the fastest subsonic commercial flight across the Atlantic Ocean.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "airline",
+        "airline business",
+        "air duct",
+        "air passage",
+        "respiratory tract",
+        "air lane",
+        "flight path",
+        "skyway"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "alienate",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈeɪ.li.ə.neɪt",
+    "grammar_profile": {
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:alienus",
+          "canonical": "ali- / alien-",
+          "classical": "Latin aliēnus (← alius)",
+          "meaning": "other, foreign, belonging to another",
+          "source": "etymology-db (Latin:aliēnō)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-ate",
+          "canonical": "-ate",
+          "raw": "ate",
+          "lang": "English",
+          "pos_effect": "v. / adj.",
+          "meaning": "to make, cause, or act upon",
+          "source": "MorphyNet"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*h₂el- (other)"
+      ],
+      "lineage": [
+        "Middle English: alienat",
+        "Latin: aliēnātus"
+      ],
+      "doublets_related_en": [
+        "alien",
+        "aliene"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 4479,
+        "synset_id": 30765,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 3,
+        "definition": "arouse hostility or indifference in where there had formerly been love, affection, or friendliness",
+        "vframes": [
+          "Somebody ----s somebody",
+          "Something ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 4481,
+        "synset_id": 36425,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "transfer property or ownership",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 4480,
+        "synset_id": 30768,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 3,
+        "tagcount": 0,
+        "definition": "make withdrawn or isolated or emotionally dissociated",
+        "vframes": [
+          "Something ----s somebody"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you alienate somebody, you make them feel unfriendly or unwelcome.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "These children who just can't be quiet in class, may alienate friends and upset the classroom.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "She alienated her friends when she became fanatically religious.",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s somebody",
+        "Something ----s somebody",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "disaffect",
+        "estrange",
+        "alien"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "alienator",
+        "alienable"
+      ]
+    }
+  },
+  {
+    "word": "blond",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "blɑnd",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]",
+        "n[U]"
+      ],
+      "verb": [
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:blondus",
+          "canonical": "Medieval Latin: blondus",
+          "classical": "Medieval Latin blondus",
+          "meaning": "",
+          "source": "etymology-db (ancestor Medieval Latin:blondus)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle French: blond",
+        "Old French: blond",
+        "Frankish: *blund",
+        "Proto-Germanic: *blundaz",
+        "Proto-Indo-European: *bʰlendʰ-",
+        "Proto-Indo-European: *bʰl̥ndʰ-"
+      ],
+      "doublets_related_en": [
+        "blend"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 18255,
+        "synset_id": 5285,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 2,
+        "definition": "being or having light colored skin and hair and usually blue or grey eyes",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 18253,
+        "synset_id": 59776,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]",
+          "n[U]"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "a light grayish yellow to near white",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 18254,
+        "synset_id": 105093,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "a male person with fair skin and hair",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A blond is a person with blond colored hair.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Blond is a pale golden brown color.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "Blonde bombshells have been around since the beginning of time, but lately, stars have really been stepping up their golden-haired game.",
+        "source": "Wiktionary (Kaikki)"
+      },
+      {
+        "sentence": "He seemed—somehow—younger than I had ever been, and blonder and more beautiful, and he wore his masculinity as unequivocally as he wore his skin.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "blonde",
+        "light-haired"
+      ],
+      "antonyms": [
+        "brunet"
+      ],
+      "derivatives": [
+        "blondness"
+      ]
+    }
+  },
+  {
+    "word": "bosom",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈbʊz(ə)m",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vi",
+        "vt"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*bʰuH-"
+      ],
+      "lineage": [
+        "Middle English: bosom",
+        "Old English: bōsm",
+        "Proto-West Germanic: *bōsm",
+        "Proto-Germanic: *bōsmaz",
+        "Proto-Indo-European: *bʰewH-"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 19849,
+        "synset_id": 99715,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "the chest considered as the place where secret thoughts are kept",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19847,
+        "synset_id": 62798,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "a person's breast or chest",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19845,
+        "synset_id": 45967,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 3,
+        "tagcount": 1,
+        "definition": "cloth that covers the chest or breasts",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19844,
+        "synset_id": 3832,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 4,
+        "tagcount": 1,
+        "definition": "a close affectionate and protective acceptance",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19851,
+        "synset_id": 35302,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "hide in one's bosom",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19850,
+        "synset_id": 25315,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "hold (someone) tightly in your arms, usually with fondness",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s somebody",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19848,
+        "synset_id": 64638,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 5,
+        "tagcount": 0,
+        "definition": "the locus of feelings and intuitions",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 19846,
+        "synset_id": 62804,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 6,
+        "tagcount": 0,
+        "definition": "either of two soft fleshy milk-secreting glandular organs on the chest of a woman",
+        "vframes": [],
+        "source": "Open English WordNet"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "His bosom was bursting with the secret.",
+        "source": "Open English WordNet"
+      },
+      {
+        "sentence": "Her story would melt your bosom.",
+        "source": "Open English WordNet"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s somebody",
+        "Somebody ----s something",
+        "Somebody ----s something PP"
+      ],
+      "usages": [],
+      "synonyms": [
+        "embrace",
+        "boob",
+        "breast",
+        "knocker",
+        "tit",
+        "titty",
+        "heart",
+        "hug"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "bosomy"
+      ]
+    }
+  },
+  {
+    "word": "homosexual",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˌhɒməʊˈsɛksjuːəl",
+    "grammar_profile": {
+      "adj": [],
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "affixed",
+      "prefixes": [
+        {
+          "key": "homo-",
+          "canonical": "homo-",
+          "raw": "homo-",
+          "lang": "Ancient Greek",
+          "meaning": "same, equal",
+          "source": "etymology-db (English:homosexual)"
+        }
+      ],
+      "roots": [
+        {
+          "key": "latin:sexus",
+          "canonical": "sex-",
+          "classical": "Latin sexus",
+          "meaning": "sex, division",
+          "source": "etymology-db (Latin:sexuālis)"
+        }
+      ],
+      "suffixes": [
+        {
+          "key": "-al",
+          "canonical": "-al / -ial / -ual",
+          "raw": "-ual",
+          "lang": "English/Latin",
+          "pos_effect": "adj. / n.",
+          "meaning": "pertaining to, relating to",
+          "source": "surface_suffix_alignment"
+        }
+      ],
+      "compounds": [],
+      "pie_roots": [
+        "*sek-"
+      ],
+      "lineage": [
+        "German: Homosexual"
+      ],
+      "doublets_related_en": [
+        "bisexual",
+        "Uranian"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 78094,
+        "synset_id": 83293,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "someone who is sexually attracted to persons of the same sex",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 78095,
+        "synset_id": 22145,
+        "pos": "adjective",
+        "grammar_tags": [],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "sexually attracted to members of your own sex",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A homosexual is a male sexually attracted to males or a female attracted to females.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "adj",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Homosexual is the quality of being sexually attracted to people of the same sex.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "One homosexual kid got bullied a lot in our school.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "That homosexual man had sex with the other man.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "gay",
+        "homo",
+        "homophile"
+      ],
+      "antonyms": [
+        "heterosexual",
+        "bisexual"
+      ],
+      "derivatives": [
+        "homosexuality"
+      ]
+    }
+  },
+  {
+    "word": "marvel",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈmɑɹvl̩",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": [
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:miror",
+          "canonical": "mir- / marv-",
+          "classical": "Latin mīror / mīrus",
+          "meaning": "to wonder at, marvel",
+          "source": "etymology-db (Latin:mirabilis)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*(s)mey-"
+      ],
+      "lineage": [
+        "Middle English: merveile",
+        "Old French: merveille",
+        "Vulgar Latin: *miribilia",
+        "Latin: mirabilia",
+        "Proto-Italic: *smeiros",
+        "Proto-Indo-European: *sméyros"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 99105,
+        "synset_id": 17849,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "be amazed at",
+        "vframes": [
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 99103,
+        "synset_id": 71498,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "something that causes feelings of wonder",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 99104,
+        "synset_id": 17853,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "express astonishment or surprise about something",
+        "vframes": [
+          "Somebody ----s PP",
+          "Somebody ----s that CLAUSE"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Something that causes wonder; a miracle.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "Surprise or shock.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The rain has finally stopped! It's a marvel!",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The height of the building is a marvel.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s PP",
+        "Somebody ----s that CLAUSE",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "wonder"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "marvelous",
+        "marveller",
+        "marvellous"
+      ]
+    }
+  },
+  {
+    "word": "nostril",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈnɒstɹɪl",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "compound",
+      "prefixes": [],
+      "roots": [],
+      "suffixes": [],
+      "compounds": [
+        "nose",
+        "thirl"
+      ],
+      "pie_roots": [
+        "*terh₂-"
+      ],
+      "lineage": [
+        "Middle English: nosethirl",
+        "Old English: nosþȳrel"
+      ],
+      "doublets_related_en": [
+        "nosthril"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 109856,
+        "synset_id": 63040,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 0,
+        "definition": "either one of the two external openings to the nasal cavity in the nose",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A nostril is one of the two holes at the bottom of the nose.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "When you breathe using your nose, air goes through your nostril.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [],
+      "usages": [],
+      "synonyms": [
+        "anterior naris"
+      ],
+      "antonyms": [],
+      "derivatives": []
+    }
+  },
+  {
+    "word": "ponder",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ˈpɑn.dɚ",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "latin:pendo",
+          "canonical": "-pend- / -pond-",
+          "classical": "Latin pendō / pondus",
+          "meaning": "to weigh, hang",
+          "source": "etymology-db (ancestor Latin:pendere)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [
+        "*(s)pend-"
+      ],
+      "lineage": [
+        "Middle English: ponderen",
+        "Old French: ponderer",
+        "Latin: ponderare",
+        "Proto-Italic: *pendō",
+        "Proto-Italic: *pondos"
+      ],
+      "doublets_related_en": [
+        "pendent",
+        "pound"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 123713,
+        "synset_id": 13421,
+        "pos": "verb",
+        "grammar_tags": [
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 9,
+        "definition": "reflect deeply on a subject",
+        "vframes": [
+          "Somebody ----s PP"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If you ponder, you think about something carefully, especially before making a decision or reaching a conclusion.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "I lit my pipe and had a ponder about it, but reached no definite conclusion.",
+        "source": "Wiktionary (Kaikki)"
+      },
+      {
+        "sentence": "I have spent days pondering the meaning of life.",
+        "source": "Wiktionary (Kaikki)"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s PP"
+      ],
+      "usages": [],
+      "synonyms": [
+        "chew over",
+        "contemplate",
+        "excogitate",
+        "meditate",
+        "mull",
+        "mull over",
+        "muse",
+        "reflect"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "ponderer"
+      ]
+    }
+  },
+  {
+    "word": "rehearse",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "ɹɨˈhɝs",
+    "grammar_profile": {
+      "verb": [
+        "vt",
+        "vi"
+      ]
+    },
+    "morphology": {
+      "morphology_type": "simplex_root",
+      "prefixes": [],
+      "roots": [
+        {
+          "key": "anglo-norman:reherser",
+          "canonical": "Anglo-Norman: reherser",
+          "classical": "Anglo-Norman reherser",
+          "meaning": "",
+          "source": "etymology-db (ancestor Anglo-Norman:reherser)"
+        }
+      ],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle English: rehersen",
+        "Anglo-Norman: reherser"
+      ],
+      "doublets_related_en": []
+    },
+    "senses": [
+      {
+        "oewn_senseid": 134197,
+        "synset_id": 29390,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 5,
+        "definition": "engage in a rehearsal (of)",
+        "vframes": [
+          "Somebody ----s",
+          "Somebody ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "To repeat something.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "To narrate or tell a story.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "There's no need to rehearse that, we already know.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "The band rehearsed before the show.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s",
+        "Somebody ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "practice",
+        "practise"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "rehearsal"
+      ]
+    }
+  },
+  {
+    "word": "swamp",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark",
+    "ipa": "swɑmp",
+    "grammar_profile": {
+      "noun": [
+        "n[C]"
+      ],
+      "verb": []
+    },
+    "morphology": {
+      "morphology_type": "simplex",
+      "prefixes": [],
+      "roots": [],
+      "suffixes": [],
+      "compounds": [],
+      "pie_roots": [],
+      "lineage": [
+        "Middle English: swam",
+        "Old English: swamm",
+        "Middle English: sompe",
+        "Middle Dutch: somp",
+        "Middle Low German: sump",
+        "Old Saxon: *sump",
+        "Proto-Germanic: *sumpaz",
+        "Proto-Germanic: *swammaz"
+      ],
+      "doublets_related_en": [
+        "sump",
+        "swim"
+      ]
+    },
+    "senses": [
+      {
+        "oewn_senseid": 160739,
+        "synset_id": 79612,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 1,
+        "tagcount": 4,
+        "definition": "low land that is seasonally flooded; has more woody plants than a marsh and better drainage than a bog",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 160742,
+        "synset_id": 44664,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt",
+          "vi"
+        ],
+        "sensenum": 1,
+        "tagcount": 1,
+        "definition": "drench or submerge or be drenched or submerged",
+        "vframes": [
+          "Something ----s",
+          "Something ----s something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 160741,
+        "synset_id": 26658,
+        "pos": "verb",
+        "grammar_tags": [
+          "vt"
+        ],
+        "sensenum": 2,
+        "tagcount": 1,
+        "definition": "fill quickly beyond capacity; as with a liquid",
+        "vframes": [
+          "Somebody ----s something",
+          "Somebody ----s something with something"
+        ],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": 160740,
+        "synset_id": 97143,
+        "pos": "noun",
+        "grammar_tags": [
+          "n[C]"
+        ],
+        "sensenum": 2,
+        "tagcount": 0,
+        "definition": "a situation fraught with difficulties and imponderables",
+        "vframes": [],
+        "source": "Open English WordNet"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "noun",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "A swamp is an area where most of the land is underwater. Land in a swamp is not usually more than a meter (or a few feet) under water.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "oewn_senseid": null,
+        "synset_id": null,
+        "pos": "verb",
+        "grammar_tags": [],
+        "sensenum": null,
+        "tagcount": null,
+        "definition": "If something is swamped it is being covered of filled with water.",
+        "vframes": [],
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The swamp is home to many animals, including alligators, frogs, and birds.",
+        "source": "Simple English Wiktionary"
+      },
+      {
+        "sentence": "U.S. state of Louisiana is famous for its swamps.",
+        "source": "Simple English Wiktionary"
+      }
+    ],
+    "usage": {
+      "vframes": [
+        "Somebody ----s something",
+        "Somebody ----s something with something",
+        "Something ----s",
+        "Something ----s something"
+      ],
+      "usages": [],
+      "synonyms": [
+        "swampland",
+        "deluge",
+        "flood",
+        "inundate",
+        "drench"
+      ],
+      "antonyms": [],
+      "derivatives": [
+        "swampy"
+      ]
+    }
+  }
+]

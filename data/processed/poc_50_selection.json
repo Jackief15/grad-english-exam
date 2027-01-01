@@ -1,0 +1,415 @@
+[
+  {
+    "word": "perspective",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "prospect",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "respective",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "spectacular",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "conceive",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "perceive",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "anticipate",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "recipient",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "accessible",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "concede",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "precede",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "recession",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "adverse",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "controversial",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "divert",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "versatile",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "submit",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "transmit",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "emission",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "permissible",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "prescribe",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "subscribe",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "manuscript",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "abrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "corrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "adj.",
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "disrupt",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "induce",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "contradict",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "distract",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "subjective",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "family_benchmark"
+  },
+  {
+    "word": "aggression",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "browse",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "canvas",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "clause",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "correspondent",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "debris",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "dialect",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "productivity",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "sensation",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "sequence",
+    "ceec_level": 5,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "airway",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "alienate",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "blond",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "bosom",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "homosexual",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "adj.",
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "marvel",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "nostril",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "ponder",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "rehearse",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  },
+  {
+    "word": "swamp",
+    "ceec_level": 6,
+    "ceec_pos": [
+      "n.",
+      "v."
+    ],
+    "sample_group": "random_benchmark"
+  }
+]

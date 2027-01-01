@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NTU 研究所英文｜字源構詞與歷屆考題資料庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">MORPH · NTU</div>
+        <div>
+          <h1 class="brand-title">臺大研究所英文 · 字源構詞與歷屆考題庫</h1>
+          <p class="brand-subtitle" id="meta-scope">載入中...</p>
+        </div>
+      </div>
+      <div class="stats-strip" id="stats-strip"></div>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <div class="toolbar-inner">
+      <nav class="tabs" role="tablist" aria-label="分類檢視">
+        <button class="tab active" data-tab="root" role="tab" aria-selected="true">
+          <span class="dot dot-root"></span>字根 Roots <span class="tab-count" id="count-root">0</span>
+        </button>
+        <button class="tab" data-tab="prefix" role="tab" aria-selected="false">
+          <span class="dot dot-prefix"></span>字首 Prefixes <span class="tab-count" id="count-prefix">0</span>
+        </button>
+        <button class="tab" data-tab="suffix" role="tab" aria-selected="false">
+          <span class="dot dot-suffix"></span>字尾 Suffixes <span class="tab-count" id="count-suffix">0</span>
+        </button>
+        <button class="tab" data-tab="words" role="tab" aria-selected="false">
+          全部單字 All Words <span class="tab-count" id="count-words">0</span>
+        </button>
+      </nav>
+
+      <div class="search-controls">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="搜尋單字、字首/字根/字尾、字義或考題關鍵字..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="subbar-inner" id="subbar"></div>
+  </section>
+
+  <main class="workspace">
+    <section class="table-pane" aria-label="構詞與單字清單">
+      <div id="list-container" class="list-container">
+        <div class="loading-state">正在載入字源與臺大歷屆試題資料庫...</div>
+      </div>
+    </section>
+
+    <aside class="detail-pane" id="detail-pane" aria-label="單字詳情與歷屆考題">
+      <div class="detail-mobile-bar">
+        <span>單字詳情與歷屆考題</span>
+        <button class="close-drawer-btn" id="close-drawer-btn" aria-label="關閉">✕</button>
+      </div>
+      <div id="detail-content" class="detail-content">
+        <div class="empty-detail">
+          <p class="empty-title">點選左側任一單字</p>
+          <p class="empty-desc">立即檢視其字首／字根／字尾拆解、臺大歷屆考題原句與四個選項、依使用頻率排序的英文定義與現代例句。</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Data sources: Open English WordNet 2026 · Wiktionary / Kaikki.org (CC BY-SA) · droher/etymology-db · MorphyNet · CEEC 108 6K · NTU 111–115 英文(B)</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

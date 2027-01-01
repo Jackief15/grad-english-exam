@@ -1,0 +1,3155 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "analyses": [
+    {
+      "question_id": "NTU_111_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "variant",
+      "answer_lemma": "variant",
+      "matched_sense_id": 1280,
+      "matched_synset_id": 76190,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "The omicron variant",
+        "context_cue": "Omicron is a named form of the virus that \"sent infections soaring\", so the blank needs a countable noun for a distinct strain.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "variance",
+          "lemma": "variance",
+          "is_correct": false,
+          "brief_note": "Same root (vari-), but means the degree of difference or a statistical spread, not a virus strain."
+        },
+        {
+          "label": "B",
+          "text": "difference",
+          "lemma": "difference",
+          "is_correct": false,
+          "brief_note": "General unlikeness; not used to name a strain."
+        },
+        {
+          "label": "C",
+          "text": "variant",
+          "lemma": "variant",
+          "is_correct": true,
+          "brief_note": "A distinct form of a virus; 'the Omicron variant' is the standard term."
+        },
+        {
+          "label": "D",
+          "text": "deviation",
+          "lemma": "deviation",
+          "is_correct": false,
+          "brief_note": "Departure from a norm; not used for virus strains."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q02",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "about",
+      "answer_lemma": "just about",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Idiom 'just about' (= almost). Nearest single-word sense: about, sense_id 7 ('slightly short of or not quite accomplished; all but').",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "Just about everyone",
+        "context_cue": "\"Just ___ everyone knows\" needs a fixed adverbial meaning \"almost\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "about",
+          "lemma": "about",
+          "is_correct": true,
+          "brief_note": "'Just about' is a fixed expression meaning almost."
+        },
+        {
+          "label": "B",
+          "text": "between",
+          "lemma": "between",
+          "is_correct": false,
+          "brief_note": "'Just between' needs two parties ('just between us')."
+        },
+        {
+          "label": "C",
+          "text": "with",
+          "lemma": "with",
+          "is_correct": false,
+          "brief_note": "'Just with everyone' is not idiomatic here."
+        },
+        {
+          "label": "D",
+          "text": "on",
+          "lemma": "on",
+          "is_correct": false,
+          "brief_note": "'Just on' needs a time or amount and does not fit 'everyone'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "coup",
+      "answer_lemma": "coup",
+      "matched_sense_id": 265,
+      "matched_synset_id": 21266,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "the coup in February",
+        "context_cue": "\"In chaos since\" plus \"crackdown by security forces\" points to a seizure of power in Myanmar.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "cup",
+          "lemma": "cup",
+          "is_correct": false,
+          "brief_note": "Drinking vessel; only looks similar."
+        },
+        {
+          "label": "B",
+          "text": "coup",
+          "lemma": "coup",
+          "is_correct": true,
+          "brief_note": "Sudden, illegal seizure of government; fits the political chaos."
+        },
+        {
+          "label": "C",
+          "text": "cap",
+          "lemma": "cap",
+          "is_correct": false,
+          "brief_note": "Hat or upper limit; only looks similar."
+        },
+        {
+          "label": "D",
+          "text": "cop",
+          "lemma": "cop",
+          "is_correct": false,
+          "brief_note": "Informal word for a police officer; does not name an event."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q04",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "disruptions",
+      "answer_lemma": "disruption",
+      "matched_sense_id": 428,
+      "matched_synset_id": 8490,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "Flight disruptions",
+        "context_cue": "Weather and staff shortages cause interruptions to flights, and these can \"ease\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "destructions",
+          "lemma": "destruction",
+          "is_correct": false,
+          "brief_note": "Means ruin; also too strong for delays that 'eased slightly'."
+        },
+        {
+          "label": "B",
+          "text": "disruptions",
+          "lemma": "disruption",
+          "is_correct": true,
+          "brief_note": "Interruptions to normal service; 'flight disruptions' is a standard collocation."
+        },
+        {
+          "label": "C",
+          "text": "devotion",
+          "lemma": "devotion",
+          "is_correct": false,
+          "brief_note": "Loyalty or dedication; unrelated to flights."
+        },
+        {
+          "label": "D",
+          "text": "detention",
+          "lemma": "detention",
+          "is_correct": false,
+          "brief_note": "Being held in custody; not caused by weather."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q05",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "distinguished",
+      "answer_lemma": "distinguished",
+      "matched_sense_id": 433,
+      "matched_synset_id": 23341,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "distinguished hunters",
+        "context_cue": "\"Ample animal bones\" and \"massive feasts\" are evidence that the hunters were outstanding.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "distinguished",
+          "lemma": "distinguished",
+          "is_correct": true,
+          "brief_note": "Outstanding in achievement; supported by the ample bones."
+        },
+        {
+          "label": "B",
+          "text": "lousy",
+          "lemma": "lousy",
+          "is_correct": false,
+          "brief_note": "Very bad; contradicts the evidence of plentiful game."
+        },
+        {
+          "label": "C",
+          "text": "hallucinating",
+          "lemma": "hallucinating",
+          "is_correct": false,
+          "brief_note": "Seeing things that are not there; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "fascinating",
+          "lemma": "fascinating",
+          "is_correct": false,
+          "brief_note": "Very interesting; the bones show skill, not interest."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q06",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "stepping",
+      "answer_lemma": "stepping stone",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Compound idiom 'stepping stone' (= a stage that helps progress). Nearest single-word sense: step, sense_id 1102 ('any maneuver made as part of progress toward a goal').",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "a stepping stone towards",
+        "context_cue": "The experiments led towards later vaccines, which calls for the fixed expression \"stepping stone\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "obstructing",
+          "lemma": "obstruct",
+          "is_correct": false,
+          "brief_note": "Blocking; the opposite of helping progress."
+        },
+        {
+          "label": "B",
+          "text": "moving",
+          "lemma": "moving",
+          "is_correct": false,
+          "brief_note": "'Moving stone' is not an established expression."
+        },
+        {
+          "label": "C",
+          "text": "putting",
+          "lemma": "putting",
+          "is_correct": false,
+          "brief_note": "'Putting stone' is not an established expression."
+        },
+        {
+          "label": "D",
+          "text": "stepping",
+          "lemma": "step",
+          "is_correct": true,
+          "brief_note": "'Stepping stone' is a stage that helps progress towards a goal."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q07",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "emissions",
+      "answer_lemma": "emission",
+      "matched_sense_id": 468,
+      "matched_synset_id": 102053,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "non-food emissions",
+        "context_cue": "\"Greenhouse-gas pollution\" and the temperature target identify what is being cut to zero.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "creations",
+          "lemma": "creation",
+          "is_correct": false,
+          "brief_note": "Things made; unrelated to gas pollution."
+        },
+        {
+          "label": "B",
+          "text": "disillusions",
+          "lemma": "disillusion",
+          "is_correct": false,
+          "brief_note": "Disappointments; looks similar but makes no sense here."
+        },
+        {
+          "label": "C",
+          "text": "emissions",
+          "lemma": "emission",
+          "is_correct": true,
+          "brief_note": "Gases released; continues the greenhouse-gas topic."
+        },
+        {
+          "label": "D",
+          "text": "missions",
+          "lemma": "mission",
+          "is_correct": false,
+          "brief_note": "Shares the root -miss- (send), but means assigned tasks."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q08",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "remains",
+      "answer_lemma": "remains",
+      "matched_sense_id": 902,
+      "matched_synset_id": 61083,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "human remains in tombs",
+        "context_cue": "What is placed in Stone Age tombs is dead bodies.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "remains",
+          "lemma": "remains",
+          "is_correct": true,
+          "brief_note": "'Human remains' is the fixed plural term for dead bodies."
+        },
+        {
+          "label": "B",
+          "text": "returns",
+          "lemma": "return",
+          "is_correct": false,
+          "brief_note": "Acts of coming back or yields; not placed in tombs."
+        },
+        {
+          "label": "C",
+          "text": "reimbursements",
+          "lemma": "reimbursement",
+          "is_correct": false,
+          "brief_note": "Repayments of money spent; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "recessions",
+          "lemma": "recession",
+          "is_correct": false,
+          "brief_note": "Economic downturns or withdrawals; irrelevant."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q09",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "legal",
+      "answer_lemma": "legal",
+      "matched_sense_id": 641,
+      "matched_synset_id": 44429,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "legal action",
+        "context_cue": "\"Pirated\" papers imply lawsuits; \"legal action\" is a fixed collocation.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "fungal",
+          "lemma": "fungal",
+          "is_correct": false,
+          "brief_note": "Relating to fungi; only the -al ending matches."
+        },
+        {
+          "label": "B",
+          "text": "conjugal",
+          "lemma": "conjugal",
+          "is_correct": false,
+          "brief_note": "Relating to marriage; only the -al ending matches."
+        },
+        {
+          "label": "C",
+          "text": "regal",
+          "lemma": "regal",
+          "is_correct": false,
+          "brief_note": "Relating to a king or queen; looks close to 'legal' but does not fit."
+        },
+        {
+          "label": "D",
+          "text": "legal",
+          "lemma": "legal",
+          "is_correct": true,
+          "brief_note": "Relating to the law; 'legal action' means a lawsuit."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_111_Q10",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "revolutionized",
+      "answer_lemma": "revolutionize",
+      "matched_sense_id": 948,
+      "matched_synset_id": 2556,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "was revolutionized by",
+        "context_cue": "A new dating technique changed knowledge of the past fundamentally.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "immunize",
+          "lemma": "immunize",
+          "is_correct": false,
+          "brief_note": "Base form cannot follow 'was'; also means to protect from disease."
+        },
+        {
+          "label": "B",
+          "text": "organize",
+          "lemma": "organize",
+          "is_correct": false,
+          "brief_note": "Base form cannot follow 'was'; also means only to arrange."
+        },
+        {
+          "label": "C",
+          "text": "demonize",
+          "lemma": "demonize",
+          "is_correct": false,
+          "brief_note": "Base form cannot follow 'was'; also means to portray as evil."
+        },
+        {
+          "label": "D",
+          "text": "revolutionized",
+          "lemma": "revolutionize",
+          "is_correct": true,
+          "brief_note": "Past participle that completes the passive; means changed radically."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q01",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ebb",
+      "answer_lemma": "ebb",
+      "matched_sense_id": 456,
+      "matched_synset_id": 12449,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "beginning to ebb",
+        "context_cue": "\"Although ... overall, unemployment levels continue to be high\" needs a contrasting decrease; \"tide\" pairs with \"ebb\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ebb",
+          "lemma": "ebb",
+          "is_correct": true,
+          "brief_note": "To decline; completes the 'rising tide' metaphor and the contrast."
+        },
+        {
+          "label": "B",
+          "text": "rise",
+          "lemma": "rise",
+          "is_correct": false,
+          "brief_note": "Would remove the contrast signalled by 'Although'."
+        },
+        {
+          "label": "C",
+          "text": "surge",
+          "lemma": "surge",
+          "is_correct": false,
+          "brief_note": "Sudden increase; also removes the contrast."
+        },
+        {
+          "label": "D",
+          "text": "roam",
+          "lemma": "roam",
+          "is_correct": false,
+          "brief_note": "To wander; not used of a tide."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q02",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "shambles",
+      "answer_lemma": "shambles",
+      "matched_sense_id": 1046,
+      "matched_synset_id": 100140,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C/U]",
+        "collocation_in_stem": "is in shambles",
+        "context_cue": "\"War-torn\" and \"Even though\" call for a state of ruin after \"in\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "trample",
+          "lemma": "trample",
+          "is_correct": false,
+          "brief_note": "To step on heavily; 'in trample' is not possible."
+        },
+        {
+          "label": "B",
+          "text": "shambles",
+          "lemma": "shambles",
+          "is_correct": true,
+          "brief_note": "'In shambles' means in total disorder."
+        },
+        {
+          "label": "C",
+          "text": "ripples",
+          "lemma": "ripple",
+          "is_correct": false,
+          "brief_note": "Small waves; 'in ripples' does not describe a ruined country."
+        },
+        {
+          "label": "D",
+          "text": "arable",
+          "lemma": "arable",
+          "is_correct": false,
+          "brief_note": "Adjective for land fit for crops; cannot follow 'is in'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q03",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "stalemate",
+      "answer_lemma": "stalemate",
+      "matched_sense_id": 1070,
+      "matched_synset_id": 97535,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "break a diplomatic stalemate",
+        "context_cue": "Something \"diplomatic\" that has \"lasted for ten years\" and can be broken is a deadlock.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "stakeout",
+          "lemma": "stakeout",
+          "is_correct": false,
+          "brief_note": "Secret police surveillance; not diplomatic."
+        },
+        {
+          "label": "B",
+          "text": "starlet",
+          "lemma": "starlet",
+          "is_correct": false,
+          "brief_note": "A young actress; irrelevant."
+        },
+        {
+          "label": "C",
+          "text": "stallholder",
+          "lemma": "stallholder",
+          "is_correct": false,
+          "brief_note": "A person who runs a market stall; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "stalemate",
+          "lemma": "stalemate",
+          "is_correct": true,
+          "brief_note": "A deadlock; 'break a stalemate' is a standard collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q04",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "teetering",
+      "answer_lemma": "teeter",
+      "matched_sense_id": 1183,
+      "matched_synset_id": 31507,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "teetering on the brink of",
+        "context_cue": "\"On the brink of\" catastrophe collocates with a verb of unstable balance.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "teetering",
+          "lemma": "teeter",
+          "is_correct": true,
+          "brief_note": "'Teeter on the brink of' is a fixed collocation for being close to disaster."
+        },
+        {
+          "label": "B",
+          "text": "truncating",
+          "lemma": "truncate",
+          "is_correct": false,
+          "brief_note": "Shortening; does not go with 'on the brink'."
+        },
+        {
+          "label": "C",
+          "text": "taunting",
+          "lemma": "taunting",
+          "is_correct": false,
+          "brief_note": "Mocking; needs a person as object."
+        },
+        {
+          "label": "D",
+          "text": "tallying",
+          "lemma": "tally",
+          "is_correct": false,
+          "brief_note": "Counting or agreeing; does not go with 'on the brink'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q05",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "travails",
+      "answer_lemma": "travail",
+      "matched_sense_id": 1228,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "travails and triumphs",
+        "context_cue": "\"and triumphs\" sets up a contrasting pair of hardship and success.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "triplets",
+          "lemma": "triplet",
+          "is_correct": false,
+          "brief_note": "Three babies born together; only looks similar."
+        },
+        {
+          "label": "B",
+          "text": "tramps",
+          "lemma": "tramp",
+          "is_correct": false,
+          "brief_note": "Homeless wanderers or long walks; no contrast with triumphs."
+        },
+        {
+          "label": "C",
+          "text": "tyros",
+          "lemma": "tyro",
+          "is_correct": false,
+          "brief_note": "Beginners; refers to people, not experiences."
+        },
+        {
+          "label": "D",
+          "text": "travails",
+          "lemma": "travail",
+          "is_correct": true,
+          "brief_note": "Hardships; contrasts with 'triumphs'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q06",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "contained",
+      "answer_lemma": "contained",
+      "matched_sense_id": 238,
+      "matched_synset_id": 12934,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "was quickly contained",
+        "context_cue": "Vaccination and publicity are measures that stop a disease from spreading.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "contributed",
+          "lemma": "contribute",
+          "is_correct": false,
+          "brief_note": "Gave or helped cause; 'was contributed' does not fit a disease."
+        },
+        {
+          "label": "B",
+          "text": "contained",
+          "lemma": "contained",
+          "is_correct": true,
+          "brief_note": "Kept under control; standard for diseases."
+        },
+        {
+          "label": "C",
+          "text": "conjectured",
+          "lemma": "conjecture",
+          "is_correct": false,
+          "brief_note": "Guessed; does not result from vaccination."
+        },
+        {
+          "label": "D",
+          "text": "confounded",
+          "lemma": "confounded",
+          "is_correct": false,
+          "brief_note": "Confused or puzzled; does not fit a disease."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q07",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "overhauled",
+      "answer_lemma": "overhaul",
+      "matched_sense_id": 764,
+      "matched_synset_id": 5733,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "must be overhauled",
+        "context_cue": "\"Poorly designed\", \"from the bottom up\" and \"rethinking all assumptions\" call for a complete revision.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "overdrawn",
+          "lemma": "overdraw",
+          "is_correct": false,
+          "brief_note": "Took out more money than an account holds; irrelevant."
+        },
+        {
+          "label": "B",
+          "text": "overstretched",
+          "lemma": "overstretch",
+          "is_correct": false,
+          "brief_note": "Extended too far; describes a problem, not a remedy."
+        },
+        {
+          "label": "C",
+          "text": "overhauled",
+          "lemma": "overhaul",
+          "is_correct": true,
+          "brief_note": "Thoroughly revised; fits 'from the bottom up'."
+        },
+        {
+          "label": "D",
+          "text": "overwhelmed",
+          "lemma": "overwhelm",
+          "is_correct": false,
+          "brief_note": "Overpowered; a protocol is not overwhelmed in order to fix it."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "pivoted",
+      "answer_lemma": "pivot",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "The figurative business sense 'pivot to' (= change strategy) is not in the database. Nearest literal sense: pivot, sense_id 799 ('turn on a pivot').",
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "pivoted to airing",
+        "context_cue": "\"___ to airing ... because they attract more viewers\" describes a change of strategy.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "boarded",
+          "lemma": "board",
+          "is_correct": false,
+          "brief_note": "Got on a vehicle; 'boarded to' is ungrammatical."
+        },
+        {
+          "label": "B",
+          "text": "expunged",
+          "lemma": "expunge",
+          "is_correct": false,
+          "brief_note": "Erased; transitive and wrong in meaning."
+        },
+        {
+          "label": "C",
+          "text": "pivoted",
+          "lemma": "pivot",
+          "is_correct": true,
+          "brief_note": "'Pivot to' + noun/-ing means change direction or strategy."
+        },
+        {
+          "label": "D",
+          "text": "curtailed",
+          "lemma": "curtail",
+          "is_correct": false,
+          "brief_note": "Reduced; transitive and wrong in meaning."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q09",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "concessions",
+      "answer_lemma": "concession",
+      "matched_sense_id": 208,
+      "matched_synset_id": 71093,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "significant wage concessions",
+        "context_cue": "A contract agreed \"in light of the economic fallout\" implies workers gave up some pay.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "condolences",
+          "lemma": "condolence",
+          "is_correct": false,
+          "brief_note": "Expressions of sympathy; not part of a contract."
+        },
+        {
+          "label": "B",
+          "text": "conclaves",
+          "lemma": "conclave",
+          "is_correct": false,
+          "brief_note": "Private meetings; do not collocate with 'wage'."
+        },
+        {
+          "label": "C",
+          "text": "considerations",
+          "lemma": "consideration",
+          "is_correct": false,
+          "brief_note": "Factors to think about; 'significant wage considerations' gives no trade-off after 'but'."
+        },
+        {
+          "label": "D",
+          "text": "concessions",
+          "lemma": "concession",
+          "is_correct": true,
+          "brief_note": "Things given up in bargaining; 'wage concessions' is a standard labour term."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "antipathy",
+      "answer_lemma": "antipathy",
+      "matched_sense_id": 62,
+      "matched_synset_id": 72667,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "a bone-deep antipathy to",
+        "context_cue": "\"Demonize their critics\" and \"bone-deep ... to\" point to strong dislike.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "antipathy",
+          "lemma": "antipathy",
+          "is_correct": true,
+          "brief_note": "Deep dislike; takes 'to' and matches the hostile tone."
+        },
+        {
+          "label": "B",
+          "text": "antiquity",
+          "lemma": "antiquity",
+          "is_correct": false,
+          "brief_note": "Ancient times; only the anti- spelling matches."
+        },
+        {
+          "label": "C",
+          "text": "antidote",
+          "lemma": "antidote",
+          "is_correct": false,
+          "brief_note": "A remedy for poison; takes 'to' but 'bone-deep antidote' makes no sense."
+        },
+        {
+          "label": "D",
+          "text": "anterior",
+          "lemma": "anterior",
+          "is_correct": false,
+          "brief_note": "Adjective meaning at the front; cannot fill a noun slot."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q11",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "exacerbate",
+      "answer_lemma": "exacerbate",
+      "matched_sense_id": 488,
+      "matched_synset_id": 4450,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "exacerbate the problem",
+        "context_cue": "Protesters opposed single-party rule because it would make corruption worse.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "extricate",
+          "lemma": "extricate",
+          "is_correct": false,
+          "brief_note": "To free from difficulty; the object would be a person, not the problem."
+        },
+        {
+          "label": "B",
+          "text": "excoriate",
+          "lemma": "excoriate",
+          "is_correct": false,
+          "brief_note": "To criticize severely; one-party rule does not criticize a problem."
+        },
+        {
+          "label": "C",
+          "text": "exonerate",
+          "lemma": "exonerate",
+          "is_correct": false,
+          "brief_note": "To clear of blame; needs a person as object."
+        },
+        {
+          "label": "D",
+          "text": "exacerbate",
+          "lemma": "exacerbate",
+          "is_correct": true,
+          "brief_note": "To make worse; 'exacerbate the problem' is a standard collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "unscathed",
+      "answer_lemma": "unscathed",
+      "matched_sense_id": 1267,
+      "matched_synset_id": 23821,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "escaped unscathed",
+        "context_cue": "\"Amazingly\" contrasts her outcome with her husband's death.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "unrivaled",
+          "lemma": "unrivaled",
+          "is_correct": false,
+          "brief_note": "Without equal; not an outcome of an accident."
+        },
+        {
+          "label": "B",
+          "text": "unblemished",
+          "lemma": "unblemished",
+          "is_correct": false,
+          "brief_note": "Without flaws; describes skin or a record, not survival."
+        },
+        {
+          "label": "C",
+          "text": "unscathed",
+          "lemma": "unscathed",
+          "is_correct": true,
+          "brief_note": "Unhurt; 'escape unscathed' is a fixed collocation."
+        },
+        {
+          "label": "D",
+          "text": "undulated",
+          "lemma": "undulate",
+          "is_correct": false,
+          "brief_note": "Moved in waves; does not fit."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q13",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "insipid",
+      "answer_lemma": "insipid",
+      "matched_sense_id": 612,
+      "matched_synset_id": 24223,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "found the new novel insipid",
+        "context_cue": "\"Only two-dimensional\" and \"lacks in qualities to interest\" require a negative word for dull.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "insipid",
+          "lemma": "insipid",
+          "is_correct": true,
+          "brief_note": "Dull and uninteresting; matches the criticism."
+        },
+        {
+          "label": "B",
+          "text": "palatable",
+          "lemma": "palatable",
+          "is_correct": false,
+          "brief_note": "Pleasant or acceptable; contradicts the criticism."
+        },
+        {
+          "label": "C",
+          "text": "unanimous",
+          "lemma": "unanimous",
+          "is_correct": false,
+          "brief_note": "Agreed by everyone; does not describe a novel."
+        },
+        {
+          "label": "D",
+          "text": "imperious",
+          "lemma": "imperious",
+          "is_correct": false,
+          "brief_note": "Arrogant and commanding; does not describe a dull book."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q14",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "rifts",
+      "answer_lemma": "rift",
+      "matched_sense_id": 954,
+      "matched_synset_id": 71620,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "rifts and scandals",
+        "context_cue": "Paired with \"scandals\", the word must name trouble within the family.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "rafts",
+          "lemma": "raft",
+          "is_correct": false,
+          "brief_note": "Floating platforms; only looks similar."
+        },
+        {
+          "label": "B",
+          "text": "rifts",
+          "lemma": "rift",
+          "is_correct": true,
+          "brief_note": "Breaks in relationships; fits a troubled family."
+        },
+        {
+          "label": "C",
+          "text": "sifts",
+          "lemma": "sift",
+          "is_correct": false,
+          "brief_note": "'Sift' is a verb meaning to sort or strain; only looks similar."
+        },
+        {
+          "label": "D",
+          "text": "reeds",
+          "lemma": "reed",
+          "is_correct": false,
+          "brief_note": "Tall water plants; irrelevant."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_112_Q15",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mutate",
+      "answer_lemma": "mutate",
+      "matched_sense_id": 716,
+      "matched_synset_id": 2424,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "viruses mutate",
+        "context_cue": "\"Doesn't really change from one variant to the next\" shows the topic is genetic change.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "maim",
+          "lemma": "maim",
+          "is_correct": false,
+          "brief_note": "To injure seriously; transitive and wrong in meaning."
+        },
+        {
+          "label": "B",
+          "text": "mince",
+          "lemma": "mince",
+          "is_correct": false,
+          "brief_note": "To chop into small pieces; irrelevant."
+        },
+        {
+          "label": "C",
+          "text": "mitigate",
+          "lemma": "mitigate",
+          "is_correct": false,
+          "brief_note": "To make less severe; transitive and wrong in meaning."
+        },
+        {
+          "label": "D",
+          "text": "mutate",
+          "lemma": "mutate",
+          "is_correct": true,
+          "brief_note": "To change genetically; viruses do this constantly."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q01",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "debut",
+      "answer_lemma": "debut",
+      "matched_sense_id": 297,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "is a debut",
+        "context_cue": "The sentence defines the word: the first time someone performs in public.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "publicity",
+          "lemma": "publicity",
+          "is_correct": false,
+          "brief_note": "Public attention; uncountable, so 'a publicity' is wrong."
+        },
+        {
+          "label": "B",
+          "text": "debut",
+          "lemma": "debut",
+          "is_correct": true,
+          "brief_note": "A first public performance; exactly the definition given."
+        },
+        {
+          "label": "C",
+          "text": "trial",
+          "lemma": "trial",
+          "is_correct": false,
+          "brief_note": "A test or court case; not specifically a first performance."
+        },
+        {
+          "label": "D",
+          "text": "outing",
+          "lemma": "outing",
+          "is_correct": false,
+          "brief_note": "A short trip, or an appearance; does not mean the first one."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q02",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "facade",
+      "answer_lemma": "facade",
+      "matched_sense_id": 530,
+      "matched_synset_id": 68554,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a happy facade",
+        "context_cue": "\"But she is really very sad\" shows that the happiness is only a false front.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "facade",
+          "lemma": "facade",
+          "is_correct": true,
+          "brief_note": "A false outward appearance; 'put on a facade' is idiomatic."
+        },
+        {
+          "label": "B",
+          "text": "ego",
+          "lemma": "ego",
+          "is_correct": false,
+          "brief_note": "Sense of self; 'put on an ego' is not idiomatic."
+        },
+        {
+          "label": "C",
+          "text": "tempo",
+          "lemma": "tempo",
+          "is_correct": false,
+          "brief_note": "Speed of music or activity; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "pace",
+          "lemma": "pace",
+          "is_correct": false,
+          "brief_note": "Speed of movement; irrelevant."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "alleviate",
+      "answer_lemma": "alleviate",
+      "matched_sense_id": 36,
+      "matched_synset_id": 1209,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "alleviate the pain",
+        "context_cue": "An injection given to \"help\" should reduce pain.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "interpret",
+          "lemma": "interpret",
+          "is_correct": false,
+          "brief_note": "To explain or translate; irrelevant to pain relief."
+        },
+        {
+          "label": "B",
+          "text": "alleviate",
+          "lemma": "alleviate",
+          "is_correct": true,
+          "brief_note": "To make less severe; 'alleviate pain' is a standard collocation."
+        },
+        {
+          "label": "C",
+          "text": "aspire",
+          "lemma": "aspire",
+          "is_correct": false,
+          "brief_note": "To hope to achieve; intransitive ('aspire to')."
+        },
+        {
+          "label": "D",
+          "text": "escalate",
+          "lemma": "escalate",
+          "is_correct": false,
+          "brief_note": "To increase; the opposite of what is intended."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q04",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "grasp",
+      "answer_lemma": "grasp",
+      "matched_sense_id": 546,
+      "matched_synset_id": 12725,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "grasp the concept",
+        "context_cue": "Students had \"great difficulty\", so the verb must mean understand.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "evoke",
+          "lemma": "evoke",
+          "is_correct": false,
+          "brief_note": "To call up a feeling or memory; not what students struggle to do with a concept."
+        },
+        {
+          "label": "B",
+          "text": "facilitate",
+          "lemma": "facilitate",
+          "is_correct": false,
+          "brief_note": "To make easier; does not mean understand."
+        },
+        {
+          "label": "C",
+          "text": "encompass",
+          "lemma": "encompass",
+          "is_correct": false,
+          "brief_note": "To include; does not mean understand."
+        },
+        {
+          "label": "D",
+          "text": "grasp",
+          "lemma": "grasp",
+          "is_correct": true,
+          "brief_note": "To understand; 'grasp the concept' is a standard collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q05",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "monuments",
+      "answer_lemma": "monument",
+      "matched_sense_id": 705,
+      "matched_synset_id": 78480,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "architectural monuments",
+        "context_cue": "The Acropolis and the Taj Mahal are given as examples of the noun.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "tenements",
+          "lemma": "tenement",
+          "is_correct": false,
+          "brief_note": "Run-down apartment buildings; wrong for famous landmarks."
+        },
+        {
+          "label": "B",
+          "text": "sculpture",
+          "lemma": "sculpture",
+          "is_correct": false,
+          "brief_note": "Carved art; the examples are buildings and sites."
+        },
+        {
+          "label": "C",
+          "text": "relics",
+          "lemma": "relic",
+          "is_correct": false,
+          "brief_note": "Old objects that survive; usually smaller items, not buildings like these."
+        },
+        {
+          "label": "D",
+          "text": "monuments",
+          "lemma": "monument",
+          "is_correct": true,
+          "brief_note": "Important historic structures; fits both examples."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q06",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ambiguity",
+      "answer_lemma": "ambiguity",
+      "matched_sense_id": 42,
+      "matched_synset_id": 59052,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "ambiguity in the language",
+        "context_cue": "Translators \"disagreed about the writer's intention\", so the language allowed more than one reading.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ambiguity",
+          "lemma": "ambiguity",
+          "is_correct": true,
+          "brief_note": "Having more than one possible meaning; explains the disagreement."
+        },
+        {
+          "label": "B",
+          "text": "blockage",
+          "lemma": "blockage",
+          "is_correct": false,
+          "brief_note": "A physical obstruction; not a property of language."
+        },
+        {
+          "label": "C",
+          "text": "stupor",
+          "lemma": "stupor",
+          "is_correct": false,
+          "brief_note": "Near-unconsciousness; not a property of language."
+        },
+        {
+          "label": "D",
+          "text": "hurdles",
+          "lemma": "hurdle",
+          "is_correct": false,
+          "brief_note": "Obstacles; does not explain different interpretations."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q07",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "emissions",
+      "answer_lemma": "emission",
+      "matched_sense_id": 468,
+      "matched_synset_id": 102053,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "automobile emissions",
+        "context_cue": "\"Air pollution will only get worse\" identifies exhaust gases.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "secretions",
+          "lemma": "secretion",
+          "is_correct": false,
+          "brief_note": "Substances released by glands or cells; biological."
+        },
+        {
+          "label": "B",
+          "text": "emissions",
+          "lemma": "emission",
+          "is_correct": true,
+          "brief_note": "Exhaust gases; 'automobile emissions' is a standard collocation."
+        },
+        {
+          "label": "C",
+          "text": "projections",
+          "lemma": "projection",
+          "is_correct": false,
+          "brief_note": "Estimates or things that stick out; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "discharge",
+          "lemma": "discharge",
+          "is_correct": false,
+          "brief_note": "Release of liquid or waste; not the usual term for car exhaust."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "minority",
+      "answer_lemma": "minority",
+      "matched_sense_id": 691,
+      "matched_synset_id": 60609,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a small, hate-mongering minority",
+        "context_cue": "\"Small\" contrasts with \"all humankind\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "majority",
+          "lemma": "majority",
+          "is_correct": false,
+          "brief_note": "More than half; contradicts 'small'."
+        },
+        {
+          "label": "B",
+          "text": "celebrity",
+          "lemma": "celebrity",
+          "is_correct": false,
+          "brief_note": "A famous person; does not contrast with 'all humankind'."
+        },
+        {
+          "label": "C",
+          "text": "minority",
+          "lemma": "minority",
+          "is_correct": true,
+          "brief_note": "The smaller part of a group; fits 'small' and the contrast."
+        },
+        {
+          "label": "D",
+          "text": "entity",
+          "lemma": "entity",
+          "is_correct": false,
+          "brief_note": "A thing that exists; too vague to give the contrast."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "selection",
+      "answer_lemma": "selection",
+      "matched_sense_id": 1038,
+      "matched_synset_id": 94935,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "theory of natural selection",
+        "context_cue": "Darwin's theory has a fixed name.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "screening",
+          "lemma": "screening",
+          "is_correct": false,
+          "brief_note": "Testing or filtering; not the name of the theory."
+        },
+        {
+          "label": "B",
+          "text": "selection",
+          "lemma": "selection",
+          "is_correct": true,
+          "brief_note": "'Natural selection' is the name of Darwin's theory."
+        },
+        {
+          "label": "C",
+          "text": "competition",
+          "lemma": "competition",
+          "is_correct": false,
+          "brief_note": "Part of the idea, but not the name of the theory."
+        },
+        {
+          "label": "D",
+          "text": "violation",
+          "lemma": "violation",
+          "is_correct": false,
+          "brief_note": "Breaking of a rule; irrelevant."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_113_Q10",
+      "predicted_answer": "A",
+      "confidence": "medium",
+      "needs_human_review": true,
+      "answer_text": "commercialized",
+      "answer_lemma": "commercialized",
+      "matched_sense_id": 160,
+      "matched_synset_id": 10780,
+      "fallback_usage_note": "Option D 'specialized' is also grammatical and partly plausible; check against the official key.",
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "becoming commercialized",
+        "context_cue": "Making models \"smaller and faster\" while keeping performance suggests preparing them for use as products.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "commercialized",
+          "lemma": "commercialized",
+          "is_correct": true,
+          "brief_note": "Turned into commercial products; explains the concern with size and speed."
+        },
+        {
+          "label": "B",
+          "text": "subsidized",
+          "lemma": "subsidized",
+          "is_correct": false,
+          "brief_note": "Supported with public money; does not explain the focus on efficiency."
+        },
+        {
+          "label": "C",
+          "text": "trivialized",
+          "lemma": "trivialize",
+          "is_correct": false,
+          "brief_note": "Treated as unimportant; does not fit."
+        },
+        {
+          "label": "D",
+          "text": "specialized",
+          "lemma": "specialized",
+          "is_correct": false,
+          "brief_note": "Made for a narrow purpose; possible, but explains the focus on size and speed less directly."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q01",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "complement",
+      "answer_lemma": "complement",
+      "matched_sense_id": 181,
+      "matched_synset_id": 10144,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "complement her shiny red purse",
+        "context_cue": "Matching shoes and purse go well together; the blank needs a transitive verb.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "compartment",
+          "lemma": "compartment",
+          "is_correct": false,
+          "brief_note": "A separate section; a noun, not a verb."
+        },
+        {
+          "label": "B",
+          "text": "compliment",
+          "lemma": "compliment",
+          "is_correct": false,
+          "brief_note": "To praise; differs by one letter, and shoes cannot praise."
+        },
+        {
+          "label": "C",
+          "text": "component",
+          "lemma": "component",
+          "is_correct": false,
+          "brief_note": "A part of something; a noun, not a verb."
+        },
+        {
+          "label": "D",
+          "text": "complement",
+          "lemma": "complement",
+          "is_correct": true,
+          "brief_note": "To go well with or complete; fits matching accessories."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q02",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "worn out",
+      "answer_lemma": "worn out",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Phrasal adjective 'worn out' (= exhausted) has no entry in the vocabulary database.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "feel worn out",
+        "context_cue": "\"After a long week at work\" leads to tiredness.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "broken down",
+          "lemma": "broken down",
+          "is_correct": false,
+          "brief_note": "Used of machines or a person who collapses emotionally; not the usual word for tired."
+        },
+        {
+          "label": "B",
+          "text": "phased out",
+          "lemma": "phased out",
+          "is_correct": false,
+          "brief_note": "Gradually discontinued; used of products or systems."
+        },
+        {
+          "label": "C",
+          "text": "turned down",
+          "lemma": "turned down",
+          "is_correct": false,
+          "brief_note": "Rejected; not a result of a long week."
+        },
+        {
+          "label": "D",
+          "text": "worn out",
+          "lemma": "worn out",
+          "is_correct": true,
+          "brief_note": "Exhausted; 'feel worn out' is idiomatic."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q03",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "morbid",
+      "answer_lemma": "morbid",
+      "matched_sense_id": 709,
+      "matched_synset_id": 28100,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "morbid events",
+        "context_cue": "The list after the colon consists of death, suicide and murder.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "opposable",
+          "lemma": "opposable",
+          "is_correct": false,
+          "brief_note": "Able to be placed opposite (as of thumbs); irrelevant."
+        },
+        {
+          "label": "B",
+          "text": "avaricious",
+          "lemma": "avaricious",
+          "is_correct": false,
+          "brief_note": "Greedy; describes people, not these events."
+        },
+        {
+          "label": "C",
+          "text": "morbid",
+          "lemma": "morbid",
+          "is_correct": true,
+          "brief_note": "Connected with death; sums up the list."
+        },
+        {
+          "label": "D",
+          "text": "exhilarating",
+          "lemma": "exhilarating",
+          "is_correct": false,
+          "brief_note": "Thrilling; wrong tone for these events."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q04",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "adhering",
+      "answer_lemma": "adhere",
+      "matched_sense_id": 29,
+      "matched_synset_id": 10826,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "adhering to these precautions",
+        "context_cue": "\"To these precautions\" needs a verb meaning follow.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "reverting",
+          "lemma": "reverting",
+          "is_correct": false,
+          "brief_note": "'Revert to' means go back to; not about following rules."
+        },
+        {
+          "label": "B",
+          "text": "adhering",
+          "lemma": "adhere",
+          "is_correct": true,
+          "brief_note": "'Adhere to' means follow closely; standard with rules and precautions."
+        },
+        {
+          "label": "C",
+          "text": "contributing",
+          "lemma": "contributing",
+          "is_correct": false,
+          "brief_note": "'Contribute to' means help cause or give; not follow."
+        },
+        {
+          "label": "D",
+          "text": "subscribing",
+          "lemma": "subscribe",
+          "is_correct": false,
+          "brief_note": "'Subscribe to' means agree with or pay for; used with views or services, not precautions."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q05",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "substantiate",
+      "answer_lemma": "substantiate",
+      "matched_sense_id": 1144,
+      "matched_synset_id": 13959,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "substantiate his theory",
+        "context_cue": "He \"offered experimental evidence, case study reports\", which supports the theory.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "allocate",
+          "lemma": "allocate",
+          "is_correct": false,
+          "brief_note": "To distribute resources; does not fit a theory."
+        },
+        {
+          "label": "B",
+          "text": "incorporate",
+          "lemma": "incorporate",
+          "is_correct": false,
+          "brief_note": "To include as a part; evidence does not incorporate a theory."
+        },
+        {
+          "label": "C",
+          "text": "exacerbate",
+          "lemma": "exacerbate",
+          "is_correct": false,
+          "brief_note": "To make worse; does not fit a theory."
+        },
+        {
+          "label": "D",
+          "text": "substantiate",
+          "lemma": "substantiate",
+          "is_correct": true,
+          "brief_note": "To support with evidence; exactly what he did."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q06",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "analogous",
+      "answer_lemma": "analogous",
+      "matched_sense_id": 49,
+      "matched_synset_id": 34183,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "is analogous to",
+        "context_cue": "A bridge design is compared with \"a spider's web structure\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "analogous",
+          "lemma": "analogous",
+          "is_correct": true,
+          "brief_note": "Similar in some respects; 'analogous to' makes the comparison."
+        },
+        {
+          "label": "B",
+          "text": "susceptible",
+          "lemma": "susceptible",
+          "is_correct": false,
+          "brief_note": "'Susceptible to' means easily affected by; not a comparison."
+        },
+        {
+          "label": "C",
+          "text": "indifferent",
+          "lemma": "indifferent",
+          "is_correct": false,
+          "brief_note": "'Indifferent to' means not caring about; a design has no feelings."
+        },
+        {
+          "label": "D",
+          "text": "intangible",
+          "lemma": "intangible",
+          "is_correct": false,
+          "brief_note": "Impossible to touch or measure; does not take 'to' here."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q07",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "leverage",
+      "answer_lemma": "leverage",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "The verb sense 'use to maximum advantage' is not in the database. Nearest: leverage, sense_id 649 (noun, 'strategic advantage; power to act effectively'); verb senses 648 and 650 do not match.",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "leverage single-cell technology",
+        "context_cue": "The team will use a technology \"to investigate more tissues\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "leverage",
+          "lemma": "leverage",
+          "is_correct": true,
+          "brief_note": "To use something to advantage; common with 'technology'."
+        },
+        {
+          "label": "B",
+          "text": "manufacture",
+          "lemma": "manufacture",
+          "is_correct": false,
+          "brief_note": "To make in large quantities; the team wants to use it, not produce it."
+        },
+        {
+          "label": "C",
+          "text": "screen",
+          "lemma": "screen",
+          "is_correct": false,
+          "brief_note": "To test or filter; the technology is the tool, not the thing tested."
+        },
+        {
+          "label": "D",
+          "text": "prescribe",
+          "lemma": "prescribe",
+          "is_correct": false,
+          "brief_note": "To order as treatment; not used of a research tool."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "tenacious",
+      "answer_lemma": "tenacious",
+      "matched_sense_id": 1190,
+      "matched_synset_id": 37951,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "tenacious islanders",
+        "context_cue": "They \"responded reluctantly\", while the immigrants \"agreed immediately\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "exquisite",
+          "lemma": "exquisite",
+          "is_correct": false,
+          "brief_note": "Extremely beautiful; does not explain reluctance."
+        },
+        {
+          "label": "B",
+          "text": "robust",
+          "lemma": "robust",
+          "is_correct": false,
+          "brief_note": "Strong and healthy; does not explain reluctance."
+        },
+        {
+          "label": "C",
+          "text": "tenacious",
+          "lemma": "tenacious",
+          "is_correct": true,
+          "brief_note": "Stubbornly persistent; explains the reluctance to compromise."
+        },
+        {
+          "label": "D",
+          "text": "mediocre",
+          "lemma": "mediocre",
+          "is_correct": false,
+          "brief_note": "Of average quality; does not explain reluctance."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "expunged",
+      "answer_lemma": "expunge",
+      "matched_sense_id": 517,
+      "matched_synset_id": 27008,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "were expunged from an article",
+        "context_cue": "Passages \"naming individuals\" had to be taken out before printing.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "expounded",
+          "lemma": "expound",
+          "is_correct": false,
+          "brief_note": "Explained in detail; the opposite of removing."
+        },
+        {
+          "label": "B",
+          "text": "expunged",
+          "lemma": "expunge",
+          "is_correct": true,
+          "brief_note": "Removed completely; used of text and records."
+        },
+        {
+          "label": "C",
+          "text": "detached",
+          "lemma": "detached",
+          "is_correct": false,
+          "brief_note": "Separated physically; not used of passages in a text."
+        },
+        {
+          "label": "D",
+          "text": "dismantled",
+          "lemma": "dismantled",
+          "is_correct": false,
+          "brief_note": "Taken apart; used of machines or systems."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "profanities",
+      "answer_lemma": "profanity",
+      "matched_sense_id": 819,
+      "matched_synset_id": 70637,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "shouted profanities at",
+        "context_cue": "A convicted criminal shouting at the jury is angry.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "profanities",
+          "lemma": "profanity",
+          "is_correct": true,
+          "brief_note": "Swear words; 'shout profanities at' is a standard collocation."
+        },
+        {
+          "label": "B",
+          "text": "approbations",
+          "lemma": "approbation",
+          "is_correct": false,
+          "brief_note": "Expressions of approval; wrong tone."
+        },
+        {
+          "label": "C",
+          "text": "benedictions",
+          "lemma": "benediction",
+          "is_correct": false,
+          "brief_note": "Blessings; wrong tone."
+        },
+        {
+          "label": "D",
+          "text": "amenities",
+          "lemma": "amenities",
+          "is_correct": false,
+          "brief_note": "Useful facilities; cannot be shouted."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "grievance",
+      "answer_lemma": "grievance",
+      "matched_sense_id": 555,
+      "matched_synset_id": 71062,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "workers' grievance",
+        "context_cue": "Workers \"complained about the job conditions\", so their complaint is investigated.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "divergence",
+          "lemma": "divergence",
+          "is_correct": false,
+          "brief_note": "Difference or separation; not what a complaint committee investigates."
+        },
+        {
+          "label": "B",
+          "text": "grievance",
+          "lemma": "grievance",
+          "is_correct": true,
+          "brief_note": "A complaint about unfair treatment; standard in labour contexts."
+        },
+        {
+          "label": "C",
+          "text": "serendipity",
+          "lemma": "serendipity",
+          "is_correct": false,
+          "brief_note": "Lucky discovery by chance; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "disparagement",
+          "lemma": "disparagement",
+          "is_correct": false,
+          "brief_note": "Belittling remarks; the workers have complaints about conditions."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_114_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "antithetical",
+      "answer_lemma": "antithetical",
+      "matched_sense_id": 70,
+      "matched_synset_id": 34102,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "was antithetical to",
+        "context_cue": "Punishing students conflicts with the mission of \"educating all of its students\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "extravagant",
+          "lemma": "extravagant",
+          "is_correct": false,
+          "brief_note": "Wasteful or excessive; does not take 'to' in this sense."
+        },
+        {
+          "label": "B",
+          "text": "compatible",
+          "lemma": "compatible",
+          "is_correct": false,
+          "brief_note": "Able to exist together; takes 'with' and gives the opposite meaning."
+        },
+        {
+          "label": "C",
+          "text": "antithetical",
+          "lemma": "antithetical",
+          "is_correct": true,
+          "brief_note": "Directly opposed; 'antithetical to' shows the conflict."
+        },
+        {
+          "label": "D",
+          "text": "outrageous",
+          "lemma": "outrageous",
+          "is_correct": false,
+          "brief_note": "Shocking; does not show conflict with the mission."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q01",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ambivalent",
+      "answer_lemma": "ambivalent",
+      "matched_sense_id": 45,
+      "matched_synset_id": 7444,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "felt ambivalent about leaving",
+        "context_cue": "\"Despite being excited\" signals mixed feelings.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "decisive",
+          "lemma": "decisive",
+          "is_correct": false,
+          "brief_note": "Able to decide firmly; no contrast with 'excited'."
+        },
+        {
+          "label": "B",
+          "text": "ambivalent",
+          "lemma": "ambivalent",
+          "is_correct": true,
+          "brief_note": "Having mixed feelings; fits the contrast."
+        },
+        {
+          "label": "C",
+          "text": "indifferent",
+          "lemma": "indifferent",
+          "is_correct": false,
+          "brief_note": "Having no interest; contradicts 'excited'."
+        },
+        {
+          "label": "D",
+          "text": "resolute",
+          "lemma": "resolute",
+          "is_correct": false,
+          "brief_note": "Determined; no contrast with 'excited'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q02",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mitigate",
+      "answer_lemma": "mitigate",
+      "matched_sense_id": 701,
+      "matched_synset_id": 17540,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "mitigate the financial burden",
+        "context_cue": "\"Tax incentives\" are meant to help small businesses.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "intensify",
+          "lemma": "intensify",
+          "is_correct": false,
+          "brief_note": "To make stronger; the opposite of the purpose."
+        },
+        {
+          "label": "B",
+          "text": "complicate",
+          "lemma": "complicate",
+          "is_correct": false,
+          "brief_note": "To make more difficult; the opposite of the purpose."
+        },
+        {
+          "label": "C",
+          "text": "mitigate",
+          "lemma": "mitigate",
+          "is_correct": true,
+          "brief_note": "To make less severe; 'mitigate the burden' is a standard collocation."
+        },
+        {
+          "label": "D",
+          "text": "provoke",
+          "lemma": "provoke",
+          "is_correct": false,
+          "brief_note": "To cause a reaction; does not collocate with 'burden'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q03",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "incongruous",
+      "answer_lemma": "incongruous",
+      "matched_sense_id": 587,
+      "matched_synset_id": 12336,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "seemed incongruous at",
+        "context_cue": "\"Casual attire\" clashes with a \"formal awards ceremony\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "harmonious",
+          "lemma": "harmonious",
+          "is_correct": false,
+          "brief_note": "Fitting well together; the opposite."
+        },
+        {
+          "label": "B",
+          "text": "conventional",
+          "lemma": "conventional",
+          "is_correct": false,
+          "brief_note": "Usual; casual clothes are not usual at a formal event."
+        },
+        {
+          "label": "C",
+          "text": "incongruous",
+          "lemma": "incongruous",
+          "is_correct": true,
+          "brief_note": "Out of place; describes the clash."
+        },
+        {
+          "label": "D",
+          "text": "deliberate",
+          "lemma": "deliberate",
+          "is_correct": false,
+          "brief_note": "Done on purpose; does not express the clash."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q04",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "obscure",
+      "answer_lemma": "obscure",
+      "matched_sense_id": 722,
+      "matched_synset_id": 11863,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "so obscure that",
+        "context_cue": "\"Even specialists struggled to interpret them\" is the result of the quality.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "obscure",
+          "lemma": "obscure",
+          "is_correct": true,
+          "brief_note": "Hard to understand; produces the stated result."
+        },
+        {
+          "label": "B",
+          "text": "transparent",
+          "lemma": "transparent",
+          "is_correct": false,
+          "brief_note": "Clear; would not make specialists struggle."
+        },
+        {
+          "label": "C",
+          "text": "concise",
+          "lemma": "concise",
+          "is_correct": false,
+          "brief_note": "Short and clear; would not normally cause this result."
+        },
+        {
+          "label": "D",
+          "text": "accessible",
+          "lemma": "accessible",
+          "is_correct": false,
+          "brief_note": "Easy to understand; the opposite."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q05",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "pragmatic",
+      "answer_lemma": "pragmatic",
+      "matched_sense_id": 808,
+      "matched_synset_id": 32369,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "pragmatic solution",
+        "context_cue": "\"Rather than an idealistic one\" and \"limited time and resources\" call for the opposite of idealistic.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "pragmatic",
+          "lemma": "pragmatic",
+          "is_correct": true,
+          "brief_note": "Practical; contrasts with 'idealistic'."
+        },
+        {
+          "label": "B",
+          "text": "speculative",
+          "lemma": "speculative",
+          "is_correct": false,
+          "brief_note": "Based on guesses; does not contrast with 'idealistic'."
+        },
+        {
+          "label": "C",
+          "text": "impulsive",
+          "lemma": "impulsive",
+          "is_correct": false,
+          "brief_note": "Done without thought; does not suit a planned solution."
+        },
+        {
+          "label": "D",
+          "text": "abstract",
+          "lemma": "abstract",
+          "is_correct": false,
+          "brief_note": "Theoretical; closer to 'idealistic' than opposed to it."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q06",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "eloquent",
+      "answer_lemma": "eloquent",
+      "matched_sense_id": 464,
+      "matched_synset_id": 3153,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "eloquent speech",
+        "context_cue": "The speech \"moved the audience and clarified a complex issue\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "verbose",
+          "lemma": "verbose",
+          "is_correct": false,
+          "brief_note": "Using too many words; would not clarify an issue."
+        },
+        {
+          "label": "B",
+          "text": "restrained",
+          "lemma": "restrained",
+          "is_correct": false,
+          "brief_note": "Controlled; does not explain moving the audience."
+        },
+        {
+          "label": "C",
+          "text": "defensive",
+          "lemma": "defensive",
+          "is_correct": false,
+          "brief_note": "Protecting oneself from criticism; wrong tone."
+        },
+        {
+          "label": "D",
+          "text": "eloquent",
+          "lemma": "eloquent",
+          "is_correct": true,
+          "brief_note": "Expressive and effective; explains both effects."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q07",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ubiquitous",
+      "answer_lemma": "ubiquitous",
+      "matched_sense_id": 1250,
+      "matched_synset_id": 31105,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "become so ubiquitous that",
+        "context_cue": "People \"notice it only when it disappears\", so it is normally everywhere.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "exclusive",
+          "lemma": "exclusive",
+          "is_correct": false,
+          "brief_note": "Limited to a few; the opposite."
+        },
+        {
+          "label": "B",
+          "text": "innovative",
+          "lemma": "innovative",
+          "is_correct": false,
+          "brief_note": "New and original; would make people notice it."
+        },
+        {
+          "label": "C",
+          "text": "ubiquitous",
+          "lemma": "ubiquitous",
+          "is_correct": true,
+          "brief_note": "Present everywhere; explains why it goes unnoticed."
+        },
+        {
+          "label": "D",
+          "text": "intermittent",
+          "lemma": "intermittent",
+          "is_correct": false,
+          "brief_note": "Starting and stopping; would make people notice it often."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q08",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "circumspect",
+      "answer_lemma": "circumspect",
+      "matched_sense_id": 153,
+      "matched_synset_id": 31800,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "circumspect response",
+        "context_cue": "\"Aware of the political consequences\" leads to caution.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "impulsive",
+          "lemma": "impulsive",
+          "is_correct": false,
+          "brief_note": "Without thinking; contradicts 'aware of the consequences'."
+        },
+        {
+          "label": "B",
+          "text": "circumspect",
+          "lemma": "circumspect",
+          "is_correct": true,
+          "brief_note": "Careful about possible consequences; matches the cue."
+        },
+        {
+          "label": "C",
+          "text": "candid",
+          "lemma": "candid",
+          "is_correct": false,
+          "brief_note": "Frank; less likely for someone worried about consequences."
+        },
+        {
+          "label": "D",
+          "text": "dramatic",
+          "lemma": "dramatic",
+          "is_correct": false,
+          "brief_note": "Striking or theatrical; does not follow from the cue."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q09",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "tenuous",
+      "answer_lemma": "tenuous",
+      "matched_sense_id": 1197,
+      "matched_synset_id": 35644,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "was tenuous",
+        "context_cue": "\"Relying on assumptions rather than solid data\" shows weak evidence.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "tenuous",
+          "lemma": "tenuous",
+          "is_correct": true,
+          "brief_note": "Weak, lacking substance; matches the description."
+        },
+        {
+          "label": "B",
+          "text": "compelling",
+          "lemma": "compelling",
+          "is_correct": false,
+          "brief_note": "Convincing; the opposite."
+        },
+        {
+          "label": "C",
+          "text": "comprehensive",
+          "lemma": "comprehensive",
+          "is_correct": false,
+          "brief_note": "Complete; contradicts reliance on assumptions."
+        },
+        {
+          "label": "D",
+          "text": "definitive",
+          "lemma": "definitive",
+          "is_correct": false,
+          "brief_note": "Conclusive; the opposite."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q10",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "conventional",
+      "answer_lemma": "conventional",
+      "matched_sense_id": 254,
+      "matched_synset_id": 28947,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "conventional approach",
+        "context_cue": "\"Although\" his peers were bold, he \"still favored\" the opposite.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "radical",
+          "lemma": "radical",
+          "is_correct": false,
+          "brief_note": "Extreme or new; no contrast with 'bold'."
+        },
+        {
+          "label": "B",
+          "text": "experimental",
+          "lemma": "experimental",
+          "is_correct": false,
+          "brief_note": "Trying new things; repeats what his peers did."
+        },
+        {
+          "label": "C",
+          "text": "conventional",
+          "lemma": "conventional",
+          "is_correct": true,
+          "brief_note": "Traditional; gives the contrast."
+        },
+        {
+          "label": "D",
+          "text": "unorthodox",
+          "lemma": "unorthodox",
+          "is_correct": false,
+          "brief_note": "Not traditional; no contrast with 'bold'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "derive",
+      "answer_lemma": "derive",
+      "matched_sense_id": 332,
+      "matched_synset_id": 44035,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "derive from ancient Greek",
+        "context_cue": "Modern terms have their origin in an older language.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "diverge",
+          "lemma": "diverge",
+          "is_correct": false,
+          "brief_note": "'Diverge from' means move away from; not origin."
+        },
+        {
+          "label": "B",
+          "text": "derive",
+          "lemma": "derive",
+          "is_correct": true,
+          "brief_note": "'Derive from' means come from; standard for word origins."
+        },
+        {
+          "label": "C",
+          "text": "deteriorate",
+          "lemma": "deteriorate",
+          "is_correct": false,
+          "brief_note": "To get worse; does not fit 'from ancient Greek'."
+        },
+        {
+          "label": "D",
+          "text": "fluctuate",
+          "lemma": "fluctuate",
+          "is_correct": false,
+          "brief_note": "To vary up and down; does not fit 'from ancient Greek'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "scrutinize",
+      "answer_lemma": "scrutinize",
+      "matched_sense_id": 1023,
+      "matched_synset_id": 14446,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "scrutinize every statistic carefully",
+        "context_cue": "\"Carefully\" and \"before releasing the report\" suggest checking.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "overlook",
+          "lemma": "overlook",
+          "is_correct": false,
+          "brief_note": "To fail to notice; contradicts 'carefully'."
+        },
+        {
+          "label": "B",
+          "text": "expedite",
+          "lemma": "expedite",
+          "is_correct": false,
+          "brief_note": "To speed up; does not apply to a statistic."
+        },
+        {
+          "label": "C",
+          "text": "scrutinize",
+          "lemma": "scrutinize",
+          "is_correct": true,
+          "brief_note": "To examine closely; fits checking before release."
+        },
+        {
+          "label": "D",
+          "text": "summarize",
+          "lemma": "summarize",
+          "is_correct": false,
+          "brief_note": "To give the main points; 'every statistic' is checked, not summarized."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q13",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "substantiate",
+      "answer_lemma": "substantiate",
+      "matched_sense_id": 1144,
+      "matched_synset_id": 13959,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "substantiate his claims",
+        "context_cue": "\"Without additional data\" means that evidence is missing.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "dismiss",
+          "lemma": "dismiss",
+          "is_correct": false,
+          "brief_note": "To reject; does not need more data here."
+        },
+        {
+          "label": "B",
+          "text": "contradict",
+          "lemma": "contradict",
+          "is_correct": false,
+          "brief_note": "To say the opposite; a researcher would not aim to contradict his own claims."
+        },
+        {
+          "label": "C",
+          "text": "substantiate",
+          "lemma": "substantiate",
+          "is_correct": true,
+          "brief_note": "To prove with evidence; 'substantiate claims' is a standard collocation."
+        },
+        {
+          "label": "D",
+          "text": "speculate",
+          "lemma": "speculate",
+          "is_correct": false,
+          "brief_note": "To guess; intransitive ('speculate about') and needs no data."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q14",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "paradoxical",
+      "answer_lemma": "paradoxical",
+      "matched_sense_id": 798,
+      "matched_synset_id": 18082,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "It is paradoxical that",
+        "context_cue": "Regulation is expected to limit innovation, yet it can \"encourage\" it.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "predictable",
+          "lemma": "predictable",
+          "is_correct": false,
+          "brief_note": "Expected; the result is surprising."
+        },
+        {
+          "label": "B",
+          "text": "illogical",
+          "lemma": "illogical",
+          "is_correct": false,
+          "brief_note": "Not logical; would deny something the sentence presents as true."
+        },
+        {
+          "label": "C",
+          "text": "simplistic",
+          "lemma": "simplistic",
+          "is_correct": false,
+          "brief_note": "Too simple; does not describe this surprising fact."
+        },
+        {
+          "label": "D",
+          "text": "paradoxical",
+          "lemma": "paradoxical",
+          "is_correct": true,
+          "brief_note": "Seemingly contradictory but true; fits the surprising result."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q15",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "relegated",
+      "answer_lemma": "relegate",
+      "matched_sense_id": 892,
+      "matched_synset_id": 38965,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "was relegated to",
+        "context_cue": "\"To a less prominent section\" shows a move downward.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "promoted",
+          "lemma": "promote",
+          "is_correct": false,
+          "brief_note": "Moved up; contradicts 'less prominent'."
+        },
+        {
+          "label": "B",
+          "text": "highlighted",
+          "lemma": "highlight",
+          "is_correct": false,
+          "brief_note": "Given emphasis; contradicts 'less prominent'."
+        },
+        {
+          "label": "C",
+          "text": "replenished",
+          "lemma": "replenish",
+          "is_correct": false,
+          "brief_note": "Filled again; does not apply to an article."
+        },
+        {
+          "label": "D",
+          "text": "relegated",
+          "lemma": "relegate",
+          "is_correct": true,
+          "brief_note": "Moved to a lower position; 'relegated to' matches."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q16",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "keep the peace",
+      "answer_lemma": "keep the peace",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Idiom 'keep the peace' (= prevent conflict) has no entry in the vocabulary database.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "tried to keep the peace",
+        "context_cue": "\"Caught between two friends\" and \"by mediating\" show that he wants to avoid conflict.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "take sides",
+          "lemma": "take sides",
+          "is_correct": false,
+          "brief_note": "To support one side; the opposite of mediating."
+        },
+        {
+          "label": "B",
+          "text": "keep the peace",
+          "lemma": "keep the peace",
+          "is_correct": true,
+          "brief_note": "To prevent conflict; done by mediating."
+        },
+        {
+          "label": "C",
+          "text": "start a quarrel",
+          "lemma": "start a quarrel",
+          "is_correct": false,
+          "brief_note": "To begin an argument; the opposite of mediating."
+        },
+        {
+          "label": "D",
+          "text": "burn bridges",
+          "lemma": "burn bridges",
+          "is_correct": false,
+          "brief_note": "To destroy relationships; the opposite of mediating."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q17",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "kick back",
+      "answer_lemma": "kick back",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Phrasal verb 'kick back' (= relax) has no entry in the vocabulary database.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "to kick back, relax",
+        "context_cue": "Listed with \"relax, and forget about work\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "kick back",
+          "lemma": "kick back",
+          "is_correct": true,
+          "brief_note": "To relax; matches the other verbs in the list."
+        },
+        {
+          "label": "B",
+          "text": "stress out",
+          "lemma": "stress out",
+          "is_correct": false,
+          "brief_note": "To become anxious; the opposite."
+        },
+        {
+          "label": "C",
+          "text": "hit it off",
+          "lemma": "hit it off",
+          "is_correct": false,
+          "brief_note": "To get on well with someone at first meeting; irrelevant."
+        },
+        {
+          "label": "D",
+          "text": "push through",
+          "lemma": "push through",
+          "is_correct": false,
+          "brief_note": "To continue despite difficulty; the opposite of resting."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q18",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "loosely connected suppositions",
+      "answer_lemma": "loosely connected suppositions",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Multi-word option. Head noun in the database: supposition, sense_id 1155 ('a hypothesis that is taken for granted').",
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "depended on loosely connected suppositions",
+        "context_cue": "\"Although ... appeared persuasive\" and \"weakened its credibility\" require a weakness.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "a rigorously tested evidentiary base",
+          "lemma": "a rigorously tested evidentiary base",
+          "is_correct": false,
+          "brief_note": "A strength; would not weaken credibility."
+        },
+        {
+          "label": "B",
+          "text": "a coherent explanatory structure",
+          "lemma": "a coherent explanatory structure",
+          "is_correct": false,
+          "brief_note": "A strength; would not weaken credibility."
+        },
+        {
+          "label": "C",
+          "text": "loosely connected suppositions",
+          "lemma": "loosely connected suppositions",
+          "is_correct": true,
+          "brief_note": "Weakly linked assumptions; explains the loss of credibility."
+        },
+        {
+          "label": "D",
+          "text": "a comprehensive analytical design",
+          "lemma": "a comprehensive analytical design",
+          "is_correct": false,
+          "brief_note": "A strength; would not weaken credibility."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q19",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "selectively integrates",
+      "answer_lemma": "selectively integrates",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Multi-word option. Head verb in the database: integrate, sense_id 620 ('make into a whole or make part of a whole').",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "selectively integrates earlier findings into",
+        "context_cue": "\"Into a unified argument\" needs a verb of combining, and the verb must express a strength.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "selectively integrates",
+          "lemma": "selectively integrates",
+          "is_correct": true,
+          "brief_note": "Combines chosen parts; 'integrate ... into' fits the structure and the praise."
+        },
+        {
+          "label": "B",
+          "text": "openly challenges",
+          "lemma": "openly challenges",
+          "is_correct": false,
+          "brief_note": "'Challenge ... into a unified argument' does not work."
+        },
+        {
+          "label": "C",
+          "text": "deliberately disregards",
+          "lemma": "deliberately disregards",
+          "is_correct": false,
+          "brief_note": "Ignores; the opposite of using earlier findings."
+        },
+        {
+          "label": "D",
+          "text": "superficially summarizes",
+          "lemma": "superficially summarizes",
+          "is_correct": false,
+          "brief_note": "'Superficially' is negative and conflicts with 'strength'."
+        }
+      ]
+    },
+    {
+      "question_id": "NTU_115_Q20",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "carefully noncommittal",
+      "answer_lemma": "carefully noncommittal",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Multi-word option. Head adjective in the database: noncommittal, sense_id 718 ('refusing to bind oneself to a particular course of action or view or the like').",
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "was carefully noncommittal",
+        "context_cue": "\"Avoid committing ... to a definitive stance\" and \"interpretive flexibility\" define the answer.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "carefully noncommittal",
+          "lemma": "carefully noncommittal",
+          "is_correct": true,
+          "brief_note": "Avoids taking a position; matches the stated aim."
+        },
+        {
+          "label": "B",
+          "text": "overtly confrontational",
+          "lemma": "overtly confrontational",
+          "is_correct": false,
+          "brief_note": "Openly hostile; would take a clear position."
+        },
+        {
+          "label": "C",
+          "text": "unusually transparent",
+          "lemma": "unusually transparent",
+          "is_correct": false,
+          "brief_note": "Very clear; would reduce interpretive flexibility."
+        },
+        {
+          "label": "D",
+          "text": "explicitly prescriptive",
+          "lemma": "explicitly prescriptive",
+          "is_correct": false,
+          "brief_note": "Gives exact rules; would reduce interpretive flexibility."
+        }
+      ]
+    }
+  ]
+}

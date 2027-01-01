@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExamVocabAnalysisBatch",
+  "type": "object",
+  "required": ["schema_version", "model_name", "analyses"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "model_name": { "type": "string" },
+    "analyses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question_id",
+          "predicted_answer",
+          "confidence",
+          "needs_human_review",
+          "answer_text",
+          "answer_lemma",
+          "matched_sense_id",
+          "matched_synset_id",
+          "question_usage",
+          "option_analyses"
+        ],
+        "properties": {
+          "question_id": { "type": "string" },
+          "predicted_answer": { "type": "string", "enum": ["A", "B", "C", "D", "E"] },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "needs_human_review": { "type": "boolean" },
+          "answer_text": { "type": "string" },
+          "answer_lemma": { "type": "string" },
+          "matched_sense_id": { "type": ["integer", "null"] },
+          "matched_synset_id": { "type": ["integer", "null"] },
+          "fallback_usage_note": { "type": ["string", "null"] },
+          "question_usage": {
+            "type": "object",
+            "required": [
+              "pos_in_context",
+              "collocation_in_stem",
+              "context_cue",
+              "trap_type"
+            ],
+            "properties": {
+              "pos_in_context": { "type": "string" },
+              "collocation_in_stem": { "type": "string" },
+              "context_cue": { "type": "string" },
+              "trap_type": {
+                "type": "string",
+                "enum": [
+                  "same_root_confusable",
+                  "near_synonym",
+                  "collocation_idiom",
+                  "look_alike_spelling",
+                  "grammar_pos",
+                  "context_logic"
+                ]
+              }
+            }
+          },
+          "option_analyses": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["label", "text", "lemma", "is_correct", "brief_note"],
+              "properties": {
+                "label": { "type": "string" },
+                "text": { "type": "string" },
+                "lemma": { "type": "string" },
+                "is_correct": { "type": "boolean" },
+                "brief_note": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
