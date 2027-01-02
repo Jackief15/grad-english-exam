@@ -9,8 +9,8 @@
     activeTab: "root",          // "root" | "prefix" | "suffix" | "words"
     query: "",
     rootMultiOnly: true,        // Default to showing multi-word root families first
-    schoolFilter: "ALL",        // "ALL" or exact school name
-    selectedYears: new Set(),   // Empty = all years; non-empty = multi-selected ROC years
+    selectedExams: new Set(),   // Empty = all papers; non-empty = selected exam ids (school × year matrix)
+    matrixOpen: window.innerWidth > 980, // School × year matrix panel
     levelBuckets: { L14: true, L56: true, NONE: true }, // Independent include/exclude toggles across ALL tabs
     answerOnly: false,          // In All Words tab: show only past-exam inferred-answer words
     showAllAnswers: false,      // Practice mode (false) vs Study mode (true)
@@ -28,6 +28,8 @@
     context_logic: "語境邏輯",
   };
 
+  const DATA_VERSION = "20270102-2";
+
   const els = {
     metaScope: document.getElementById("meta-scope"),
     statsStrip: document.getElementById("stats-strip"),
@@ -35,14 +37,24 @@
     countPrefix: document.getElementById("count-prefix"),
     countSuffix: document.getElementById("count-suffix"),
     countWords: document.getElementById("count-words"),
+    toolbar: document.querySelector(".toolbar"),
     searchInput: document.getElementById("search-input"),
     subbar: document.getElementById("subbar"),
+    examMatrix: document.getElementById("exam-matrix"),
     listContainer: document.getElementById("list-container"),
     detailPane: document.getElementById("detail-pane"),
     detailContent: document.getElementById("detail-content"),
     drawerBackdrop: document.getElementById("drawer-backdrop"),
     closeDrawerBtn: document.getElementById("close-drawer-btn"),
   };
+
+  function syncToolbarHeight() {
+    if (!els.toolbar) return;
+    const h = Math.ceil(els.toolbar.getBoundingClientRect().height);
+    if (h > 0) {
+      document.documentElement.style.setProperty("--toolbar-h", `${h}px`);
+    }
+  }
 
   function esc(str) {
     return String(str ?? "")
@@ -53,7 +65,10 @@
   }
 
   function highlightBlank(stem) {
-    return esc(stem).replace(/_{3,}/g, '<span class="exam-blank">_____</span>');
+    return esc(stem)
+      .replace(/_{3,}/g, '<span class="exam-blank">_____</span>')
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/&lt;u&gt;(.+?)&lt;\/u&gt;/gi, '<u class="exam-underline">$1</u>');
   }
 
   const SCHOOL_SHORT_MAP = {
@@ -84,15 +99,26 @@
     return `${sc} ${ex.year_roc}${subj}`.trim();
   }
 
+  // "英文A" / "英文(B)" -> "A" / "B"; papers of one school are treated as separate rows
+  function paperLetter(ex) {
+    const m = /([A-Z])[)）]?$/.exec(ex.subject || "");
+    return m ? m[1] : "";
+  }
+
   function formatCompactExamTag(examId) {
     const ex = state.examLookup[examId];
     if (!ex) return examId;
-    return `${shortSchoolName(ex.school)}${ex.year_roc}`;
+    return `${shortSchoolName(ex.school)}${paperLetter(ex)}${ex.year_roc}`;
+  }
+
+  function paperRowLabel(ex) {
+    const letter = paperLetter(ex);
+    return `${shortSchoolName(ex.school)} ${letter ? `英文${letter}` : ex.subject || ""}`.trim();
   }
 
   async function init() {
     try {
-      const resp = await fetch("./assets/vocab_data.json");
+      const resp = await fetch(`./assets/vocab_data.json?v=${DATA_VERSION}`);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       state.data = await resp.json();
     } catch (err) {
@@ -165,6 +191,11 @@
       restoreFromHash();
       renderAll();
     });
+
+    if (els.toolbar && typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(syncToolbarHeight).observe(els.toolbar);
+    }
+    window.addEventListener("resize", syncToolbarHeight);
   }
 
   function updateTabUI() {
@@ -274,29 +305,12 @@
       );
     }
 
-    // School filter (auto-shown whenever multiple schools exist in exams)
-    const schools = [...new Set(state.data.exams.map((e) => e.school).filter(Boolean))];
-    if (schools.length > 1) {
-      parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">學校：</span>`);
-      parts.push(`<button class="filter-chip ${state.schoolFilter === "ALL" ? "active" : ""}" data-school="ALL">全部</button>`);
-      for (const sc of schools) {
-        parts.push(
-          `<button class="filter-chip ${state.schoolFilter === sc ? "active" : ""}" data-school="${esc(sc)}">${esc(shortSchoolName(sc))}</button>`
-        );
-      }
-    }
-
-    // Year filter (multi-selectable!) dynamically built from exams present in the database
-    const years = [...new Set(state.data.exams.map((e) => e.year_roc).filter(Boolean))].sort((a, b) => a - b);
-    const allYearsOn = state.selectedYears.size === 0;
-    parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">年份（可複選）：</span>`);
-    parts.push(`<button class="filter-chip ${allYearsOn ? "active" : ""}" data-year="ALL">全部</button>`);
-    for (const yr of years) {
-      const isYrAct = state.selectedYears.has(String(yr));
-      parts.push(
-        `<button class="filter-chip ${isYrAct ? "active" : ""}" data-year="${yr}">${yr} 年</button>`
-      );
-    }
+    // School × year matrix toggle
+    parts.push(
+      `<button class="filter-chip matrix-toggle ${state.matrixOpen || state.selectedExams.size ? "active" : ""}" data-action="toggle-matrix" aria-expanded="${state.matrixOpen}" aria-controls="exam-matrix">學校與年度 <b>${
+        state.selectedExams.size ? `${state.selectedExams.size} 份` : "全部"
+      }</b> ${state.matrixOpen ? "▴" : "▾"}</button>`
+    );
 
     // Independent include/exclude level toggles across ALL tabs (Roots / Prefixes / Suffixes / All Words)
     parts.push(`<span style="margin-left:6px;color:var(--ink-muted)">高中英文參考詞彙表分級（點擊開關）：</span>`);
@@ -360,30 +374,23 @@
         renderList();
       })
     );
-    els.subbar.querySelectorAll("[data-school]").forEach((b) =>
-      b.addEventListener("click", () => {
-        state.schoolFilter = b.dataset.school;
-        renderSubbar();
-        renderList();
-      })
-    );
-    els.subbar.querySelectorAll("[data-year]").forEach((b) =>
-      b.addEventListener("click", () => {
-        const y = b.dataset.year;
-        if (y === "ALL") {
-          state.selectedYears.clear();
-        } else if (state.selectedYears.has(y)) {
-          state.selectedYears.delete(y);
-        } else {
-          state.selectedYears.add(y);
-          if (state.selectedYears.size === years.length) {
-            state.selectedYears.clear();
-          }
+    els.subbar.querySelector("[data-action='toggle-matrix']").addEventListener("click", () => {
+      state.matrixOpen = !state.matrixOpen;
+      renderSubbar();
+      renderExamMatrix();
+      const toggleBtn = els.subbar.querySelector("[data-action='toggle-matrix']");
+      toggleBtn?.focus({ preventScroll: true });
+      // Bring the panel cleanly below the sticky toolbar when opened further down the page
+      if (state.matrixOpen) {
+        const isSticky = els.toolbar && getComputedStyle(els.toolbar).position === "sticky";
+        const topOffset = isSticky ? els.toolbar.getBoundingClientRect().height + 8 : 8;
+        const rect = els.examMatrix.getBoundingClientRect();
+        if (rect.top < topOffset || rect.top > window.innerHeight - 60) {
+          const targetY = Math.max(0, rect.top + window.scrollY - topOffset);
+          window.scrollTo({ top: targetY, behavior: "smooth" });
         }
-        renderSubbar();
-        renderList();
-      })
-    );
+      }
+    });
     els.subbar.querySelectorAll("[data-bucket]").forEach((b) =>
       b.addEventListener("click", () => {
         const k = b.dataset.bucket;
@@ -392,6 +399,7 @@
         renderList();
       })
     );
+    syncToolbarHeight();
   }
 
   function wordMatchesLevel(wObj) {
@@ -403,13 +411,111 @@
   }
 
   function wordMatchesExam(wObj) {
-    if (state.schoolFilter === "ALL" && state.selectedYears.size === 0) return true;
-    return wObj.occurrences.some((o) => {
-      const ex = state.examLookup[o.exam_id];
-      if (!ex) return false;
-      const okSchool = state.schoolFilter === "ALL" || ex.school === state.schoolFilter;
-      const okYear = state.selectedYears.size === 0 || state.selectedYears.has(String(ex.year_roc));
-      return okSchool && okYear;
+    return state.selectedExams.size === 0 || wObj.occurrences.some((o) => state.selectedExams.has(o.exam_id));
+  }
+
+  function morphemeMatchesQuery(m, q) {
+    if (!m || !q) return false;
+    return (
+      (m.canonical || "").toLowerCase().includes(q) ||
+      (m.origin || "").toLowerCase().includes(q) ||
+      (m.meaning || "").toLowerCase().includes(q) ||
+      (m.pos_effect || "").toLowerCase().includes(q)
+    );
+  }
+
+  function wordMatchesMorphemeMeta(wObj, q, kinds = ["prefix", "root", "suffix"]) {
+    if (!q) return true;
+    return kinds.some((kind) => {
+      const field = kind === "prefix" ? "prefixes" : kind === "root" ? "roots" : "suffixes";
+      return (wObj[field] || []).some((k) => morphemeMatchesQuery(state.morphemeLookup[kind][k], q));
+    });
+  }
+
+  // Toggle a cell, a row or a column. Everything selected is the same as no filter.
+  function toggleExams(ids) {
+    const allOn = ids.every((id) => state.selectedExams.has(id));
+    ids.forEach((id) => (allOn ? state.selectedExams.delete(id) : state.selectedExams.add(id)));
+    if (state.selectedExams.size === state.data.exams.length) state.selectedExams.clear();
+  }
+
+  function renderExamMatrix() {
+    els.examMatrix.hidden = !state.matrixOpen;
+    if (!state.matrixOpen) return;
+
+    const years = [...new Set(state.data.exams.map((e) => e.year_roc))].sort((a, b) => b - a);
+    const rows = new Map();
+    for (const ex of state.data.exams) {
+      const label = paperRowLabel(ex);
+      if (!rows.has(label)) rows.set(label, []);
+      rows.get(label).push(ex);
+    }
+    // Words per paper under the current level, search and answer-only conditions
+    const searchKinds = state.activeTab === "words" ? ["prefix", "root", "suffix"] : [state.activeTab];
+    const wordsByExam = {};
+    for (const wObj of Object.values(state.data.words)) {
+      if (!wordMatchesLevel(wObj)) continue;
+      if (state.activeTab === "words" && state.answerOnly && !wObj.is_exam_answer) continue;
+      if (state.query && !wordMatchesQuery(wObj, state.query) && !wordMatchesMorphemeMeta(wObj, state.query, searchKinds)) continue;
+      for (const o of wObj.occurrences) (wordsByExam[o.exam_id] ||= new Set()).add(wObj.word);
+    }
+    const countWords = (exams) => new Set(exams.flatMap((ex) => [...(wordsByExam[ex.id] || [])])).size;
+    const isOn = (exams) => exams.length > 0 && exams.every((ex) => state.selectedExams.has(ex.id));
+    const ids = (exams) => esc(exams.map((ex) => ex.id).join(" "));
+
+    const head = years
+      .map((yr) => {
+        const exams = state.data.exams.filter((ex) => ex.year_roc === yr);
+        return `<th scope="col"><button class="mx-year ${isOn(exams) ? "on" : ""}" data-exams="${ids(exams)}" aria-pressed="${isOn(exams)}">${yr}</button></th>`;
+      })
+      .join("");
+    const body = [...rows]
+      .map(([label, exams]) => {
+        const cells = years
+          .map((yr) => {
+            const cell = exams.filter((ex) => ex.year_roc === yr);
+            if (!cell.length) return `<td><span class="mx-none" title="沒有這份考卷">–</span></td>`;
+            return `<td><button class="mx-cell ${isOn(cell) ? "on" : ""}" data-exams="${ids(cell)}" aria-pressed="${isOn(cell)}" aria-label="${esc(label)} ${yr} 年，${countWords(cell)} 個單字">${countWords(cell)}</button></td>`;
+          })
+          .join("");
+        return `<tr><th scope="row"><button class="mx-school ${isOn(exams) ? "on" : ""}" data-exams="${ids(exams)}" aria-pressed="${isOn(exams)}" title="${countWords(exams)} 個不重複單字"><span>${esc(label)}</span><span class="mx-total">${countWords(exams)}</span></button></th>${cells}</tr>`;
+      })
+      .join("");
+
+    const picked = [...rows]
+      .map(([label, exams]) => {
+        const on = exams.filter((ex) => state.selectedExams.has(ex.id));
+        if (!on.length) return "";
+        return `${label} ${on.length === exams.length ? "全部年度" : on.map((ex) => ex.year_roc).sort((a, b) => b - a).join("、")}`;
+      })
+      .filter(Boolean);
+    const scope = state.selectedExams.size ? state.data.exams.filter((ex) => state.selectedExams.has(ex.id)) : state.data.exams;
+
+    els.examMatrix.innerHTML = `
+      <div class="mx-card">
+        <div class="mx-head">
+          <b>學校 × 年度</b>
+          <span class="mx-hint">點擊單格、校名或年度切換選取；數字為符合目前條件的單字數</span>
+          <button class="mx-all" data-action="all-exams" ${state.selectedExams.size ? "" : "disabled"}>顯示全部</button>
+        </div>
+        <div class="mx-scroll"><table class="mx-table"><thead><tr><th scope="col" aria-label="校系與考科"></th>${head}</tr></thead><tbody>${body}</tbody></table></div>
+        <div class="mx-foot">已選：${esc(picked.length ? picked.join("；") : "全部考卷")}（共 ${countWords(scope)} 個不重複單字）</div>
+      </div>`;
+
+    const refresh = (selector) => {
+      renderSubbar();
+      renderList();
+      els.examMatrix.querySelector(selector)?.focus({ preventScroll: true });
+    };
+    els.examMatrix.querySelectorAll("[data-exams]").forEach((b) =>
+      b.addEventListener("click", () => {
+        toggleExams(b.dataset.exams.split(" "));
+        refresh(`.${b.classList[0]}[data-exams="${CSS.escape(b.dataset.exams)}"]`);
+      })
+    );
+    els.examMatrix.querySelector("[data-action='all-exams']").addEventListener("click", () => {
+      state.selectedExams.clear();
+      refresh(".mx-year");
     });
   }
 
@@ -446,6 +552,7 @@
   }
 
   function renderList() {
+    renderExamMatrix();
     if (state.activeTab === "words") {
       renderAllWordsTable();
     } else {
@@ -478,12 +585,7 @@
 
       // Apply search query: match either the morpheme metadata OR any of its words/questions
       if (q) {
-        const morphMatch =
-          m.canonical.toLowerCase().includes(q) ||
-          (m.origin || "").toLowerCase().includes(q) ||
-          (m.meaning || "").toLowerCase().includes(q) ||
-          (m.pos_effect || "").toLowerCase().includes(q);
-        if (!morphMatch) {
+        if (!morphemeMatchesQuery(m, q)) {
           matchedWords = matchedWords.filter((w) => wordMatchesQuery(state.data.words[w], q));
           if (matchedWords.length === 0) continue;
         }
@@ -537,15 +639,7 @@
         if (!wordMatchesExam(wObj)) return false;
         if (!wordMatchesLevel(wObj)) return false;
         if (state.answerOnly && !wObj.is_exam_answer) return false;
-        if (!wordMatchesQuery(wObj, q)) {
-          // Also match morpheme names
-          const mHit = [
-            ...wObj.prefixes.map((k) => state.morphemeLookup.prefix[k]?.canonical || ""),
-            ...wObj.roots.map((k) => state.morphemeLookup.root[k]?.canonical || ""),
-            ...wObj.suffixes.map((k) => state.morphemeLookup.suffix[k]?.canonical || ""),
-          ].some((c) => c.toLowerCase().includes(q));
-          if (!mHit) return false;
-        }
+        if (!wordMatchesQuery(wObj, q) && !wordMatchesMorphemeMeta(wObj, q)) return false;
         return true;
       })
       .sort((a, b) => a.word.localeCompare(b.word));
@@ -806,7 +900,9 @@
       })
       .join("");
 
-    // 5. Examples
+    const sensesSectionHtml = wObj.senses.length
+      ? `<ul class="sense-list">${sensesHtml}</ul>`
+      : `<div class="formula-note">目前離線字典庫無此拼法之詞條（若為歷屆試卷原文拼字誤差，請參考上方考題解析）。</div>`;
     const examplesHtml = wObj.examples.length
       ? `<ul class="example-list">${wObj.examples
           .map(
@@ -893,7 +989,7 @@
           <span>英文定義 Definitions</span>
           <span class="section-count">依 OEWN tagcount / sensenum 排序</span>
         </h3>
-        <ul class="sense-list">${sensesHtml}</ul>
+        ${sensesSectionHtml}
       </div>
 
       <div class="detail-section">

@@ -79,6 +79,8 @@ html, body {
   letter-spacing: 0.06em;
   padding: 6px 10px;
   border-radius: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-title {
@@ -331,6 +333,161 @@ html, body {
   font-size: 12px;
 }
 
+/* School × Year Matrix */
+.matrix-toggle b {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
+  margin: 0 2px;
+}
+
+.exam-matrix {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 24px 0;
+}
+
+.mx-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+
+.mx-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  font-size: 14px;
+}
+
+.mx-hint,
+.mx-foot {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.mx-foot {
+  margin-top: 10px;
+}
+
+.mx-all {
+  margin-left: auto;
+  border: 0;
+  background: none;
+  padding: 4px;
+  color: var(--accent);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.mx-all:disabled {
+  color: var(--ink-muted);
+  cursor: default;
+}
+
+.mx-scroll {
+  overflow-x: auto;
+}
+
+.mx-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mx-table th,
+.mx-table td {
+  padding: 4px 3px;
+  text-align: center;
+  font-weight: 400;
+}
+
+.mx-table tbody tr + tr > * {
+  border-top: 1px solid var(--border);
+}
+
+.mx-table thead > tr > * {
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.mx-table tr > :first-child {
+  position: sticky;
+  left: 0;
+  width: 168px;
+  background: var(--surface);
+}
+
+.mx-school,
+.mx-year,
+.mx-cell {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.mx-school {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.mx-total,
+.mx-year,
+.mx-cell,
+.mx-none {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.mx-total {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.mx-year {
+  font-weight: 600;
+}
+
+.mx-cell {
+  min-width: 44px;
+  background: var(--surface-subtle);
+  border-color: var(--border);
+  color: var(--ink-secondary);
+}
+
+.mx-none {
+  color: var(--ink-muted);
+}
+
+.mx-school:hover,
+.mx-year:hover,
+.mx-cell:hover {
+  border-color: var(--accent-bd);
+}
+
+.mx-school.on,
+.mx-year.on {
+  background: var(--accent-soft);
+  border-color: var(--accent-bd);
+  color: var(--accent);
+}
+
+.mx-cell.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
 /* Main Master-Detail Workspace */
 .workspace {
   max-width: 1440px;
@@ -548,8 +705,8 @@ html, body {
 /* Detail Pane */
 .detail-pane {
   position: sticky;
-  top: 106px;
-  max-height: calc(100vh - 124px);
+  top: calc(var(--toolbar-h, 106px) + 12px);
+  max-height: calc(100vh - var(--toolbar-h, 106px) - 28px);
   overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -749,6 +906,12 @@ html, body {
   color: var(--accent);
   margin: 0 2px;
   padding: 0 4px;
+}
+
+.exam-underline {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
 }
 
 .exam-options-grid {
@@ -1108,6 +1271,35 @@ html, body {
 
 /* Responsive mobile drawer */
 @media (max-width: 980px) {
+  .toolbar {
+    position: static;
+  }
+
+  .exam-matrix {
+    padding: 14px 14px 0;
+  }
+
+  .mx-card {
+    padding: 12px;
+  }
+
+  .mx-table tr > :first-child {
+    width: 84px;
+  }
+
+  .mx-school {
+    padding: 5px 4px;
+  }
+
+  .mx-total {
+    display: none;
+  }
+
+  .mx-cell {
+    min-width: 38px;
+    padding: 5px 2px;
+  }
+
   .workspace {
     grid-template-columns: 1fr;
     padding: 14px 14px 32px;
