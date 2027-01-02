@@ -130,29 +130,36 @@ html, body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 16px;
+  gap: 8px 14px;
   font-size: 12px;
   color: var(--ink-secondary);
 }
 
 .legend-label {
+  font-size: 11px;
   font-weight: 600;
+  letter-spacing: 0.04em;
   color: var(--ink-muted);
+  padding-right: 6px;
+  border-right: 1px solid var(--border-strong);
 }
 
 .legend-item {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  white-space: nowrap;
 }
 
 .legend-pill-selected {
   background: var(--accent);
   color: #fff;
+  font-family: "JetBrains Mono", monospace;
   font-size: 11px;
   font-weight: 600;
   padding: 1px 7px;
   border-radius: 5px;
+  line-height: 1.5;
 }
 
 /* Toolbar & Tabs */
