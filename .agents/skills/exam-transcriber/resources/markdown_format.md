@@ -61,7 +61,7 @@ The contamination observed in wild boars {{16}} from their consumption of truffl
 | Section | `## ` + printed heading. It must contain one of: Vocabulary/詞彙/字彙, Structure/Grammar/文法, Cloze/綜合測驗/克漏字, Reading/閱讀, Writing/Essay/Composition/作文/寫作. |
 | Instruction | `> ` lines straight after the section heading |
 | Passage | `### <label>: Questions 16-20`, then the text, then its questions. Required for cloze and reading. If the paper prints no label or range, add `Passage 1: Questions …`. |
-| Question | `### N`, numbered 1..`questions` without gaps. A cloze question has no stem. |
+| Question | `### N`, numbered 1..`questions` without gaps. A cloze question has no stem. If a cloze passage sits inside another section (NCCU_A_113 Grammar, Q23-25), keep it there: use a passage heading and `{{23}}` blanks as usual. |
 | Option | `- (A) text`, one per line, three to five per question. Lower-case `(a)` becomes `(A)`. |
 | Blank in a sentence | `_____` (exactly five underscores, whatever the printed length) |
 | Numbered blank in a passage | `{{16}}` |

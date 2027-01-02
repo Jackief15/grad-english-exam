@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_B_115_Q01",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "supplement",
+      "answer_lemma": "supplement",
+      "matched_sense_id": 3491,
+      "matched_synset_id": 38127,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "supplement them by addressing",
+        "context_cue": "\"not meant to replace existing models but to\" add what was missing.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "simplify",
+          "lemma": "simplify",
+          "is_correct": false,
+          "brief_note": "Make easier; adding overlooked variables makes them fuller, not simpler."
+        },
+        {
+          "label": "B",
+          "text": "dismiss",
+          "lemma": "dismiss",
+          "is_correct": false,
+          "brief_note": "Reject; too close to replacing them."
+        },
+        {
+          "label": "C",
+          "text": "contradict",
+          "lemma": "contradict",
+          "is_correct": false,
+          "brief_note": "Say the opposite; does not fit helping the models."
+        },
+        {
+          "label": "D",
+          "text": "supplement",
+          "lemma": "supplement",
+          "is_correct": true,
+          "brief_note": "Add to and complete; adds the overlooked variables."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q02",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "subtle",
+      "answer_lemma": "subtle",
+      "matched_sense_id": 3468,
+      "matched_synset_id": 29325,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a subtle criticism of",
+        "context_cue": "It \"appears neutral\" and only \"a closer reading reveals\" it.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "subtle",
+          "lemma": "subtle",
+          "is_correct": true,
+          "brief_note": "Not easy to notice; explains why closer reading is needed."
+        },
+        {
+          "label": "B",
+          "text": "casual",
+          "lemma": "casual",
+          "is_correct": false,
+          "brief_note": "Relaxed or not serious; does not explain why it was hard to see."
+        },
+        {
+          "label": "C",
+          "text": "random",
+          "lemma": "random",
+          "is_correct": false,
+          "brief_note": "Without a pattern; does not fit criticism."
+        },
+        {
+          "label": "D",
+          "text": "excessive",
+          "lemma": "excessive",
+          "is_correct": false,
+          "brief_note": "Too much; would be easy to see."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q03",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "implicit",
+      "answer_lemma": "implicit",
+      "matched_sense_id": 1842,
+      "matched_synset_id": 18107,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "the study remain implicit",
+        "context_cue": "The assumptions are \"underlying\" and not stated, \"raising concerns about the validity\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "implicit",
+          "lemma": "implicit",
+          "is_correct": true,
+          "brief_note": "Suggested but not stated; hidden assumptions weaken trust in the results."
+        },
+        {
+          "label": "B",
+          "text": "obsolete",
+          "lemma": "obsolete",
+          "is_correct": false,
+          "brief_note": "Out of date; does not fit remain for assumptions in this study."
+        },
+        {
+          "label": "C",
+          "text": "irrelevant",
+          "lemma": "irrelevant",
+          "is_correct": false,
+          "brief_note": "Not connected; assumptions underlying a study are relevant to it."
+        },
+        {
+          "label": "D",
+          "text": "excessive",
+          "lemma": "excessive",
+          "is_correct": false,
+          "brief_note": "Too much; assumptions do not remain excessive."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q04",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "coherent",
+      "answer_lemma": "coherent",
+      "matched_sense_id": 520,
+      "matched_synset_id": 10380,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a coherent framework",
+        "context_cue": "It was \"rejected\" because something good was missing.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "optional",
+          "lemma": "optional",
+          "is_correct": false,
+          "brief_note": "Not required; lacking this would not be a fault."
+        },
+        {
+          "label": "B",
+          "text": "coherent",
+          "lemma": "coherent",
+          "is_correct": true,
+          "brief_note": "Logical and well connected; coherent framework is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "decorative",
+          "lemma": "decorative",
+          "is_correct": false,
+          "brief_note": "Only for looks; lacking this would not be a fault."
+        },
+        {
+          "label": "D",
+          "text": "superficial",
+          "lemma": "superficial",
+          "is_correct": false,
+          "brief_note": "Not deep; lacking this would be good."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q05",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "premature",
+      "answer_lemma": "premature",
+      "matched_sense_id": 2564,
+      "matched_synset_id": 16209,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "would be premature",
+        "context_cue": "\"such a limited sample\" is not enough for \"drawing conclusions\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "generous",
+          "lemma": "generous",
+          "is_correct": false,
+          "brief_note": "Giving freely; does not fit a warning."
+        },
+        {
+          "label": "B",
+          "text": "inevitable",
+          "lemma": "inevitable",
+          "is_correct": false,
+          "brief_note": "Certain to happen; does not fit a warning against it."
+        },
+        {
+          "label": "C",
+          "text": "premature",
+          "lemma": "premature",
+          "is_correct": true,
+          "brief_note": "Too early; more data is needed first."
+        },
+        {
+          "label": "D",
+          "text": "redundant",
+          "lemma": "redundant",
+          "is_correct": false,
+          "brief_note": "Not needed because repeated; the problem is too little data."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q06",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ambiguous",
+      "answer_lemma": "ambiguous",
+      "matched_sense_id": 130,
+      "matched_synset_id": 17407,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "remarks were deliberately ambiguous",
+        "context_cue": "\"allowing multiple interpretations without committing to a specific stance\".",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "candid",
+          "lemma": "candid",
+          "is_correct": false,
+          "brief_note": "Open and honest; the opposite."
+        },
+        {
+          "label": "B",
+          "text": "dogmatic",
+          "lemma": "dogmatic",
+          "is_correct": false,
+          "brief_note": "Stating opinions as facts; would be a clear stance."
+        },
+        {
+          "label": "C",
+          "text": "erroneous",
+          "lemma": "erroneous",
+          "is_correct": false,
+          "brief_note": "Wrong; being wrong does not give many meanings."
+        },
+        {
+          "label": "D",
+          "text": "ambiguous",
+          "lemma": "ambiguous",
+          "is_correct": true,
+          "brief_note": "Having more than one meaning; exactly what the sentence describes."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q07",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "neglected",
+      "answer_lemma": "neglected",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb neglect, to fail to pay attention to. The candidates give only adjective senses and the verb form; the nearest is sense 2304 (disregarded).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "traditional frameworks have largely neglected",
+        "context_cue": "The new theory explains \"anomalies\" that others did not.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "resolved",
+          "lemma": "resolved",
+          "is_correct": false,
+          "brief_note": "Solved; then no new theory would be needed."
+        },
+        {
+          "label": "B",
+          "text": "amplified",
+          "lemma": "amplify",
+          "is_correct": false,
+          "brief_note": "Made larger; frameworks do not do this to anomalies."
+        },
+        {
+          "label": "C",
+          "text": "neglected",
+          "lemma": "neglected",
+          "is_correct": true,
+          "brief_note": "Not given attention to; explains why a new theory is needed."
+        },
+        {
+          "label": "D",
+          "text": "replicated",
+          "lemma": "replicate",
+          "is_correct": false,
+          "brief_note": "Copied or repeated; does not explain the need for a new theory."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q08",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "imprecise",
+      "answer_lemma": "imprecise",
+      "matched_sense_id": 1850,
+      "matched_synset_id": 30988,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "its imprecise use of language",
+        "context_cue": "It \"obscured key distinctions\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "literal",
+          "lemma": "literal",
+          "is_correct": false,
+          "brief_note": "Using the basic meaning of words; would not hide distinctions."
+        },
+        {
+          "label": "B",
+          "text": "imprecise",
+          "lemma": "imprecise",
+          "is_correct": true,
+          "brief_note": "Not exact; unclear words hide differences."
+        },
+        {
+          "label": "C",
+          "text": "ornamental",
+          "lemma": "ornamental",
+          "is_correct": false,
+          "brief_note": "Decorative; about style rather than unclear differences."
+        },
+        {
+          "label": "D",
+          "text": "economical",
+          "lemma": "economical",
+          "is_correct": false,
+          "brief_note": "Using few words; not a clear reason for hidden distinctions."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "complex",
+      "answer_lemma": "complex",
+      "matched_sense_id": 570,
+      "matched_synset_id": 35827,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "proved far more complex",
+        "context_cue": "\"initially praised, but\" shows that problems appeared later.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "trivial",
+          "lemma": "trivial",
+          "is_correct": false,
+          "brief_note": "Not important; does not contrast with early praise."
+        },
+        {
+          "label": "B",
+          "text": "complex",
+          "lemma": "complex",
+          "is_correct": true,
+          "brief_note": "Difficult to understand or deal with; contrasts with the simple early praise."
+        },
+        {
+          "label": "C",
+          "text": "reversible",
+          "lemma": "reversible",
+          "is_correct": false,
+          "brief_note": "Able to be undone; would be good news."
+        },
+        {
+          "label": "D",
+          "text": "transparent",
+          "lemma": "transparent",
+          "is_correct": false,
+          "brief_note": "Easy to see through; would be good news."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "tentative",
+      "answer_lemma": "tentative",
+      "matched_sense_id": 3564,
+      "matched_synset_id": 12232,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "its conclusions remain tentative",
+        "context_cue": "\"Although\" and \"uncontrolled external variables\" make the results uncertain.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "tentative",
+          "lemma": "tentative",
+          "is_correct": true,
+          "brief_note": "Not certain or final; fits uncontrolled variables."
+        },
+        {
+          "label": "B",
+          "text": "conclusive",
+          "lemma": "conclusive",
+          "is_correct": false,
+          "brief_note": "Proving something; the opposite."
+        },
+        {
+          "label": "C",
+          "text": "telegraphic",
+          "lemma": "telegraphic",
+          "is_correct": false,
+          "brief_note": "Very short, like a telegram; not about certainty."
+        },
+        {
+          "label": "D",
+          "text": "categorical",
+          "lemma": "categorical",
+          "is_correct": false,
+          "brief_note": "Absolute and without doubt; the opposite."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q11",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "as follows",
+      "answer_lemma": "as follows",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "A fixed expression used to introduce a list. The database has no candidate senses for it.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "are as follows",
+        "context_cue": "The colon introduces a list: \"a pencil, a notebook, and three erasers\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "as follows",
+          "lemma": "as follows",
+          "is_correct": true,
+          "brief_note": "Used to introduce a list; exactly what follows here."
+        },
+        {
+          "label": "B",
+          "text": "on purpose",
+          "lemma": "on purpose",
+          "is_correct": false,
+          "brief_note": "Deliberately; does not introduce a list."
+        },
+        {
+          "label": "C",
+          "text": "pros and cons",
+          "lemma": "pros and cons",
+          "is_correct": false,
+          "brief_note": "Good and bad points; the list is of items."
+        },
+        {
+          "label": "D",
+          "text": "at odds",
+          "lemma": "at odds",
+          "is_correct": false,
+          "brief_note": "In disagreement; does not introduce a list."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "prospective",
+      "answer_lemma": "prospective",
+      "matched_sense_id": 2661,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a potential customer",
+        "context_cue": "He tried to \"persuade\" the person \"to buy the product\", so the person had not bought it yet.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "major",
+          "lemma": "major",
+          "is_correct": false,
+          "brief_note": "Important or large; not about the future."
+        },
+        {
+          "label": "B",
+          "text": "personal",
+          "lemma": "personal",
+          "is_correct": false,
+          "brief_note": "Private or belonging to one person; not about the future."
+        },
+        {
+          "label": "C",
+          "text": "prospective",
+          "lemma": "prospective",
+          "is_correct": true,
+          "brief_note": "Likely to become one; a prospective customer is a potential customer."
+        },
+        {
+          "label": "D",
+          "text": "confidential",
+          "lemma": "confidential",
+          "is_correct": false,
+          "brief_note": "Secret; not about the future."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q13",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "edible",
+      "answer_lemma": "edible",
+      "matched_sense_id": 1271,
+      "matched_synset_id": 16409,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "They are edible",
+        "context_cue": "The leaves \"are safe to eat\", while \"other parts are poisonous\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deliberate",
+          "lemma": "deliberate",
+          "is_correct": false,
+          "brief_note": "Done on purpose; does not describe leaves."
+        },
+        {
+          "label": "B",
+          "text": "artificial",
+          "lemma": "artificial",
+          "is_correct": false,
+          "brief_note": "Made by people; the leaves are natural."
+        },
+        {
+          "label": "C",
+          "text": "edible",
+          "lemma": "edible",
+          "is_correct": true,
+          "brief_note": "Safe to eat; repeats the first sentence."
+        },
+        {
+          "label": "D",
+          "text": "productive",
+          "lemma": "productive",
+          "is_correct": false,
+          "brief_note": "Producing a lot; not about safety."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q14",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "environmental",
+      "answer_lemma": "environmental",
+      "matched_sense_id": 1359,
+      "matched_synset_id": 46894,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "other environmental issues",
+        "context_cue": "\"climate change and other\" needs the class that climate change belongs to.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "environmental",
+          "lemma": "environmental",
+          "is_correct": true,
+          "brief_note": "About the natural world; climate change is an environmental issue."
+        },
+        {
+          "label": "B",
+          "text": "horizontal",
+          "lemma": "horizontal",
+          "is_correct": false,
+          "brief_note": "Flat or level; does not describe issues."
+        },
+        {
+          "label": "C",
+          "text": "judgemental",
+          "lemma": "judgemental",
+          "is_correct": false,
+          "brief_note": "Too quick to criticize; describes people."
+        },
+        {
+          "label": "D",
+          "text": "digital",
+          "lemma": "digital",
+          "is_correct": false,
+          "brief_note": "About computers; climate change is not a digital issue."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_115_Q15",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "artificial",
+      "answer_lemma": "artificial",
+      "matched_sense_id": 210,
+      "matched_synset_id": 27324,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "artificial fabric",
+        "context_cue": "It \"looks and feels like silk\" but is made with \"technology\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "inaccurate",
+          "lemma": "inaccurate",
+          "is_correct": false,
+          "brief_note": "Not correct; does not describe fabric."
+        },
+        {
+          "label": "B",
+          "text": "artificial",
+          "lemma": "artificial",
+          "is_correct": true,
+          "brief_note": "Made by people; fits fabric that only looks like silk."
+        },
+        {
+          "label": "C",
+          "text": "insurmountable",
+          "lemma": "insurmountable",
+          "is_correct": false,
+          "brief_note": "Too great to overcome; describes problems."
+        },
+        {
+          "label": "D",
+          "text": "monotonous",
+          "lemma": "monotonous",
+          "is_correct": false,
+          "brief_note": "Boring because it never changes; does not describe fabric."
+        }
+      ]
+    }
+  ]
+}

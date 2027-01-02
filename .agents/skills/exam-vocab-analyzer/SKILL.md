@@ -97,6 +97,38 @@ Any question with `needs_human_review = 1` (low/medium confidence, disagreement 
 
 Then rebuild with `python3 src/build_site_data.py`, which copies the analyses to the site and re-links their sense ids by `synset_id`. `matched_sense_id` in `exam_questions.sqlite` is a snapshot from import time; for joins with `senses`, use the `question_analyses` table in `vocab_master.sqlite`.
 
+### Step 5: Flag Doubtful Word Parts
+
+The prefixes, roots and suffixes are picked automatically and some are wrong. Review the prefixes, roots and suffixes of every new word of the exam, distractors included, and record the doubtful or missing ones. **Do not change the word parts.**
+
+```bash
+python3 ".agents/skills/exam-vocab-analyzer/scripts/root_review.py" list --exam-id NCCU_A_115
+```
+
+Add one row per doubtful link to `data/processed/root_review.csv`:
+
+- `part` and `current`: exactly as `list` prints them (`root`, `latin:capio`). For a missing part, leave `current` blank.
+- `verdict`: `錯誤` when the origin is clear and the link contradicts it; `存疑` when sources disagree or the link is only distant; `缺漏` when a clear part is not linked at all; `詞形` when the root is right but duplicated or not reduced to its base form, which splits a word family.
+- `suggestion` and `reason`: in Traditional Chinese. For `缺漏`, start `suggestion` with the key to add, such as `latin:candeo（發光）`, so that `check` can tell when it is done. Look the word up in `etymology_index.sqlite` (table `etym`) before you write either, and say when the source itself gives the right origin.
+- `status`: leave blank. It becomes `已修正` once a correction is applied; the user may write their own decision.
+
+Where each part came from is in `vocab_master.sqlite`: `words.part_sources` (one line per word), `word_morphemes.source` (with the entry it was read from) and `morphemes.meaning_source`. Categories: etymology-db, MorphyNet, 程式推斷 (guessed from spelling, check these first), 人工更正, 人工補充.
+
+Patterns behind most errors so far:
+
+1. **Same spelling, different word**: accents are dropped, so *lātus* (carried) replaces *latus* (side), and *undermine* gets the *mina* weight unit.
+2. **"Related" read as "derived"**: *habeō* lists *capiō* as related, so *habitat* and *doubt* got -cap-. English words that are only cognates of a Latin one (*come*, *veniō*) belong here too.
+3. **Word ending read as a suffix**: -ise in *comprise*, -al in *conceal*, -ist in *consist*.
+
+Then run `root_review.py check`. It reports rows that do not match the database.
+
+**When the user asks to correct reviewed rows**, never edit `vocab_master.sqlite` or `vocab_data.json` (the next build overwrites them):
+
+1. Add the word to [word_part_corrections.json](../../../src/word_part_corrections.json): under `root`, `prefix`, `suffix` or `compound`, map the wrong key to the right one, or to `null` to drop it. Use a key that already exists where there is one, so the word joins that family; define a new one under `parts`. `drop_pie` and `drop_lineage` remove the wrong branch from the lineage. Native words keep no root, like the rest of the database.
+2. Record everything that `etymology_index.sqlite` or MorphyNet does not state, such as a root you supplied, a meaning you wrote or a part you split off, in `data/processed/root_review_manual.csv`, so the user can check it in a dictionary. The build reads this file (`words`, `part`, `key`) to label those parts 人工補充 instead of 人工更正, so fill it in first.
+3. Run `python3 src/build_site_data.py`. A `WARNING` means a correction no longer matches what was picked automatically.
+4. Set `status` to `已修正`, run `root_review.py check`, and confirm that only the intended words changed.
+
 ## Report
 
-Give the derived answers, labelled as derived (推導答案，非官方). List every question that needs review with its reason: uncertain answer, or no matching sense.
+Give the derived answers, labelled as derived (推導答案，非官方). List every question that needs review with its reason: uncertain answer, or no matching sense. Give the number of word parts added to `root_review.csv`.

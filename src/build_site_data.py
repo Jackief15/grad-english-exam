@@ -17,6 +17,7 @@ Outputs:
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import sqlite3
@@ -26,7 +27,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
-BASE_DIR = Path("/Users/Jackie/Desktop/English Vocabulary")
+BASE_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE_DIR / "src"))
 sys.path.insert(0, str(BASE_DIR / ".agents/skills/exam-vocab-analyzer/scripts"))
 
@@ -35,6 +36,8 @@ from exam_bridge import lemmatize_option
 
 EXAM_DB = BASE_DIR / "data/processed/past_exams/exam_questions.sqlite"
 CEEC_JSON = BASE_DIR / "data/raw/ceec_108_6k.json"
+CORRECTIONS_JSON = BASE_DIR / "src/word_part_corrections.json"
+MANUAL_CSV = BASE_DIR / "data/processed/root_review_manual.csv"
 OUT_SQLITE = BASE_DIR / "data/processed/vocab_master.sqlite"
 OUT_SITE_JSON = BASE_DIR / "assets/vocab_data.json"
 
@@ -267,6 +270,7 @@ def save_unified_sqlite(
             compounds TEXT,
             pie_roots TEXT,
             lineage TEXT,
+            part_sources TEXT,
             synonyms TEXT,
             antonyms TEXT,
             derivatives TEXT,
@@ -282,6 +286,7 @@ def save_unified_sqlite(
             classical TEXT,
             meaning TEXT,
             pos_effect TEXT,
+            meaning_source TEXT,
             UNIQUE(kind, mkey)
         );
         CREATE TABLE word_morphemes (
@@ -369,13 +374,18 @@ def save_unified_sqlite(
 
     morpheme_ids: dict[tuple[str, str], int] = {}
 
+    # Neither etymology-db nor MorphyNet gives meanings; say which project file each one comes from.
+    added = json.loads(CORRECTIONS_JSON.read_text(encoding="utf-8"))["parts"]
+    meaning_sources = defaultdict(lambda: "morpheme_glossary.py（未註明出處）")
+    meaning_sources.update({(kind, k): f"人工補充 ({CORRECTIONS_JSON.name})" for kind, keys in added.items() for k in keys})
+
     def get_or_insert_morpheme(kind: str, mkey: str, canonical: str, classical: str, meaning: str, pos_effect: str) -> int:
         k = (kind, mkey)
         if k in morpheme_ids:
             return morpheme_ids[k]
         cur.execute(
-            "INSERT OR IGNORE INTO morphemes (kind, mkey, canonical, classical, meaning, pos_effect) VALUES (?,?,?,?,?,?)",
-            (kind, mkey, canonical, classical, meaning, pos_effect),
+            "INSERT OR IGNORE INTO morphemes (kind, mkey, canonical, classical, meaning, pos_effect, meaning_source) VALUES (?,?,?,?,?,?,?)",
+            (kind, mkey, canonical, classical, meaning, pos_effect, meaning_sources[kind, mkey] if meaning else None),
         )
         mid = cur.execute("SELECT id FROM morphemes WHERE kind=? AND mkey=?", (kind, mkey)).fetchone()[0]
         morpheme_ids[k] = mid
@@ -384,8 +394,8 @@ def save_unified_sqlite(
     for r in records:
         cur.execute(
             """
-            INSERT INTO words (word, ceec_level, ipa, grammar_profile, morphology_type, compounds, pie_roots, lineage, synonyms, antonyms, derivatives, vframes, usages, exam_count)
-            VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+            INSERT INTO words (word, ceec_level, ipa, grammar_profile, morphology_type, compounds, pie_roots, lineage, part_sources, synonyms, antonyms, derivatives, vframes, usages, exam_count)
+            VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
             """,
             (
                 r["word"],
@@ -396,6 +406,7 @@ def save_unified_sqlite(
                 json.dumps(r["morphology"]["compounds"], ensure_ascii=False),
                 json.dumps(r["morphology"]["pie_roots"], ensure_ascii=False),
                 json.dumps(r["morphology"]["lineage"], ensure_ascii=False),
+                r["morphology"]["part_sources"],
                 json.dumps(r["usage"]["synonyms"], ensure_ascii=False),
                 json.dumps(r["usage"]["antonyms"], ensure_ascii=False),
                 json.dumps(r["usage"]["derivatives"], ensure_ascii=False),
@@ -717,6 +728,108 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
     print(f"Exported GitHub Pages JSON -> {OUT_SITE_JSON} ({OUT_SITE_JSON.stat().st_size / 1024:.1f} KB)")
 
 
+def label_part_sources(records: list[dict[str, Any]]) -> None:
+    """Rewrite each part's source as `category (detail)`, and sum them up per word in `part_sources`.
+
+    Categories: etymology-db, MorphyNet, 程式推斷 (guessed from spelling), 人工更正 (reviewed fix that
+    the sources support), 人工補充 (reviewed fix that they do not state; listed in root_review_manual.csv).
+    """
+    unsourced = set()
+    if MANUAL_CSV.exists():
+        with MANUAL_CSV.open(encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                if row["type"] != "字義":
+                    unsourced.update((w, row["part"], row["key"]) for w in row["words"].split("、"))
+
+    def label(word: str, kind: str, key: str, raw: str) -> tuple[str, str]:
+        name = raw.split(" (", 1)[0]
+        if name == "manual correction":
+            category = "人工補充" if (word, kind, key) in unsourced else "人工更正"
+            return category, f"{category} ({CORRECTIONS_JSON.name})"
+        if name in ("etymology-db", "MorphyNet"):
+            return name, raw
+        if name in ("stem_strip", "surface_suffix_alignment", "prefix_stem_alignment"):
+            return "程式推斷", f"程式推斷 ({raw.replace(' (', ': ', 1).rstrip(')')})"
+        raise ValueError(f"unknown source {raw!r} for {word}")
+
+    for r in records:
+        m, summary = r["morphology"], []
+        for kind, field in (("prefix", "prefixes"), ("root", "roots"), ("suffix", "suffixes")):
+            for part in m[field]:
+                found: dict[str, str] = {}
+                for raw in [part["source"], *part.pop("also", [])]:
+                    category, text = label(r["word"], kind, part["key"], raw)
+                    found.setdefault(category, text)
+                if len(found) > 1:
+                    found.pop("程式推斷", None)  # a database entry says more than a guess
+                part["source"] = " + ".join(found.values())
+                summary.append(f"{part['key']}: {' + '.join(found)}")
+        if m["compounds"]:  # pipeline.py only takes compounds from the word's own etymology-db entry
+            summary.append(f"{' + '.join(m['compounds'])}: etymology-db")
+        m["part_sources"] = "; ".join(summary) or None
+
+
+def apply_word_part_corrections(records: list[dict[str, Any]]) -> None:
+    """Apply the reviewed fixes in word_part_corrections.json to the automatically picked word parts."""
+    data = json.loads(CORRECTIONS_JSON.read_text(encoding="utf-8"))
+    source = f"manual correction ({CORRECTIONS_JSON.name})"
+    fields = {"root": "roots", "prefix": "prefixes", "suffix": "suffixes"}
+    # Reuse an existing entry where there is one, so the corrected word joins that family unchanged.
+    known = {(kind, p["key"]): p for r in records for kind, f in fields.items() for p in r["morphology"][f]}
+
+    def make_part(kind: str, key: str) -> dict[str, str]:
+        if (kind, key) in known:
+            part = dict(known[kind, key])
+        elif key in data["parts"].get(kind, {}):
+            part = {"key": key, **data["parts"][kind][key]}
+        elif kind == "suffix":
+            part = {"key": key, **pl.SUFFIX_GLOSSARY[key]}
+        elif kind == "root":
+            part = {"key": key, **pl.ROOT_FAMILY_GLOSSARY[tuple(key.split(":", 1))]}
+        else:
+            raise KeyError(f"unknown {kind} {key!r} in {CORRECTIONS_JSON.name}")
+        if kind == "suffix":
+            part.update(raw=key, lang="English")
+        part["source"] = source
+        part.pop("also", None)
+        return part
+
+    by_word = {r["word"]: r["morphology"] for r in records}
+    for word, fix in data["words"].items():
+        m = by_word.get(word)
+        if m is None:
+            continue
+        stale = []
+        for kind, f in fields.items():
+            for wrong, right in fix.get(kind, {}).items():
+                i = next((i for i, p in enumerate(m[f]) if p["key"] == wrong), None)
+                if i is None:
+                    stale.append(f"{kind} {wrong}")
+                else:
+                    m[f][i : i + 1] = [make_part(kind, right)] if right else []
+        for wrong in fix.get("compound", {}):
+            if wrong in m["compounds"]:
+                m["compounds"].remove(wrong)
+            else:
+                stale.append(f"compound {wrong}")
+        if "add_suffix_first" in fix:
+            m["suffixes"].insert(0, make_part("suffix", fix["add_suffix_first"]))
+        for f, k in (("pie_roots", "drop_pie"), ("lineage", "drop_lineage")):
+            stale += [f"{f} {x}" for x in fix.get(k, []) if x not in m[f]]
+            m[f] = [x for x in m[f] if x not in fix.get(k, [])]
+        if stale:
+            print(f"WARNING: {CORRECTIONS_JSON.name}: {word} no longer has {', '.join(stale)}")
+
+        if m["compounds"]:
+            m["morphology_type"] = "compound"
+        elif m["prefixes"] or m["suffixes"]:
+            m["morphology_type"] = "affixed"
+        elif len(m["roots"]) >= 2:
+            m["morphology_type"] = "classical_compound"
+        else:
+            m["morphology_type"] = "simplex_root" if m["roots"] or m["pie_roots"] else "simplex"
+
+
 def main() -> None:
     t0 = time.time()
     exam_conn = sqlite3.connect(EXAM_DB)
@@ -774,6 +887,8 @@ def main() -> None:
     etym_conn.close()
     kaikki_conn.close()
 
+    apply_word_part_corrections(records)
+    label_part_sources(records)
     save_unified_sqlite(exams, questions, records)
     export_site_json(exams, questions, records)
 

@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_A_111_Q01",
+      "predicted_answer": "A",
+      "confidence": "medium",
+      "needs_human_review": true,
+      "answer_text": "graphic",
+      "answer_lemma": "graphic",
+      "matched_sense_id": 1701,
+      "matched_synset_id": 32375,
+      "fallback_usage_note": "Negative and damaging also fit the grammar; graphic is the best match with \"declines in movie violence\".",
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "portrayals of violence as graphic",
+        "context_cue": "\"declines in movie violence\" points to violence being shown less vividly, in contrast with \"overemphasize individual acts of violence\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "graphic",
+          "lemma": "graphic",
+          "is_correct": true,
+          "brief_note": "Shown in vivid, explicit detail; fewer graphic portrayals fits the reported decline."
+        },
+        {
+          "label": "B",
+          "text": "annexed",
+          "lemma": "annex",
+          "is_correct": false,
+          "brief_note": "Joined or added to something larger; cannot describe violence."
+        },
+        {
+          "label": "C",
+          "text": "negative",
+          "lemma": "negative",
+          "is_correct": false,
+          "brief_note": "Bad or harmful; fewer portrayals of violence as negative would not mean less violence."
+        },
+        {
+          "label": "D",
+          "text": "damaging",
+          "lemma": "damaging",
+          "is_correct": false,
+          "brief_note": "Causing harm; possible in form, but a less natural match for a decline in screen violence."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q02",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "undermined",
+      "answer_lemma": "undermine",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here undermine means to weaken a belief gradually. No candidate says this; the nearest is sense 3706 (hinder normal operations).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "experience is undermined",
+        "context_cue": "She makes \"the past so vivid\" that belief in the present as \"the true locus of experience\" becomes weaker.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "enhanced",
+          "lemma": "enhanced",
+          "is_correct": false,
+          "brief_note": "Improved; the belief becomes weaker, not better."
+        },
+        {
+          "label": "B",
+          "text": "strengthened",
+          "lemma": "strengthened",
+          "is_correct": false,
+          "brief_note": "Made stronger; the opposite of what the sentence needs."
+        },
+        {
+          "label": "C",
+          "text": "ridiculed",
+          "lemma": "ridicule",
+          "is_correct": false,
+          "brief_note": "Mocked; a vivid past weakens the belief but does not laugh at it."
+        },
+        {
+          "label": "D",
+          "text": "undermined",
+          "lemma": "undermine",
+          "is_correct": true,
+          "brief_note": "Gradually weakened; a vivid past makes us doubt that only the present is real."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q03",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "shields",
+      "answer_lemma": "shield",
+      "matched_sense_id": 3135,
+      "matched_synset_id": 21029,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "the ozone layer shields",
+        "context_cue": "\"Functioning as a filter\" and \"from much ultraviolet radiation\" call for shield something from something.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "shields",
+          "lemma": "shield",
+          "is_correct": true,
+          "brief_note": "Protects; shield A from B is the pattern used here."
+        },
+        {
+          "label": "B",
+          "text": "damages",
+          "lemma": "damages",
+          "is_correct": false,
+          "brief_note": "Harms; the ozone layer does the opposite."
+        },
+        {
+          "label": "C",
+          "text": "condenses",
+          "lemma": "condense",
+          "is_correct": false,
+          "brief_note": "Turns from gas into liquid, or shortens; does not take a surface as object here."
+        },
+        {
+          "label": "D",
+          "text": "permeates",
+          "lemma": "permeate",
+          "is_correct": false,
+          "brief_note": "Spreads through; radiation might permeate, but not the protective layer."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q04",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "acceptance",
+      "answer_lemma": "acceptance",
+      "matched_sense_id": 37,
+      "matched_synset_id": 65782,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "wholehearted acceptance of",
+        "context_cue": "His \"damaging attacks\" are weakened because he supports the policy's \"underlying assumptions\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "refusal",
+          "lemma": "refusal",
+          "is_correct": false,
+          "brief_note": "Saying no; this would agree with his attacks, not weaken them."
+        },
+        {
+          "label": "B",
+          "text": "challenge",
+          "lemma": "challenge",
+          "is_correct": false,
+          "brief_note": "Questioning of something; also agrees with the attacks."
+        },
+        {
+          "label": "C",
+          "text": "acceptance",
+          "lemma": "acceptance",
+          "is_correct": true,
+          "brief_note": "Believing something to be true; accepting the assumptions makes his attacks inconsistent."
+        },
+        {
+          "label": "D",
+          "text": "elimination",
+          "lemma": "elimination",
+          "is_correct": false,
+          "brief_note": "Complete removal; people do not have a wholehearted elimination of assumptions."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q05",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ornaments",
+      "answer_lemma": "ornament",
+      "matched_sense_id": 2374,
+      "matched_synset_id": 49564,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "delicate ornaments",
+        "context_cue": "A \"beautiful house\" with rooms \"crowded with delicate\" objects.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "longitudes",
+          "lemma": "longitude",
+          "is_correct": false,
+          "brief_note": "Map distances east or west; not things in a room."
+        },
+        {
+          "label": "B",
+          "text": "ornaments",
+          "lemma": "ornament",
+          "is_correct": true,
+          "brief_note": "Decorative objects; they can be delicate and can fill rooms."
+        },
+        {
+          "label": "C",
+          "text": "boundaries",
+          "lemma": "boundary",
+          "is_correct": false,
+          "brief_note": "Limits or borders; rooms are not crowded with them."
+        },
+        {
+          "label": "D",
+          "text": "guidelines",
+          "lemma": "guideline",
+          "is_correct": false,
+          "brief_note": "Rules or advice; not physical objects."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q06",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "feasible",
+      "answer_lemma": "feasible",
+      "matched_sense_id": 1532,
+      "matched_synset_id": 30772,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "no feasible ways",
+        "context_cue": "The topic \"appears hopeless\" because there is no practical way to compare the two economies.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "feasible",
+          "lemma": "feasible",
+          "is_correct": true,
+          "brief_note": "Able to be done; without a workable method the topic is hopeless."
+        },
+        {
+          "label": "B",
+          "text": "lucrative",
+          "lemma": "lucrative",
+          "is_correct": false,
+          "brief_note": "Profitable; money is not the issue."
+        },
+        {
+          "label": "C",
+          "text": "blemished",
+          "lemma": "blemished",
+          "is_correct": false,
+          "brief_note": "Spoiled by marks or faults; does not describe methods."
+        },
+        {
+          "label": "D",
+          "text": "disruptive",
+          "lemma": "disruptive",
+          "is_correct": false,
+          "brief_note": "Causing disorder; a lack of disruptive ways would not make the topic hopeless."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q07",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "exorbitant",
+      "answer_lemma": "exorbitant",
+      "matched_sense_id": 1453,
+      "matched_synset_id": 26812,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "charges exorbitant prices",
+        "context_cue": "\"one of the most luxurious\" and \"only the rich and famous can afford\" show very high prices.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ingrained",
+          "lemma": "ingrained",
+          "is_correct": false,
+          "brief_note": "Deeply fixed, as in ingrained habits; not used of prices."
+        },
+        {
+          "label": "B",
+          "text": "redundant",
+          "lemma": "redundant",
+          "is_correct": false,
+          "brief_note": "Not needed; does not describe high prices."
+        },
+        {
+          "label": "C",
+          "text": "consecutive",
+          "lemma": "consecutive",
+          "is_correct": false,
+          "brief_note": "One after another; does not fit prices here."
+        },
+        {
+          "label": "D",
+          "text": "exorbitant",
+          "lemma": "exorbitant",
+          "is_correct": true,
+          "brief_note": "Far too high; exorbitant prices is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q08",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "fostered",
+      "answer_lemma": "foster",
+      "matched_sense_id": 1634,
+      "matched_synset_id": 41157,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "learning is best fostered",
+        "context_cue": "Learning is helped \"by capturing the learner's interest\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "frosted",
+          "lemma": "frosted",
+          "is_correct": false,
+          "brief_note": "Covered with ice or icing; literal only."
+        },
+        {
+          "label": "B",
+          "text": "fostered",
+          "lemma": "foster",
+          "is_correct": true,
+          "brief_note": "Encouraged to develop; foster learning is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "sensitized",
+          "lemma": "sensitized",
+          "is_correct": false,
+          "brief_note": "Made more sensitive; people are sensitized, not learning."
+        },
+        {
+          "label": "D",
+          "text": "sensualized",
+          "lemma": "sensualize",
+          "is_correct": false,
+          "brief_note": "Made sensual; unrelated to education."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "evolved",
+      "answer_lemma": "evolve",
+      "matched_sense_id": 1432,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Transitive use: to develop a feature over many generations.",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "Bacteria have evolved",
+        "context_cue": "\"adaptations\" and \"interact with their environment\" belong to biological evolution.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "induced",
+          "lemma": "induced",
+          "is_correct": false,
+          "brief_note": "Caused to happen; bacteria do not induce their own adaptations."
+        },
+        {
+          "label": "B",
+          "text": "evolved",
+          "lemma": "evolve",
+          "is_correct": true,
+          "brief_note": "Developed over generations; organisms evolve adaptations."
+        },
+        {
+          "label": "C",
+          "text": "deduced",
+          "lemma": "deduce",
+          "is_correct": false,
+          "brief_note": "Worked out by reasoning; bacteria cannot reason."
+        },
+        {
+          "label": "D",
+          "text": "revolved",
+          "lemma": "revolved",
+          "is_correct": false,
+          "brief_note": "Turned around a centre; takes no such object."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "decline",
+      "answer_lemma": "decline",
+      "matched_sense_id": 901,
+      "matched_synset_id": 94408,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[S]",
+        "collocation_in_stem": "a decline in programs",
+        "context_cue": "\"While\" contrasts children \"pushed too hard\" with a loss of programs for gifted children.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "decline",
+          "lemma": "decline",
+          "is_correct": true,
+          "brief_note": "A decrease; decline in is the normal pattern."
+        },
+        {
+          "label": "B",
+          "text": "decree",
+          "lemma": "decree",
+          "is_correct": false,
+          "brief_note": "An official order; decree in programs is not used."
+        },
+        {
+          "label": "C",
+          "text": "disguise",
+          "lemma": "disguise",
+          "is_correct": false,
+          "brief_note": "Something that hides identity; does not fit programs."
+        },
+        {
+          "label": "D",
+          "text": "disclosure",
+          "lemma": "disclosure",
+          "is_correct": false,
+          "brief_note": "Making secret information known; not a complaint about programs here."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "breeding",
+      "answer_lemma": "breeding",
+      "matched_sense_id": 316,
+      "matched_synset_id": 16679,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the breeding of vectors",
+        "context_cue": "\"careless storage and disposal of wastes\" lets disease-carrying animals multiply.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "delaying",
+          "lemma": "delay",
+          "is_correct": false,
+          "brief_note": "Making late; waste does not delay vectors."
+        },
+        {
+          "label": "B",
+          "text": "breeding",
+          "lemma": "breeding",
+          "is_correct": true,
+          "brief_note": "Producing young; vectors such as rats and flies multiply in waste."
+        },
+        {
+          "label": "C",
+          "text": "composing",
+          "lemma": "composing",
+          "is_correct": false,
+          "brief_note": "Forming or writing; not used of animals."
+        },
+        {
+          "label": "D",
+          "text": "polluting",
+          "lemma": "pollute",
+          "is_correct": false,
+          "brief_note": "Making dirty; waste pollutes places, not vectors."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "minerals",
+      "answer_lemma": "mineral",
+      "matched_sense_id": 2221,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "some other minerals",
+        "context_cue": "\"iron and some other\" needs a class that iron belongs to.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "products",
+          "lemma": "product",
+          "is_correct": false,
+          "brief_note": "Things made or sold; iron in food is not classed this way."
+        },
+        {
+          "label": "B",
+          "text": "produces",
+          "lemma": "produce",
+          "is_correct": false,
+          "brief_note": "Verb form; produce as a noun is uncountable, so produces does not fit."
+        },
+        {
+          "label": "C",
+          "text": "minerals",
+          "lemma": "mineral",
+          "is_correct": true,
+          "brief_note": "Natural substances such as iron and calcium; iron is one of them."
+        },
+        {
+          "label": "D",
+          "text": "minimums",
+          "lemma": "minimum",
+          "is_correct": false,
+          "brief_note": "Smallest amounts; iron is not a minimum."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q13",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "frugality",
+      "answer_lemma": "frugality",
+      "matched_sense_id": 1659,
+      "matched_synset_id": 59403,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "Her frugality",
+        "context_cue": "\"should not be confused with miserliness\" needs a good quality that looks similar.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "frugality",
+          "lemma": "frugality",
+          "is_correct": true,
+          "brief_note": "Careful use of money; like miserliness on the surface, but positive."
+        },
+        {
+          "label": "B",
+          "text": "geniality",
+          "lemma": "geniality",
+          "is_correct": false,
+          "brief_note": "Friendliness; nobody confuses it with miserliness."
+        },
+        {
+          "label": "C",
+          "text": "stinginess",
+          "lemma": "stinginess",
+          "is_correct": false,
+          "brief_note": "Unwillingness to spend; this is the same as miserliness."
+        },
+        {
+          "label": "D",
+          "text": "prodigality",
+          "lemma": "prodigality",
+          "is_correct": false,
+          "brief_note": "Wasteful spending; the opposite of miserliness."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q14",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "inactive",
+      "answer_lemma": "inactive",
+      "matched_sense_id": 1885,
+      "matched_synset_id": 539,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "expected to be inactive",
+        "context_cue": "Their clothing \"limited their movements\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "prolific",
+          "lemma": "prolific",
+          "is_correct": false,
+          "brief_note": "Producing a lot; not connected with limited movement."
+        },
+        {
+          "label": "B",
+          "text": "inactive",
+          "lemma": "inactive",
+          "is_correct": true,
+          "brief_note": "Not physically active; matches clothes that restrict movement."
+        },
+        {
+          "label": "C",
+          "text": "energetic",
+          "lemma": "energetic",
+          "is_correct": false,
+          "brief_note": "Full of energy; the opposite of what the clothes allowed."
+        },
+        {
+          "label": "D",
+          "text": "suggestive",
+          "lemma": "suggestive",
+          "is_correct": false,
+          "brief_note": "Hinting at something, often sexual; not supported by limited movement."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_111_Q15",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "euphemism",
+      "answer_lemma": "euphemism",
+      "matched_sense_id": 1405,
+      "matched_synset_id": 67727,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "use of euphemism",
+        "context_cue": "The lecture was \"difficult to follow\" because the speaker avoided direct words.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "disparity",
+          "lemma": "disparity",
+          "is_correct": false,
+          "brief_note": "Great difference; not something used in a speech."
+        },
+        {
+          "label": "B",
+          "text": "allocation",
+          "lemma": "allocation",
+          "is_correct": false,
+          "brief_note": "Sharing out; not a feature of language."
+        },
+        {
+          "label": "C",
+          "text": "consensus",
+          "lemma": "consensus",
+          "is_correct": false,
+          "brief_note": "General agreement; would not make a speech hard to follow."
+        },
+        {
+          "label": "D",
+          "text": "euphemism",
+          "lemma": "euphemism",
+          "is_correct": true,
+          "brief_note": "Mild, indirect wording; too much of it hides the meaning."
+        }
+      ]
+    }
+  ]
+}

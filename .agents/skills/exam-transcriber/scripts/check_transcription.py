@@ -52,7 +52,7 @@ def structure(path, text):
             errors.append(f"{p['label']} (Q{p['q_from']}) has no text")
         if any(n not in numbers or numbers[n]["passage_id"] != p["id"] for n in group):
             errors.append(f"{p['label']}: questions {p['q_from']}-{p['q_to']} are not all under it")
-        if p["section_type"] == "cloze" and blanks != list(group):
+        if (p["section_type"] == "cloze" or blanks) and blanks != list(group):
             errors.append(f"{p['label']}: blanks {blanks}, expected {p['q_from']}-{p['q_to']}")
     usual = max((len(q["options"]) for q in exam["questions"]), default=0)
     odd = {}  # option count -> question numbers

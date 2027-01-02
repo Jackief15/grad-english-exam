@@ -16,7 +16,7 @@ import sqlite3
 import time
 from pathlib import Path
 
-BASE_DIR = Path("/Users/Jackie/Desktop/English Vocabulary")
+BASE_DIR = Path(__file__).resolve().parents[1]
 RAW_GZ = BASE_DIR / "data/raw/kaikki-english.jsonl.gz"
 OUT_DB = BASE_DIR / "data/processed/kaikki_english_index.sqlite"
 

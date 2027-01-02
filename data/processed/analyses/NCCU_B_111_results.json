@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_B_111_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "hit",
+      "answer_lemma": "hit",
+      "matched_sense_id": 1762,
+      "matched_synset_id": 33419,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "hit the U.S. market",
+        "context_cue": "\"first\" and \"market in 2008\" describe a product becoming available.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "crashed",
+          "lemma": "crash",
+          "is_correct": false,
+          "brief_note": "Fell suddenly or collided; crash the market suggests damage, not a launch."
+        },
+        {
+          "label": "B",
+          "text": "listed",
+          "lemma": "listed",
+          "is_correct": false,
+          "brief_note": "Put on a list; a product is listed on, not listed the market."
+        },
+        {
+          "label": "C",
+          "text": "hit",
+          "lemma": "hit",
+          "is_correct": true,
+          "brief_note": "Reached; hit the market means to go on sale."
+        },
+        {
+          "label": "D",
+          "text": "fractured",
+          "lemma": "fracture",
+          "is_correct": false,
+          "brief_note": "Broke; not used for a product launch."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q02",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "consecutive",
+      "answer_lemma": "consecutive",
+      "matched_sense_id": 687,
+      "matched_synset_id": 2618,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "four consecutive Sundays",
+        "context_cue": "From \"the Sunday closest to November 30\" to \"December 24\", with no Sunday missed.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "intermittent",
+          "lemma": "intermittent",
+          "is_correct": false,
+          "brief_note": "Stopping and starting; the Sundays come one after another."
+        },
+        {
+          "label": "B",
+          "text": "consecutive",
+          "lemma": "consecutive",
+          "is_correct": true,
+          "brief_note": "Following each other without a gap; fits four Sundays in a row."
+        },
+        {
+          "label": "C",
+          "text": "followed",
+          "lemma": "follow",
+          "is_correct": false,
+          "brief_note": "Past participle; four followed Sundays is not English."
+        },
+        {
+          "label": "D",
+          "text": "chronological",
+          "lemma": "chronological",
+          "is_correct": false,
+          "brief_note": "Arranged by time order; describes a list or order, not the days themselves."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q03",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "stakes",
+      "answer_lemma": "stakes",
+      "matched_sense_id": 3314,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[P]",
+        "collocation_in_stem": "the stakes are high",
+        "context_cue": "Explained by \"there will be a high price to pay\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "stables",
+          "lemma": "stable",
+          "is_correct": false,
+          "brief_note": "Buildings for horses; unrelated."
+        },
+        {
+          "label": "B",
+          "text": "shares",
+          "lemma": "share",
+          "is_correct": false,
+          "brief_note": "Parts of a company; shares are high would mean price, not risk."
+        },
+        {
+          "label": "C",
+          "text": "stakes",
+          "lemma": "stakes",
+          "is_correct": true,
+          "brief_note": "What may be won or lost; the stakes are high is a fixed expression."
+        },
+        {
+          "label": "D",
+          "text": "stocks",
+          "lemma": "stocks",
+          "is_correct": false,
+          "brief_note": "Company shares or supplies; does not mean risk."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q04",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "advocate",
+      "answer_lemma": "advocate",
+      "matched_sense_id": 85,
+      "matched_synset_id": 80846,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "an outspoken advocate of",
+        "context_cue": "\"trying her best to promote\" shows that she supports the causes.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "advocate",
+          "lemma": "advocate",
+          "is_correct": true,
+          "brief_note": "A person who publicly supports something; advocate of is the normal pattern."
+        },
+        {
+          "label": "B",
+          "text": "adversary",
+          "lemma": "adversary",
+          "is_correct": false,
+          "brief_note": "An opponent; she supports the causes."
+        },
+        {
+          "label": "C",
+          "text": "antagonist",
+          "lemma": "antagonist",
+          "is_correct": false,
+          "brief_note": "A person who opposes; also the wrong attitude."
+        },
+        {
+          "label": "D",
+          "text": "autocrat",
+          "lemma": "autocrat",
+          "is_correct": false,
+          "brief_note": "A ruler with complete power; not connected with causes."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q05",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "landmark",
+      "answer_lemma": "landmark",
+      "matched_sense_id": 2051,
+      "matched_synset_id": 72185,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "this landmark opportunity",
+        "context_cue": "The chance to \"sell products overseas\" is a turning point for a \"local company\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "sign",
+          "lemma": "sign",
+          "is_correct": false,
+          "brief_note": "A mark or signal; sign opportunity is not used."
+        },
+        {
+          "label": "B",
+          "text": "indicator",
+          "lemma": "indicator",
+          "is_correct": false,
+          "brief_note": "Something that shows a condition; not used before opportunity."
+        },
+        {
+          "label": "C",
+          "text": "symbol",
+          "lemma": "symbol",
+          "is_correct": false,
+          "brief_note": "A thing that stands for an idea; not used before opportunity."
+        },
+        {
+          "label": "D",
+          "text": "landmark",
+          "lemma": "landmark",
+          "is_correct": true,
+          "brief_note": "Marking an important stage; used before a noun, as in landmark decision."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q06",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "precedent",
+      "answer_lemma": "precedent",
+      "matched_sense_id": 2550,
+      "matched_synset_id": 64171,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "had no precedent",
+        "context_cue": "\"judges\" look for something \"to refer to before making their decision\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "articulation",
+          "lemma": "articulation",
+          "is_correct": false,
+          "brief_note": "Clear expression; not something judges refer to."
+        },
+        {
+          "label": "B",
+          "text": "precedent",
+          "lemma": "precedent",
+          "is_correct": true,
+          "brief_note": "An earlier case used as a guide; judges refer to precedents."
+        },
+        {
+          "label": "C",
+          "text": "configuration",
+          "lemma": "configuration",
+          "is_correct": false,
+          "brief_note": "An arrangement of parts; unrelated to law."
+        },
+        {
+          "label": "D",
+          "text": "alignment",
+          "lemma": "alignment",
+          "is_correct": false,
+          "brief_note": "Being in line or agreement; not a source to refer to."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q07",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "feasibility",
+      "answer_lemma": "feasibility",
+      "matched_sense_id": 1530,
+      "matched_synset_id": 60755,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "The feasibility of your solution",
+        "context_cue": "Defined by \"whether or not you are able to implement your plan\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "feasibility",
+          "lemma": "feasibility",
+          "is_correct": true,
+          "brief_note": "Being possible to carry out; exactly what the sentence defines."
+        },
+        {
+          "label": "B",
+          "text": "convenience",
+          "lemma": "convenience",
+          "is_correct": false,
+          "brief_note": "Being easy or suitable; not the same as being possible."
+        },
+        {
+          "label": "C",
+          "text": "seriousness",
+          "lemma": "seriousness",
+          "is_correct": false,
+          "brief_note": "Being serious; not about carrying out a plan."
+        },
+        {
+          "label": "D",
+          "text": "uniformity",
+          "lemma": "uniformity",
+          "is_correct": false,
+          "brief_note": "Being the same throughout; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q08",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "undermine",
+      "answer_lemma": "undermine",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here undermine means to damage someone's reputation or position gradually. No candidate says this; the nearest is sense 3706 (hinder normal operations).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "undermine Sue's reputation",
+        "context_cue": "\"by spreading rumors about her\" damages her good name.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "underestimate",
+          "lemma": "underestimate",
+          "is_correct": false,
+          "brief_note": "Judge too low; rumors harm a reputation rather than misjudge it."
+        },
+        {
+          "label": "B",
+          "text": "undertake",
+          "lemma": "undertake",
+          "is_correct": false,
+          "brief_note": "Agree to do; takes a task as object."
+        },
+        {
+          "label": "C",
+          "text": "underline",
+          "lemma": "underline",
+          "is_correct": false,
+          "brief_note": "Stress or draw a line under; would not harm her."
+        },
+        {
+          "label": "D",
+          "text": "undermine",
+          "lemma": "undermine",
+          "is_correct": true,
+          "brief_note": "Weaken secretly or gradually; undermine a reputation is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "commissioned",
+      "answer_lemma": "commissioned",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here commission means to order and pay for a piece of work. The candidates only cover the adjective and the past-tense form; the nearest is sense 539 (past tense of commission).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "commissioned the famous artist",
+        "context_cue": "She pays the artist \"to paint her portrait\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "prescribed",
+          "lemma": "prescribed",
+          "is_correct": false,
+          "brief_note": "Ordered as a medicine or rule; not used for art."
+        },
+        {
+          "label": "B",
+          "text": "commissioned",
+          "lemma": "commissioned",
+          "is_correct": true,
+          "brief_note": "Formally asked and paid for a work; commission an artist to do something."
+        },
+        {
+          "label": "C",
+          "text": "annihilated",
+          "lemma": "annihilated",
+          "is_correct": false,
+          "brief_note": "Destroyed completely; makes no sense here."
+        },
+        {
+          "label": "D",
+          "text": "imparted",
+          "lemma": "impart",
+          "is_correct": false,
+          "brief_note": "Passed on, as knowledge; takes information as object."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "rash",
+      "answer_lemma": "rash",
+      "matched_sense_id": 2726,
+      "matched_synset_id": 31829,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "rash of him",
+        "context_cue": "\"should have conducted a thorough market analysis beforehand\" shows that he acted too quickly.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "rash",
+          "lemma": "rash",
+          "is_correct": true,
+          "brief_note": "Acting without careful thought; it was rash of him to do it fits exactly."
+        },
+        {
+          "label": "B",
+          "text": "anxious",
+          "lemma": "anxious",
+          "is_correct": false,
+          "brief_note": "Worried; does not describe a careless decision."
+        },
+        {
+          "label": "C",
+          "text": "provocative",
+          "lemma": "provocative",
+          "is_correct": false,
+          "brief_note": "Causing anger or interest; opening a store is not said to do so."
+        },
+        {
+          "label": "D",
+          "text": "invasive",
+          "lemma": "invasive",
+          "is_correct": false,
+          "brief_note": "Spreading or intruding; not used in this pattern."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q11",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "incessant",
+      "answer_lemma": "incessant",
+      "matched_sense_id": 1903,
+      "matched_synset_id": 12878,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "the dog's incessant barking",
+        "context_cue": "\"didn't get a wink of sleep the whole night\" shows that the noise never stopped.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "enlightened",
+          "lemma": "enlightened",
+          "is_correct": false,
+          "brief_note": "Well informed; cannot describe barking."
+        },
+        {
+          "label": "B",
+          "text": "ultimate",
+          "lemma": "ultimate",
+          "is_correct": false,
+          "brief_note": "Final or greatest; does not explain a whole night without sleep."
+        },
+        {
+          "label": "C",
+          "text": "incessant",
+          "lemma": "incessant",
+          "is_correct": true,
+          "brief_note": "Never stopping; often used of annoying noise."
+        },
+        {
+          "label": "D",
+          "text": "extraneous",
+          "lemma": "extraneous",
+          "is_correct": false,
+          "brief_note": "Not relevant; does not explain the lack of sleep."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q12",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "complement",
+      "answer_lemma": "complement",
+      "matched_sense_id": 559,
+      "matched_synset_id": 10144,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "complement ingredients",
+        "context_cue": "\"enhance and\" joins a second positive effect of a sauce on food.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "complement",
+          "lemma": "complement",
+          "is_correct": true,
+          "brief_note": "Go well with and complete; a sauce complements other ingredients."
+        },
+        {
+          "label": "B",
+          "text": "compliment",
+          "lemma": "compliment",
+          "is_correct": false,
+          "brief_note": "Praise; sounds the same, but a sauce cannot praise."
+        },
+        {
+          "label": "C",
+          "text": "comprise",
+          "lemma": "comprise",
+          "is_correct": false,
+          "brief_note": "Consist of; the meaning is wrong here."
+        },
+        {
+          "label": "D",
+          "text": "compose",
+          "lemma": "compose",
+          "is_correct": false,
+          "brief_note": "Make up or write; a sauce does not compose ingredients."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q13",
+      "predicted_answer": "A",
+      "confidence": "medium",
+      "needs_human_review": true,
+      "answer_text": "popularity",
+      "answer_lemma": "popularity",
+      "matched_sense_id": 2522,
+      "matched_synset_id": null,
+      "fallback_usage_note": "The tested word is prevalence, meaning being widespread. Generality can also mean being widespread, so B is defensible.",
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "closest in meaning to popularity",
+        "context_cue": "\"on the rise\" and \"society's focus on everything material\" show that many people do it.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "popularity",
+          "lemma": "popularity",
+          "is_correct": true,
+          "brief_note": "Being common or liked by many; closest to prevalence, being widespread."
+        },
+        {
+          "label": "B",
+          "text": "generality",
+          "lemma": "generality",
+          "is_correct": false,
+          "brief_note": "Being general rather than specific; a less close match for a behaviour that is widespread."
+        },
+        {
+          "label": "C",
+          "text": "phenomenon",
+          "lemma": "phenomenon",
+          "is_correct": false,
+          "brief_note": "Something that happens; names an event, not how common it is."
+        },
+        {
+          "label": "D",
+          "text": "sensation",
+          "lemma": "sensation",
+          "is_correct": false,
+          "brief_note": "A feeling or great excitement; not about being common."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q14",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "to prove to be false or incorrect",
+      "answer_lemma": "to prove to be false or incorrect",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "The tested word is refute, meaning to prove a statement wrong. The options are definitions, so there is no dictionary sense to match.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "to prove to be false",
+        "context_cue": "The listener used \"opposing arguments from a recent study\" against the claim.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "to get a second opinion",
+          "lemma": "to get a second opinion",
+          "is_correct": false,
+          "brief_note": "Asking someone else for advice; not an attack on a claim."
+        },
+        {
+          "label": "B",
+          "text": "to prove to be false or incorrect",
+          "lemma": "to prove to be false or incorrect",
+          "is_correct": true,
+          "brief_note": "The meaning of refute: to show that a claim is wrong."
+        },
+        {
+          "label": "C",
+          "text": "to support with examples",
+          "lemma": "to support with examples",
+          "is_correct": false,
+          "brief_note": "The opposite; the arguments oppose the claim."
+        },
+        {
+          "label": "D",
+          "text": "to humiliate publicly",
+          "lemma": "to humiliate publicly",
+          "is_correct": false,
+          "brief_note": "To shame someone in public; refute is about claims, not people."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_111_Q15",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "a cue to begin something",
+      "answer_lemma": "a cue to begin something",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "The tested word is prompt, here a question or text that starts a piece of writing. The options are definitions, so there is no dictionary sense to match.",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "a cue to begin something",
+        "context_cue": "Students write \"an essay based on\" it, so it gets the writing started.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "an organization of resources",
+          "lemma": "an organization of resources",
+          "is_correct": false,
+          "brief_note": "Arranging resources; not what an essay is based on."
+        },
+        {
+          "label": "B",
+          "text": "a reminder to complete a task on time",
+          "lemma": "a reminder to complete a task on time",
+          "is_correct": false,
+          "brief_note": "A reminder about time; this is another use of prompt, not the writing one."
+        },
+        {
+          "label": "C",
+          "text": "a recap of important points",
+          "lemma": "a recap of important points",
+          "is_correct": false,
+          "brief_note": "A summary; an essay is not based on a recap here."
+        },
+        {
+          "label": "D",
+          "text": "a cue to begin something",
+          "lemma": "a cue to begin something",
+          "is_correct": true,
+          "brief_note": "A signal to start; a writing prompt starts the essay."
+        }
+      ]
+    }
+  ]
+}

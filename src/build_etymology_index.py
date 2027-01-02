@@ -4,7 +4,7 @@ import sqlite3
 import time
 from pathlib import Path
 
-BASE_DIR = Path("/Users/Jackie/Desktop/English Vocabulary")
+BASE_DIR = Path(__file__).resolve().parents[1]
 RAW_CSV = BASE_DIR / "data/raw/etymology.csv"
 OUT_DB = BASE_DIR / "data/processed/etymology_index.sqlite"
 

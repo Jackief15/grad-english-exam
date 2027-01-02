@@ -136,12 +136,14 @@ def parse(path):
 
     for p in exam["passages"]:
         p["text"] = clean(p["text"])
+    passage_texts = {p["id"]: p["text"] or "" for p in exam["passages"]}
     for q in exam["questions"]:
         q["stem"] = clean(q["stem"])
         labels = "".join(q["options"])
         if len(labels) < 3 or labels != "ABCDE"[:len(labels)]:
             raise ValueError(f"{q['id']}: bad options {labels!r}")
-        if q["stem"] is None and q["section_type"] != "cloze":
+        # A cloze passage can also sit inside another section, e.g. Grammar.
+        if q["stem"] is None and f"{{{{{q['number']}}}}}" not in passage_texts.get(q["passage_id"], ""):
             raise ValueError(f"{q['id']}: missing stem")
     if [q["number"] for q in exam["questions"]] != list(range(1, expected + 1)):
         raise ValueError(f"{path.name}: question numbers are not 1..{expected}")

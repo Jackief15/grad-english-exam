@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_A_114_Q01",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "ubiquitous",
+      "answer_lemma": "ubiquitous",
+      "matched_sense_id": 3681,
+      "matched_synset_id": 31105,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "Bicycles are ubiquitous",
+        "context_cue": "Explained by \"Wherever you go, you can see one riding a bicycle\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ubiquitous",
+          "lemma": "ubiquitous",
+          "is_correct": true,
+          "brief_note": "Found everywhere; exactly what the second sentence says."
+        },
+        {
+          "label": "B",
+          "text": "anonymous",
+          "lemma": "anonymous",
+          "is_correct": false,
+          "brief_note": "With no known name; does not describe bicycles in a town."
+        },
+        {
+          "label": "C",
+          "text": "dangerous",
+          "lemma": "dangerous",
+          "is_correct": false,
+          "brief_note": "Likely to cause harm; the text is about how common they are."
+        },
+        {
+          "label": "D",
+          "text": "preposterous",
+          "lemma": "preposterous",
+          "is_correct": false,
+          "brief_note": "Completely unreasonable; does not match the explanation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q02",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "construction",
+      "answer_lemma": "construction",
+      "matched_sense_id": 710,
+      "matched_synset_id": 17615,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "is under construction",
+        "context_cue": "\"Computer engineers are working on it\", so the site is not finished.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "destruction",
+          "lemma": "destruction",
+          "is_correct": false,
+          "brief_note": "Complete damage; engineers are building, not destroying."
+        },
+        {
+          "label": "B",
+          "text": "construction",
+          "lemma": "construction",
+          "is_correct": true,
+          "brief_note": "Being built; under construction is a fixed expression, also for websites."
+        },
+        {
+          "label": "C",
+          "text": "depletion",
+          "lemma": "depletion",
+          "is_correct": false,
+          "brief_note": "Using up a supply; does not fit a website."
+        },
+        {
+          "label": "D",
+          "text": "destitution",
+          "lemma": "destitution",
+          "is_correct": false,
+          "brief_note": "Extreme poverty; does not fit a website."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q03",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "skillful",
+      "answer_lemma": "skillful",
+      "matched_sense_id": 3216,
+      "matched_synset_id": 36548,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a skillful salesperson",
+        "context_cue": "\"can easily persuade customers\" shows ability.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "pitiable",
+          "lemma": "pitiable",
+          "is_correct": false,
+          "brief_note": "Causing pity; contradicts his success."
+        },
+        {
+          "label": "B",
+          "text": "dishonest",
+          "lemma": "dishonest",
+          "is_correct": false,
+          "brief_note": "Not honest; nothing says that he lies."
+        },
+        {
+          "label": "C",
+          "text": "skillful",
+          "lemma": "skillful",
+          "is_correct": true,
+          "brief_note": "Good at something; fits easy persuasion."
+        },
+        {
+          "label": "D",
+          "text": "abandoned",
+          "lemma": "abandoned",
+          "is_correct": false,
+          "brief_note": "Left behind; unrelated to selling well."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q04",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "diligently",
+      "answer_lemma": "diligently",
+      "matched_sense_id": 1099,
+      "matched_synset_id": 6866,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "working diligently for three months",
+        "context_cue": "She needs to take a \"potentially life-changing exam\", so she works hard.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "haphazardly",
+          "lemma": "haphazardly",
+          "is_correct": false,
+          "brief_note": "Without a plan; does not fit an important exam."
+        },
+        {
+          "label": "B",
+          "text": "angrily",
+          "lemma": "angrily",
+          "is_correct": false,
+          "brief_note": "With anger; no reason for anger is given."
+        },
+        {
+          "label": "C",
+          "text": "carelessly",
+          "lemma": "carelessly",
+          "is_correct": false,
+          "brief_note": "Without care; the opposite of what the exam needs."
+        },
+        {
+          "label": "D",
+          "text": "diligently",
+          "lemma": "diligently",
+          "is_correct": true,
+          "brief_note": "With steady effort; fits three months of preparation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q05",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "evade",
+      "answer_lemma": "evade",
+      "matched_sense_id": 1408,
+      "matched_synset_id": 16100,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "tries to evade difficult questions",
+        "context_cue": "\"does not answer the questions directly\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "promote",
+          "lemma": "promote",
+          "is_correct": false,
+          "brief_note": "Support; does not match avoiding an answer."
+        },
+        {
+          "label": "B",
+          "text": "evade",
+          "lemma": "evade",
+          "is_correct": true,
+          "brief_note": "Avoid answering; evade questions is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "congratulate",
+          "lemma": "congratulate",
+          "is_correct": false,
+          "brief_note": "Praise someone for success; takes a person as object."
+        },
+        {
+          "label": "D",
+          "text": "consist",
+          "lemma": "consist",
+          "is_correct": false,
+          "brief_note": "Be made up of; needs of and takes no direct object."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q06",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "redundant",
+      "answer_lemma": "redundant",
+      "matched_sense_id": 2758,
+      "matched_synset_id": 27460,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "appears redundant in your essay",
+        "context_cue": "\"It is unnecessary\" and \"delete it\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "transparent",
+          "lemma": "transparent",
+          "is_correct": false,
+          "brief_note": "Clear or easy to see through; no reason to delete it."
+        },
+        {
+          "label": "B",
+          "text": "brilliant",
+          "lemma": "brilliant",
+          "is_correct": false,
+          "brief_note": "Excellent; no reason to delete it."
+        },
+        {
+          "label": "C",
+          "text": "redundant",
+          "lemma": "redundant",
+          "is_correct": true,
+          "brief_note": "Not needed; explains why it should be deleted."
+        },
+        {
+          "label": "D",
+          "text": "wealthy",
+          "lemma": "wealthy",
+          "is_correct": false,
+          "brief_note": "Rich; does not describe a paragraph."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q07",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "dominated",
+      "answer_lemma": "dominated",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb dominate, to be the largest or most important group in something. The candidates give only adjective senses and the verb form; the nearest is sense 1220 (controlled by superior power).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "a profession dominated by women",
+        "context_cue": "\"Almost all nurses were women\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "revised",
+          "lemma": "revised",
+          "is_correct": false,
+          "brief_note": "Changed or corrected; does not show that most were women."
+        },
+        {
+          "label": "B",
+          "text": "transported",
+          "lemma": "transport",
+          "is_correct": false,
+          "brief_note": "Carried to another place; does not fit a profession."
+        },
+        {
+          "label": "C",
+          "text": "reduced",
+          "lemma": "reduced",
+          "is_correct": false,
+          "brief_note": "Made smaller; does not show that most were women."
+        },
+        {
+          "label": "D",
+          "text": "dominated",
+          "lemma": "dominated",
+          "is_correct": true,
+          "brief_note": "Having one group as the largest or strongest part; dominated by is the pattern."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q08",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "prestigious",
+      "answer_lemma": "prestigious",
+      "matched_sense_id": 2587,
+      "matched_synset_id": 32953,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "is very prestigious",
+        "context_cue": "\"many students consider it their top choice\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "disgraceful",
+          "lemma": "disgraceful",
+          "is_correct": false,
+          "brief_note": "Shameful; students would not choose it."
+        },
+        {
+          "label": "B",
+          "text": "prestigious",
+          "lemma": "prestigious",
+          "is_correct": true,
+          "brief_note": "Highly respected; explains why students want to go there."
+        },
+        {
+          "label": "C",
+          "text": "immoral",
+          "lemma": "immoral",
+          "is_correct": false,
+          "brief_note": "Morally wrong; students would not choose it."
+        },
+        {
+          "label": "D",
+          "text": "administrative",
+          "lemma": "administrative",
+          "is_correct": false,
+          "brief_note": "About managing an organization; cannot be used with very here."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q09",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "unsightly",
+      "answer_lemma": "unsightly",
+      "matched_sense_id": 3741,
+      "matched_synset_id": 4816,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "Rubbish is unsightly",
+        "context_cue": "It \"makes an otherwise beautiful place look very ugly\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "underdeveloped",
+          "lemma": "underdeveloped",
+          "is_correct": false,
+          "brief_note": "Not fully developed; describes areas or bodies."
+        },
+        {
+          "label": "B",
+          "text": "unfair",
+          "lemma": "unfair",
+          "is_correct": false,
+          "brief_note": "Not just; does not describe rubbish."
+        },
+        {
+          "label": "C",
+          "text": "unanimous",
+          "lemma": "unanimous",
+          "is_correct": false,
+          "brief_note": "Agreed by everyone; describes decisions."
+        },
+        {
+          "label": "D",
+          "text": "unsightly",
+          "lemma": "unsightly",
+          "is_correct": true,
+          "brief_note": "Ugly to look at; exactly what the next sentence says."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "overtake",
+      "answer_lemma": "overtake",
+      "matched_sense_id": 2432,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "overtake and outperform them",
+        "context_cue": "\"lagging behind our competitors\" is the situation they want to reverse.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "overtake",
+          "lemma": "overtake",
+          "is_correct": true,
+          "brief_note": "Catch up with and pass; the opposite of lagging behind."
+        },
+        {
+          "label": "B",
+          "text": "overestimate",
+          "lemma": "overestimate",
+          "is_correct": false,
+          "brief_note": "Judge too highly; does not improve their position."
+        },
+        {
+          "label": "C",
+          "text": "overdose",
+          "lemma": "overdose",
+          "is_correct": false,
+          "brief_note": "Take too much of a drug; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "overdraw",
+          "lemma": "overdraw",
+          "is_correct": false,
+          "brief_note": "Take out more money than is in the bank; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q11",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "crisis",
+      "answer_lemma": "crisis",
+      "matched_sense_id": 828,
+      "matched_synset_id": 97116,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a humanitarian crisis",
+        "context_cue": "\"no food to eat and no clean water to drink\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "coalition",
+          "lemma": "coalition",
+          "is_correct": false,
+          "brief_note": "A group of parties or countries working together; not caused by weather."
+        },
+        {
+          "label": "B",
+          "text": "alliance",
+          "lemma": "alliance",
+          "is_correct": false,
+          "brief_note": "An agreement to work together; not caused by weather."
+        },
+        {
+          "label": "C",
+          "text": "crisis",
+          "lemma": "crisis",
+          "is_correct": true,
+          "brief_note": "A very dangerous situation; humanitarian crisis is a common collocation."
+        },
+        {
+          "label": "D",
+          "text": "duration",
+          "lemma": "duration",
+          "is_correct": false,
+          "brief_note": "A length of time; does not fit humanitarian."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q12",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "embrace",
+      "answer_lemma": "embrace",
+      "matched_sense_id": 1313,
+      "matched_synset_id": 12959,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "embrace new technology",
+        "context_cue": "\"never afraid of learning how to operate new machines\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ridicule",
+          "lemma": "ridicule",
+          "is_correct": false,
+          "brief_note": "Make fun of; she likes new technology."
+        },
+        {
+          "label": "B",
+          "text": "despise",
+          "lemma": "despise",
+          "is_correct": false,
+          "brief_note": "Hate; she likes new technology."
+        },
+        {
+          "label": "C",
+          "text": "displace",
+          "lemma": "displace",
+          "is_correct": false,
+          "brief_note": "Take the place of; a person does not displace technology."
+        },
+        {
+          "label": "D",
+          "text": "embrace",
+          "lemma": "embrace",
+          "is_correct": true,
+          "brief_note": "Accept gladly; embrace new technology is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q13",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "strike",
+      "answer_lemma": "strike",
+      "matched_sense_id": 3386,
+      "matched_synset_id": 22816,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C/U]",
+        "collocation_in_stem": "go on strike",
+        "context_cue": "\"decide not to work until their complaint is properly addressed\".",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "stroke",
+          "lemma": "stroke",
+          "is_correct": false,
+          "brief_note": "A sudden illness or a swimming movement; not a protest."
+        },
+        {
+          "label": "B",
+          "text": "stew",
+          "lemma": "stew",
+          "is_correct": false,
+          "brief_note": "A cooked dish of meat and vegetables; only looks similar."
+        },
+        {
+          "label": "C",
+          "text": "strike",
+          "lemma": "strike",
+          "is_correct": true,
+          "brief_note": "Refusing to work as a protest; go on strike is a fixed expression."
+        },
+        {
+          "label": "D",
+          "text": "strict",
+          "lemma": "strict",
+          "is_correct": false,
+          "brief_note": "Firm about rules; an adjective, so it cannot follow on."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q14",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "bilateral",
+      "answer_lemma": "bilateral",
+      "matched_sense_id": 260,
+      "matched_synset_id": 32438,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a bilateral peace treaty",
+        "context_cue": "\"two countries\" and \"They both agree\".",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "unilateral",
+          "lemma": "unilateral",
+          "is_correct": false,
+          "brief_note": "Done by one side only; both sides agreed."
+        },
+        {
+          "label": "B",
+          "text": "bilateral",
+          "lemma": "bilateral",
+          "is_correct": true,
+          "brief_note": "Involving two sides; fits a treaty between two countries."
+        },
+        {
+          "label": "C",
+          "text": "crippling",
+          "lemma": "crippling",
+          "is_correct": false,
+          "brief_note": "Causing serious damage; does not fit a treaty that ends a war."
+        },
+        {
+          "label": "D",
+          "text": "irrelevant",
+          "lemma": "irrelevant",
+          "is_correct": false,
+          "brief_note": "Not connected; does not fit an agreement they both want."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_114_Q15",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "vulnerable",
+      "answer_lemma": "vulnerable",
+      "matched_sense_id": 3799,
+      "matched_synset_id": 40811,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "especially vulnerable to this disease",
+        "context_cue": "Their immune systems \"are not strong enough to protect them\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "persistent",
+          "lemma": "persistent",
+          "is_correct": false,
+          "brief_note": "Continuing firmly; does not explain the risk."
+        },
+        {
+          "label": "B",
+          "text": "deplorable",
+          "lemma": "deplorable",
+          "is_correct": false,
+          "brief_note": "Very bad; does not take to this disease."
+        },
+        {
+          "label": "C",
+          "text": "edible",
+          "lemma": "edible",
+          "is_correct": false,
+          "brief_note": "Safe to eat; describes food."
+        },
+        {
+          "label": "D",
+          "text": "vulnerable",
+          "lemma": "vulnerable",
+          "is_correct": true,
+          "brief_note": "Easily harmed; vulnerable to a disease is the normal pattern."
+        }
+      ]
+    }
+  ]
+}

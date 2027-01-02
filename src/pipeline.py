@@ -34,7 +34,7 @@ from morpheme_glossary import (
     strip_accents,
 )
 
-BASE_DIR = Path("/Users/Jackie/Desktop/English Vocabulary")
+BASE_DIR = Path(__file__).resolve().parents[1]
 ETYM_DB = BASE_DIR / "data/processed/etymology_index.sqlite"
 OEWN_DB = BASE_DIR / "data/raw/oewn-base-2026-sqlite-3.1.0.sqlite"
 KAIKKI_EN_DB = BASE_DIR / "data/processed/kaikki_english_index.sqlite"
@@ -690,12 +690,19 @@ def analyze_word_morphology(
     seen_suffix_keys: set[str] = set()
     seen_root_keys: set[tuple[str, str]] = set()
 
+    def note_source(parts: list[dict[str, Any]], key: str, source: str) -> None:
+        """Remember that a second place gives a part that is already listed."""
+        part = next((p for p in parts if p["key"] == key), None)
+        if part and source != part["source"] and source not in part.setdefault("also", []):
+            part["also"].append(source)
+
     def add_prefix(raw_token: str, lang: str, source: str) -> None:
         norm = clean_morpheme_token(raw_token)
         key = PREFIX_ALIAS_MAP.get(norm)
         if not key:
             return
         if key in seen_prefix_keys:
+            note_source(prefixes, key, source)
             return
         seen_prefix_keys.add(key)
         meta = PREFIX_GLOSSARY[key]
@@ -718,6 +725,7 @@ def analyze_word_morphology(
         if not suffix_compatible_with_word(word, key, pos_set):
             return
         if key in seen_suffix_keys:
+            note_source(suffixes, key, source)
             return
         seen_suffix_keys.add(key)
         meta = SUFFIX_GLOSSARY[key]

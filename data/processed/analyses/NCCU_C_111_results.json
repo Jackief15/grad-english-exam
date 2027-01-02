@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_C_111_Q01",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "venerated",
+      "answer_lemma": "venerate",
+      "matched_sense_id": 3770,
+      "matched_synset_id": 30127,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "Christianity's most venerated place",
+        "context_cue": "\"much more than an ordinary tourist attraction\" shows deep religious respect.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "validated",
+          "lemma": "validated",
+          "is_correct": false,
+          "brief_note": "Shown to be correct; not used of holy places."
+        },
+        {
+          "label": "B",
+          "text": "vignettes",
+          "lemma": "vignette",
+          "is_correct": false,
+          "brief_note": "Plural noun; most vignettes place is not possible."
+        },
+        {
+          "label": "C",
+          "text": "voracious",
+          "lemma": "voracious",
+          "is_correct": false,
+          "brief_note": "Very greedy or eager; cannot describe a place."
+        },
+        {
+          "label": "D",
+          "text": "venerated",
+          "lemma": "venerate",
+          "is_correct": true,
+          "brief_note": "Deeply respected, often for religious reasons; fits Jerusalem."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q02",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lucrative",
+      "answer_lemma": "lucrative",
+      "matched_sense_id": 2118,
+      "matched_synset_id": 31407,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "be as lucrative as",
+        "context_cue": "\"higher demands by the rich and important\" means better pay elsewhere.",
+        "trap_type": "grammar_pos"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "lubricate",
+          "lemma": "lubricate",
+          "is_correct": false,
+          "brief_note": "Verb, to oil; an adjective is needed between as and as."
+        },
+        {
+          "label": "B",
+          "text": "lucrative",
+          "lemma": "lucrative",
+          "is_correct": true,
+          "brief_note": "Well paid; demand from rich clients makes jobs lucrative."
+        },
+        {
+          "label": "C",
+          "text": "fluent",
+          "lemma": "fluent",
+          "is_correct": false,
+          "brief_note": "Speaking smoothly; describes speakers."
+        },
+        {
+          "label": "D",
+          "text": "fractured",
+          "lemma": "fracture",
+          "is_correct": false,
+          "brief_note": "Broken; does not describe jobs."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "relegate",
+      "answer_lemma": "relegate",
+      "matched_sense_id": 2807,
+      "matched_synset_id": 15090,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "relegate you to",
+        "context_cue": "The coach places \"you to this or that ability quadrant\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "regret",
+          "lemma": "regret",
+          "is_correct": false,
+          "brief_note": "Feel sorry about; does not take to a place."
+        },
+        {
+          "label": "B",
+          "text": "relegate",
+          "lemma": "relegate",
+          "is_correct": true,
+          "brief_note": "Assign to a group or position; relegate someone to is the pattern."
+        },
+        {
+          "label": "C",
+          "text": "regurgitate",
+          "lemma": "regurgitate",
+          "is_correct": false,
+          "brief_note": "Bring up food or repeat facts; does not fit a person."
+        },
+        {
+          "label": "D",
+          "text": "regenerate",
+          "lemma": "regenerate",
+          "is_correct": false,
+          "brief_note": "Grow again; does not take to a place."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q04",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "copious",
+      "answer_lemma": "copious",
+      "matched_sense_id": 758,
+      "matched_synset_id": 216,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "an extraordinarily copious collection",
+        "context_cue": "Books \"were showered upon us in great quantities\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "credit",
+          "lemma": "credit",
+          "is_correct": false,
+          "brief_note": "Noun or verb; an adjective is needed after the adverb."
+        },
+        {
+          "label": "B",
+          "text": "copious",
+          "lemma": "copious",
+          "is_correct": true,
+          "brief_note": "Large in number; matches the great quantities of gifts."
+        },
+        {
+          "label": "C",
+          "text": "corporal",
+          "lemma": "corporal",
+          "is_correct": false,
+          "brief_note": "Of the body, as in corporal punishment; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "coronary",
+          "lemma": "coronary",
+          "is_correct": false,
+          "brief_note": "Of the heart arteries; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q05",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "shoddy",
+      "answer_lemma": "shoddy",
+      "matched_sense_id": 3143,
+      "matched_synset_id": 38230,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "shoddy work",
+        "context_cue": "The opposite of \"the perfect\", and \"a reproach to character\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "tiered",
+          "lemma": "tiered",
+          "is_correct": false,
+          "brief_note": "Arranged in levels; does not describe bad work."
+        },
+        {
+          "label": "B",
+          "text": "shoddy",
+          "lemma": "shoddy",
+          "is_correct": true,
+          "brief_note": "Badly made; bad work shames the craftsman."
+        },
+        {
+          "label": "C",
+          "text": "ultimate",
+          "lemma": "ultimate",
+          "is_correct": false,
+          "brief_note": "Final or best; good work is no reproach."
+        },
+        {
+          "label": "D",
+          "text": "immaculate",
+          "lemma": "immaculate",
+          "is_correct": false,
+          "brief_note": "Perfectly clean or without fault; the opposite of what is needed."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q06",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mandate",
+      "answer_lemma": "mandate",
+      "matched_sense_id": 2161,
+      "matched_synset_id": 15269,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "order to mandate vaccines",
+        "context_cue": "An \"order\" for workers, in contrast with letting people \"make their own decisions\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mandate",
+          "lemma": "mandate",
+          "is_correct": true,
+          "brief_note": "Make something required by order; mandate vaccines is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "manifest",
+          "lemma": "manifest",
+          "is_correct": false,
+          "brief_note": "Show clearly; an order does not manifest vaccines."
+        },
+        {
+          "label": "C",
+          "text": "meditate",
+          "lemma": "meditate",
+          "is_correct": false,
+          "brief_note": "Think deeply; does not take vaccines as object."
+        },
+        {
+          "label": "D",
+          "text": "minimize",
+          "lemma": "minimize",
+          "is_correct": false,
+          "brief_note": "Make as small as possible; does not contrast with free choice."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q07",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "insanitary",
+      "answer_lemma": "insanitary",
+      "matched_sense_id": 1978,
+      "matched_synset_id": 34854,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "place as insanitary as",
+        "context_cue": "\"Serious cleaning is needed before somebody gets sick\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "insanitary",
+          "lemma": "insanitary",
+          "is_correct": true,
+          "brief_note": "Dirty and bad for health; explains why cleaning is needed."
+        },
+        {
+          "label": "B",
+          "text": "insulated",
+          "lemma": "insulate",
+          "is_correct": false,
+          "brief_note": "Protected from heat, cold or sound; not about dirt."
+        },
+        {
+          "label": "C",
+          "text": "specific",
+          "lemma": "specific",
+          "is_correct": false,
+          "brief_note": "Particular or exact; not about dirt."
+        },
+        {
+          "label": "D",
+          "text": "speculated",
+          "lemma": "speculate",
+          "is_correct": false,
+          "brief_note": "Guessed; cannot describe a market."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q08",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "dwindling",
+      "answer_lemma": "dwindling",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb dwindle, to become gradually smaller. The candidates give only the adjective, the noun and the verb form; the nearest is sense 1248 (gradually decreasing until little remains).",
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "dwindling into insignificance",
+        "context_cue": "\"into insignificance\" describes something becoming smaller and less important.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "evicting",
+          "lemma": "evict",
+          "is_correct": false,
+          "brief_note": "Forcing out of a home; needs an object."
+        },
+        {
+          "label": "B",
+          "text": "folding",
+          "lemma": "folding",
+          "is_correct": false,
+          "brief_note": "Bending over; fold into insignificance is not used."
+        },
+        {
+          "label": "C",
+          "text": "swelling",
+          "lemma": "swelling",
+          "is_correct": false,
+          "brief_note": "Growing bigger; the opposite direction."
+        },
+        {
+          "label": "D",
+          "text": "dwindling",
+          "lemma": "dwindling",
+          "is_correct": true,
+          "brief_note": "Becoming gradually smaller; dwindle into insignificance is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "improvise",
+      "answer_lemma": "improvise",
+      "matched_sense_id": 1859,
+      "matched_synset_id": 41630,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "no choice but to improvise",
+        "context_cue": "\"very little time for the preparation\" forces them to act without a plan.",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "repulse",
+          "lemma": "repulse",
+          "is_correct": false,
+          "brief_note": "Drive back or disgust; needs an object."
+        },
+        {
+          "label": "B",
+          "text": "improvise",
+          "lemma": "improvise",
+          "is_correct": true,
+          "brief_note": "Do something without preparation; fits the lack of time."
+        },
+        {
+          "label": "C",
+          "text": "impoverish",
+          "lemma": "impoverish",
+          "is_correct": false,
+          "brief_note": "Make poor; needs an object and does not fit."
+        },
+        {
+          "label": "D",
+          "text": "impulse",
+          "lemma": "impulse",
+          "is_correct": false,
+          "brief_note": "Usually a noun, a sudden wish; does not follow to here."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q10",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "precipitant",
+      "answer_lemma": "precipitant",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here precipitant means something that triggers an illness or event. The candidates cover only the chemical noun (2555) and the adjective for hasty (2556).",
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a major precipitant of",
+        "context_cue": "\"loneliness\" comes before \"depression and alcoholism\" and helps to cause them.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "epitome",
+          "lemma": "epitome",
+          "is_correct": false,
+          "brief_note": "A perfect example; loneliness is not an example of these illnesses."
+        },
+        {
+          "label": "B",
+          "text": "devotion",
+          "lemma": "devotion",
+          "is_correct": false,
+          "brief_note": "Love or loyalty; does not fit illness."
+        },
+        {
+          "label": "C",
+          "text": "precipitant",
+          "lemma": "precipitant",
+          "is_correct": true,
+          "brief_note": "A cause that sets something off; major precipitant of depression is used in medicine."
+        },
+        {
+          "label": "D",
+          "text": "dedication",
+          "lemma": "dedication",
+          "is_correct": false,
+          "brief_note": "Commitment; does not fit illness."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q11",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "academia",
+      "answer_lemma": "academia",
+      "matched_sense_id": 35,
+      "matched_synset_id": 77002,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "universities or academia",
+        "context_cue": "\"research position in universities or\" needs a place or world of work.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "fields",
+          "lemma": "field",
+          "is_correct": false,
+          "brief_note": "Areas of study; too vague after universities or."
+        },
+        {
+          "label": "B",
+          "text": "scholars",
+          "lemma": "scholar",
+          "is_correct": false,
+          "brief_note": "People who study; a position is not in scholars."
+        },
+        {
+          "label": "C",
+          "text": "syllabi",
+          "lemma": "syllabus",
+          "is_correct": false,
+          "brief_note": "Course outlines; not a place to work."
+        },
+        {
+          "label": "D",
+          "text": "academia",
+          "lemma": "academia",
+          "is_correct": true,
+          "brief_note": "The world of university teaching and research; fits a research position."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q12",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "embodiment",
+      "answer_lemma": "embodiment",
+      "matched_sense_id": 1307,
+      "matched_synset_id": 64757,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "the embodiment of vulnerability",
+        "context_cue": "\"the\" and \"of vulnerability\" need a word for a perfect example of a quality.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "enactment",
+          "lemma": "enactment",
+          "is_correct": false,
+          "brief_note": "Making a law or acting out; does not fit a baby."
+        },
+        {
+          "label": "B",
+          "text": "embodiment",
+          "lemma": "embodiment",
+          "is_correct": true,
+          "brief_note": "A person who clearly represents a quality; the embodiment of is a common pattern."
+        },
+        {
+          "label": "C",
+          "text": "extension",
+          "lemma": "extension",
+          "is_correct": false,
+          "brief_note": "Making longer or larger; does not fit."
+        },
+        {
+          "label": "D",
+          "text": "embeddedness",
+          "lemma": "embeddedness",
+          "is_correct": false,
+          "brief_note": "Being fixed inside something; does not fit."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q13",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "precarity",
+      "answer_lemma": "precarity",
+      "matched_sense_id": 2549,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the looming precarity ahead",
+        "context_cue": "\"Despite\" and \"looming\" point to something bad in the future.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "precarity",
+          "lemma": "precarity",
+          "is_correct": true,
+          "brief_note": "Lack of security, as in unstable jobs; a threat that can loom."
+        },
+        {
+          "label": "B",
+          "text": "vibrancy",
+          "lemma": "vibrancy",
+          "is_correct": false,
+          "brief_note": "Liveliness; positive, so it does not follow despite the looming."
+        },
+        {
+          "label": "C",
+          "text": "efficiency",
+          "lemma": "efficiency",
+          "is_correct": false,
+          "brief_note": "Working without waste; positive."
+        },
+        {
+          "label": "D",
+          "text": "buoyancy",
+          "lemma": "buoyancy",
+          "is_correct": false,
+          "brief_note": "Being cheerful or able to float; positive."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q14",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "identification",
+      "answer_lemma": "identification",
+      "matched_sense_id": 1794,
+      "matched_synset_id": 3175,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C/U]",
+        "collocation_in_stem": "the identification of the electron",
+        "context_cue": "\"investigations\" led to knowing what \"the electron\" was.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ideology",
+          "lemma": "ideology",
+          "is_correct": false,
+          "brief_note": "A set of beliefs; the electron has none."
+        },
+        {
+          "label": "B",
+          "text": "idealization",
+          "lemma": "idealization",
+          "is_correct": false,
+          "brief_note": "Seeing something as perfect; not the result of an investigation."
+        },
+        {
+          "label": "C",
+          "text": "idiosyncrasy",
+          "lemma": "idiosyncrasy",
+          "is_correct": false,
+          "brief_note": "A strange personal habit; not for a particle."
+        },
+        {
+          "label": "D",
+          "text": "identification",
+          "lemma": "identification",
+          "is_correct": true,
+          "brief_note": "Finding out what something is; fits a scientific discovery."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_C_111_Q15",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "presumably",
+      "answer_lemma": "presumably",
+      "matched_sense_id": 2590,
+      "matched_synset_id": 990,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "with presumably proper vaccinations",
+        "context_cue": "\"has become risky, even with\" suggests that protection is only assumed.",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "succinctly",
+          "lemma": "succinctly",
+          "is_correct": false,
+          "brief_note": "Briefly and clearly; describes speaking."
+        },
+        {
+          "label": "B",
+          "text": "summarily",
+          "lemma": "summarily",
+          "is_correct": false,
+          "brief_note": "At once and without formality; describes actions."
+        },
+        {
+          "label": "C",
+          "text": "presumably",
+          "lemma": "presumably",
+          "is_correct": true,
+          "brief_note": "Probably; the vaccinations are believed to be proper."
+        },
+        {
+          "label": "D",
+          "text": "presumptuously",
+          "lemma": "presumptuously",
+          "is_correct": false,
+          "brief_note": "In a rude, overconfident way; describes behaviour."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_B_114_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "squander",
+      "answer_lemma": "squander",
+      "matched_sense_id": 3277,
+      "matched_synset_id": 37089,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "squander all your free time",
+        "context_cue": "\"I can't believe you\" criticizes using \"all your free time playing video games\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "smash",
+          "lemma": "smash",
+          "is_correct": false,
+          "brief_note": "Break into pieces; time cannot be smashed."
+        },
+        {
+          "label": "B",
+          "text": "banish",
+          "lemma": "banish",
+          "is_correct": false,
+          "brief_note": "Send away; does not fit time."
+        },
+        {
+          "label": "C",
+          "text": "squander",
+          "lemma": "squander",
+          "is_correct": true,
+          "brief_note": "Waste foolishly; squander time is a common collocation."
+        },
+        {
+          "label": "D",
+          "text": "efface",
+          "lemma": "efface",
+          "is_correct": false,
+          "brief_note": "Rub out; does not fit time."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q02",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "compulsory",
+      "answer_lemma": "compulsory",
+      "matched_sense_id": 610,
+      "matched_synset_id": 16691,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "make education compulsory for every",
+        "context_cue": "\"The government\" voted that \"every child\" must have it.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "commissary",
+          "lemma": "commissary",
+          "is_correct": false,
+          "brief_note": "A shop for soldiers; a noun that does not fit."
+        },
+        {
+          "label": "B",
+          "text": "confidential",
+          "lemma": "confidential",
+          "is_correct": false,
+          "brief_note": "Secret; does not fit education for every child."
+        },
+        {
+          "label": "C",
+          "text": "concealed",
+          "lemma": "concealed",
+          "is_correct": false,
+          "brief_note": "Hidden; does not fit education for every child."
+        },
+        {
+          "label": "D",
+          "text": "compulsory",
+          "lemma": "compulsory",
+          "is_correct": true,
+          "brief_note": "Required by law; compulsory education is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "monotonous",
+      "answer_lemma": "monotonous",
+      "matched_sense_id": 2256,
+      "matched_synset_id": 16102,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "The days became monotonous",
+        "context_cue": "\"absolutely nothing to do in the village\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ferocious",
+          "lemma": "ferocious",
+          "is_correct": false,
+          "brief_note": "Very fierce; quiet days are not fierce."
+        },
+        {
+          "label": "B",
+          "text": "monotonous",
+          "lemma": "monotonous",
+          "is_correct": true,
+          "brief_note": "Always the same and boring; fits having nothing to do."
+        },
+        {
+          "label": "C",
+          "text": "disposable",
+          "lemma": "disposable",
+          "is_correct": false,
+          "brief_note": "Made to be thrown away; describes products."
+        },
+        {
+          "label": "D",
+          "text": "ephemeral",
+          "lemma": "ephemeral",
+          "is_correct": false,
+          "brief_note": "Lasting a very short time; boring days feel long."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q04",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "flocked",
+      "answer_lemma": "flock",
+      "matched_sense_id": 1581,
+      "matched_synset_id": 33483,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "flocked to London",
+        "context_cue": "\"Thousands of well-wishers\" moved \"to London\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deterred",
+          "lemma": "deter",
+          "is_correct": false,
+          "brief_note": "Discouraged; the people did come."
+        },
+        {
+          "label": "B",
+          "text": "flocked",
+          "lemma": "flock",
+          "is_correct": true,
+          "brief_note": "Went in large numbers; flock to a place is the pattern."
+        },
+        {
+          "label": "C",
+          "text": "conformed",
+          "lemma": "conform",
+          "is_correct": false,
+          "brief_note": "Obeyed rules; conform to is used with rules, not cities."
+        },
+        {
+          "label": "D",
+          "text": "crashed",
+          "lemma": "crash",
+          "is_correct": false,
+          "brief_note": "Hit something or fell; does not describe visitors."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q05",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "permeated",
+      "answer_lemma": "permeate",
+      "matched_sense_id": 2484,
+      "matched_synset_id": 22572,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "permeated the whole building",
+        "context_cue": "\"A foul smell\" spread through \"the whole building\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "permeated",
+          "lemma": "permeate",
+          "is_correct": true,
+          "brief_note": "Spread through every part; smells permeate a place."
+        },
+        {
+          "label": "B",
+          "text": "discriminated",
+          "lemma": "discriminate",
+          "is_correct": false,
+          "brief_note": "Treated unfairly or saw a difference; a smell cannot do this."
+        },
+        {
+          "label": "C",
+          "text": "ratified",
+          "lemma": "ratified",
+          "is_correct": false,
+          "brief_note": "Approved officially; used of treaties."
+        },
+        {
+          "label": "D",
+          "text": "designated",
+          "lemma": "designate",
+          "is_correct": false,
+          "brief_note": "Chose or named for a purpose; a smell cannot do this."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q06",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "hazardous",
+      "answer_lemma": "hazardous",
+      "matched_sense_id": 1743,
+      "matched_synset_id": 34031,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "hazardous materials such as mercury",
+        "context_cue": "\"contaminated\" and \"such as mercury\" show danger.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "ephemeral",
+          "lemma": "ephemeral",
+          "is_correct": false,
+          "brief_note": "Lasting a short time; mercury stays for long."
+        },
+        {
+          "label": "B",
+          "text": "annual",
+          "lemma": "annual",
+          "is_correct": false,
+          "brief_note": "Once a year; does not describe materials."
+        },
+        {
+          "label": "C",
+          "text": "deluded",
+          "lemma": "delude",
+          "is_correct": false,
+          "brief_note": "Holding false beliefs; describes people."
+        },
+        {
+          "label": "D",
+          "text": "hazardous",
+          "lemma": "hazardous",
+          "is_correct": true,
+          "brief_note": "Dangerous; hazardous materials is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q07",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "habitat",
+      "answer_lemma": "habitat",
+      "matched_sense_id": 1725,
+      "matched_synset_id": 78375,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "its natural habitat",
+        "context_cue": "\"areas of woodland being cut down\" are where \"wildlife\" lives.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "habitat",
+          "lemma": "habitat",
+          "is_correct": true,
+          "brief_note": "The place where an animal naturally lives; natural habitat is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "infrastructure",
+          "lemma": "infrastructure",
+          "is_correct": false,
+          "brief_note": "Roads, power and other basic systems; not natural."
+        },
+        {
+          "label": "C",
+          "text": "bliss",
+          "lemma": "bliss",
+          "is_correct": false,
+          "brief_note": "Perfect happiness; not lost by cutting down trees."
+        },
+        {
+          "label": "D",
+          "text": "trait",
+          "lemma": "trait",
+          "is_correct": false,
+          "brief_note": "A quality of a person or animal; not lost by cutting down trees."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "diversity",
+      "answer_lemma": "diversity",
+      "matched_sense_id": 1205,
+      "matched_synset_id": 58695,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "diversity of bat species",
+        "context_cue": "\"from fruit bats in Australia to tiny pipistrelles in the UK\" shows many kinds.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mortgage",
+          "lemma": "mortgage",
+          "is_correct": false,
+          "brief_note": "A home loan; unrelated to bats."
+        },
+        {
+          "label": "B",
+          "text": "accomplices",
+          "lemma": "accomplice",
+          "is_correct": false,
+          "brief_note": "People who help with a crime; unrelated to bats."
+        },
+        {
+          "label": "C",
+          "text": "diversity",
+          "lemma": "diversity",
+          "is_correct": true,
+          "brief_note": "Variety; diversity of species is a common collocation."
+        },
+        {
+          "label": "D",
+          "text": "haven",
+          "lemma": "haven",
+          "is_correct": false,
+          "brief_note": "A safe place; does not match the list of different bats."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q09",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "renowned",
+      "answer_lemma": "renowned",
+      "matched_sense_id": 2822,
+      "matched_synset_id": 24634,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "renowned for its outstanding natural",
+        "context_cue": "\"for its outstanding natural beauty\" gives the reason for fame.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mimicked",
+          "lemma": "mimic",
+          "is_correct": false,
+          "brief_note": "Copied; does not take for its beauty."
+        },
+        {
+          "label": "B",
+          "text": "decomposed",
+          "lemma": "decompose",
+          "is_correct": false,
+          "brief_note": "Rotted; does not fit praise."
+        },
+        {
+          "label": "C",
+          "text": "pledged",
+          "lemma": "pledged",
+          "is_correct": false,
+          "brief_note": "Promised; does not fit a region."
+        },
+        {
+          "label": "D",
+          "text": "renowned",
+          "lemma": "renowned",
+          "is_correct": true,
+          "brief_note": "Famous; renowned for is the pattern."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "trigger",
+      "answer_lemma": "trigger",
+      "matched_sense_id": 3658,
+      "matched_synset_id": 28312,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "trigger a bad reaction",
+        "context_cue": "\"allergy\" and \"a bad reaction\" describe cause and effect.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "trigger",
+          "lemma": "trigger",
+          "is_correct": true,
+          "brief_note": "Cause to start; trigger a reaction is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "erupt",
+          "lemma": "erupt",
+          "is_correct": false,
+          "brief_note": "Explode or break out; does not take a reaction as object."
+        },
+        {
+          "label": "C",
+          "text": "deploy",
+          "lemma": "deploy",
+          "is_correct": false,
+          "brief_note": "Move soldiers or tools into use; does not fit a reaction."
+        },
+        {
+          "label": "D",
+          "text": "transmit",
+          "lemma": "transmit",
+          "is_correct": false,
+          "brief_note": "Pass on, as a disease or signal; a reaction is not passed on."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q11",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "strengthening",
+      "answer_lemma": "strengthening",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb strengthen, to make stronger. The candidates give only noun senses and the verb form; the nearest is sense 3374 (the act of increasing the strength of something).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "focused primarily on strengthening incentives",
+        "context_cue": "The aim is \"continuous improvement\", so the incentives should grow.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "flagging",
+          "lemma": "flagging",
+          "is_correct": false,
+          "brief_note": "Becoming weaker; the opposite of the aim."
+        },
+        {
+          "label": "B",
+          "text": "protruding",
+          "lemma": "protruding",
+          "is_correct": false,
+          "brief_note": "Sticking out; does not fit incentives."
+        },
+        {
+          "label": "C",
+          "text": "strengthening",
+          "lemma": "strengthening",
+          "is_correct": true,
+          "brief_note": "Making stronger; stronger incentives lead to improvement."
+        },
+        {
+          "label": "D",
+          "text": "tormenting",
+          "lemma": "torment",
+          "is_correct": false,
+          "brief_note": "Causing great pain; does not fit incentives."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q12",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "quintessential",
+      "answer_lemma": "quintessential",
+      "matched_sense_id": 2698,
+      "matched_synset_id": 47569,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a quintessential example of",
+        "context_cue": "\"two guys\" and \"their small garage\" are typical of \"Silicon Valley startups\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "quintessential",
+          "lemma": "quintessential",
+          "is_correct": true,
+          "brief_note": "Being the perfect example; quintessential example is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "forgery",
+          "lemma": "forgery",
+          "is_correct": false,
+          "brief_note": "A false copy; a noun that does not fit here."
+        },
+        {
+          "label": "C",
+          "text": "looming",
+          "lemma": "loom",
+          "is_correct": false,
+          "brief_note": "Coming closer in a threatening way; does not fit example."
+        },
+        {
+          "label": "D",
+          "text": "disclosed",
+          "lemma": "disclosed",
+          "is_correct": false,
+          "brief_note": "Made known; does not fit example."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q13",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "bypass",
+      "answer_lemma": "bypass",
+      "matched_sense_id": 352,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "bypass the dollar",
+        "context_cue": "They want their own \"economic mechanism\" so that they need not use the dollar.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "doubt",
+          "lemma": "doubt",
+          "is_correct": false,
+          "brief_note": "Be unsure about; a mechanism cannot doubt."
+        },
+        {
+          "label": "B",
+          "text": "bypass",
+          "lemma": "bypass",
+          "is_correct": true,
+          "brief_note": "Go around and avoid; the mechanism avoids using the dollar."
+        },
+        {
+          "label": "C",
+          "text": "invade",
+          "lemma": "invade",
+          "is_correct": false,
+          "brief_note": "Enter by force; does not fit a currency."
+        },
+        {
+          "label": "D",
+          "text": "obscure",
+          "lemma": "obscure",
+          "is_correct": false,
+          "brief_note": "Make hard to see; does not explain the purpose."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q14",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "accidentally",
+      "answer_lemma": "accidentally",
+      "matched_sense_id": 53,
+      "matched_synset_id": 1195,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "gets accidentally deleted",
+        "context_cue": "You need \"to recover old versions\", so the file was deleted by mistake.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "gracefully",
+          "lemma": "gracefully",
+          "is_correct": false,
+          "brief_note": "In an elegant way; does not fit deleting."
+        },
+        {
+          "label": "B",
+          "text": "publicly",
+          "lemma": "publicly",
+          "is_correct": false,
+          "brief_note": "In front of everyone; does not explain recovery."
+        },
+        {
+          "label": "C",
+          "text": "allegedly",
+          "lemma": "allegedly",
+          "is_correct": false,
+          "brief_note": "According to what people claim; does not fit deleting a file."
+        },
+        {
+          "label": "D",
+          "text": "accidentally",
+          "lemma": "accidentally",
+          "is_correct": true,
+          "brief_note": "By mistake; explains why it must be recovered."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_114_Q15",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "inevitable",
+      "answer_lemma": "inevitable",
+      "matched_sense_id": 1939,
+      "matched_synset_id": 7559,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "it is inevitable that",
+        "context_cue": "\"when countries develop\" they always become more unequal at first.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "inevitable",
+          "lemma": "inevitable",
+          "is_correct": true,
+          "brief_note": "Certain to happen; it is inevitable that is a common pattern."
+        },
+        {
+          "label": "B",
+          "text": "infectious",
+          "lemma": "infectious",
+          "is_correct": false,
+          "brief_note": "Spreading from person to person; does not fit it is ... that."
+        },
+        {
+          "label": "C",
+          "text": "reckless",
+          "lemma": "reckless",
+          "is_correct": false,
+          "brief_note": "Careless of danger; describes people or acts."
+        },
+        {
+          "label": "D",
+          "text": "escalating",
+          "lemma": "escalate",
+          "is_correct": false,
+          "brief_note": "Becoming more serious; does not fit it is ... that."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_A_112_Q01",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "penetrate",
+      "answer_lemma": "penetrate",
+      "matched_sense_id": 2466,
+      "matched_synset_id": 22550,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "penetrate all the way through",
+        "context_cue": "\"all the way through the painting\" and \"the whole thickness\" describe passing into something.",
+        "trap_type": "grammar_pos"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "sanguine",
+          "lemma": "sanguine",
+          "is_correct": false,
+          "brief_note": "Cheerful and hopeful; an adjective, so it cannot follow will."
+        },
+        {
+          "label": "B",
+          "text": "penetrate",
+          "lemma": "penetrate",
+          "is_correct": true,
+          "brief_note": "Pass into or through; X-rays go through the paint."
+        },
+        {
+          "label": "C",
+          "text": "conceal",
+          "lemma": "conceal",
+          "is_correct": false,
+          "brief_note": "Hide; X-rays show things instead."
+        },
+        {
+          "label": "D",
+          "text": "perceive",
+          "lemma": "perceive",
+          "is_correct": false,
+          "brief_note": "Notice; X-rays cannot notice."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q02",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "stigma",
+      "answer_lemma": "stigma",
+      "matched_sense_id": 3357,
+      "matched_synset_id": 68725,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "the social stigma",
+        "context_cue": "\"Being an unmarried mother\" was once a cause of shame.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "compliant",
+          "lemma": "compliant",
+          "is_correct": false,
+          "brief_note": "Obeying rules; an adjective, so it cannot follow social here."
+        },
+        {
+          "label": "B",
+          "text": "dexterity",
+          "lemma": "dexterity",
+          "is_correct": false,
+          "brief_note": "Skill with the hands; unrelated to social opinion."
+        },
+        {
+          "label": "C",
+          "text": "stigma",
+          "lemma": "stigma",
+          "is_correct": true,
+          "brief_note": "A mark of shame; social stigma is a common collocation."
+        },
+        {
+          "label": "D",
+          "text": "enzyme",
+          "lemma": "enzyme",
+          "is_correct": false,
+          "brief_note": "A substance that speeds up reactions in living things; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q03",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "contaminated",
+      "answer_lemma": "contaminated",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb contaminate, to make something impure. The candidates give only adjective senses and the verb form; the nearest is sense 722 (rendered unwholesome by contaminants).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "accidentally contaminated the entire crop",
+        "context_cue": "\"lost their buyers\" because the rice was no longer pure or safe.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deluded",
+          "lemma": "delude",
+          "is_correct": false,
+          "brief_note": "Misled; only people can be deluded."
+        },
+        {
+          "label": "B",
+          "text": "required",
+          "lemma": "required",
+          "is_correct": false,
+          "brief_note": "Needed; does not explain the loss of buyers."
+        },
+        {
+          "label": "C",
+          "text": "endangered",
+          "lemma": "endangered",
+          "is_correct": false,
+          "brief_note": "Put at risk; weaker, as buyers left because the rice itself was affected."
+        },
+        {
+          "label": "D",
+          "text": "contaminated",
+          "lemma": "contaminated",
+          "is_correct": true,
+          "brief_note": "Made impure; a contaminated crop cannot be sold."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q04",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "infringement",
+      "answer_lemma": "infringement",
+      "matched_sense_id": 1952,
+      "matched_synset_id": 15516,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "blatant infringement of trademark rights",
+        "context_cue": "\"trademark rights\" and \"federal law\" show a legal offence.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "infringement",
+          "lemma": "infringement",
+          "is_correct": true,
+          "brief_note": "Breaking a right or law; infringement of rights is the legal term."
+        },
+        {
+          "label": "B",
+          "text": "commissary",
+          "lemma": "commissary",
+          "is_correct": false,
+          "brief_note": "A shop for soldiers; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "incentive",
+          "lemma": "incentive",
+          "is_correct": false,
+          "brief_note": "Something that encourages action; not an offence."
+        },
+        {
+          "label": "D",
+          "text": "seclusion",
+          "lemma": "seclusion",
+          "is_correct": false,
+          "brief_note": "Being kept away from others; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q05",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "engulfed",
+      "answer_lemma": "engulf",
+      "matched_sense_id": 1335,
+      "matched_synset_id": 27435,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "engulfed in a snowstorm",
+        "context_cue": "\"in a snowstorm\" covers large \"areas of the country\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "plucked",
+          "lemma": "plucked",
+          "is_correct": false,
+          "brief_note": "Pulled out, as feathers; not done by snow."
+        },
+        {
+          "label": "B",
+          "text": "quarantined",
+          "lemma": "quarantined",
+          "is_correct": false,
+          "brief_note": "Kept apart because of disease; not caused by snow."
+        },
+        {
+          "label": "C",
+          "text": "repudiated",
+          "lemma": "repudiate",
+          "is_correct": false,
+          "brief_note": "Rejected; unrelated to weather."
+        },
+        {
+          "label": "D",
+          "text": "engulfed",
+          "lemma": "engulf",
+          "is_correct": true,
+          "brief_note": "Covered completely; fits areas hit by a snowstorm."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q06",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lure",
+      "answer_lemma": "lure",
+      "matched_sense_id": 2122,
+      "matched_synset_id": 63540,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a huge lure to",
+        "context_cue": "\"The pleasure of safari\" draws \"many tourists\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "lure",
+          "lemma": "lure",
+          "is_correct": true,
+          "brief_note": "Something that attracts; lure to tourists fits."
+        },
+        {
+          "label": "B",
+          "text": "lust",
+          "lemma": "lust",
+          "is_correct": false,
+          "brief_note": "Strong desire; people feel it, but a safari is not one."
+        },
+        {
+          "label": "C",
+          "text": "speculation",
+          "lemma": "speculation",
+          "is_correct": false,
+          "brief_note": "Guessing, or risky buying; does not attract tourists."
+        },
+        {
+          "label": "D",
+          "text": "proliferation",
+          "lemma": "proliferation",
+          "is_correct": false,
+          "brief_note": "Rapid increase; does not fit pleasure."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q07",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "annual",
+      "answer_lemma": "annual",
+      "matched_sense_id": 159,
+      "matched_synset_id": 32763,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "its annual report",
+        "context_cue": "A \"Government\" regularly releases a \"report\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "fraudulent",
+          "lemma": "fraudulent",
+          "is_correct": false,
+          "brief_note": "Meant to deceive; a government would not describe its report so."
+        },
+        {
+          "label": "B",
+          "text": "annual",
+          "lemma": "annual",
+          "is_correct": true,
+          "brief_note": "Happening once a year; annual report is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "null",
+          "lemma": "null",
+          "is_correct": false,
+          "brief_note": "Having no value or force; does not fit a released report."
+        },
+        {
+          "label": "D",
+          "text": "ulterior",
+          "lemma": "ulterior",
+          "is_correct": false,
+          "brief_note": "Hidden, as in ulterior motive; not used with report."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "flocked",
+      "answer_lemma": "flock",
+      "matched_sense_id": 1581,
+      "matched_synset_id": 33483,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "flocked to locations",
+        "context_cue": "\"Birders all over the region\" went \"to locations\" in large numbers.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "protracted",
+          "lemma": "protracted",
+          "is_correct": false,
+          "brief_note": "Made longer in time; does not take to a place."
+        },
+        {
+          "label": "B",
+          "text": "ensured",
+          "lemma": "ensure",
+          "is_correct": false,
+          "brief_note": "Made certain; needs an object or clause."
+        },
+        {
+          "label": "C",
+          "text": "flocked",
+          "lemma": "flock",
+          "is_correct": true,
+          "brief_note": "Went in large groups; flock to is the pattern."
+        },
+        {
+          "label": "D",
+          "text": "crushed",
+          "lemma": "crushed",
+          "is_correct": false,
+          "brief_note": "Pressed hard; does not fit with to locations."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q09",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "proactive",
+      "answer_lemma": "proactive",
+      "matched_sense_id": 2594,
+      "matched_synset_id": 666,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "Taiwan's proactive role",
+        "context_cue": "\"praised\" needs a good quality that can describe a \"role\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "inaugural",
+          "lemma": "inaugural",
+          "is_correct": false,
+          "brief_note": "Happening at the start of something; an inaugural role is not used."
+        },
+        {
+          "label": "B",
+          "text": "immaculate",
+          "lemma": "immaculate",
+          "is_correct": false,
+          "brief_note": "Perfectly clean; does not describe a role."
+        },
+        {
+          "label": "C",
+          "text": "protruded",
+          "lemma": "protrude",
+          "is_correct": false,
+          "brief_note": "Stuck out; does not describe a role."
+        },
+        {
+          "label": "D",
+          "text": "proactive",
+          "lemma": "proactive",
+          "is_correct": true,
+          "brief_note": "Acting first instead of waiting; proactive role is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q10",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "traitorous",
+      "answer_lemma": "traitorous",
+      "matched_sense_id": 3585,
+      "matched_synset_id": 18418,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a traitorous act",
+        "context_cue": "\"so divided\" that joining the other side's \"Cabinet\" looks like betrayal.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "simplistic",
+          "lemma": "simplistic",
+          "is_correct": false,
+          "brief_note": "Too simple; does not express betrayal."
+        },
+        {
+          "label": "B",
+          "text": "traitorous",
+          "lemma": "traitorous",
+          "is_correct": true,
+          "brief_note": "Disloyal; joining the other side would look like betrayal."
+        },
+        {
+          "label": "C",
+          "text": "myriad",
+          "lemma": "myriad",
+          "is_correct": false,
+          "brief_note": "Very many; does not fit one act."
+        },
+        {
+          "label": "D",
+          "text": "mimic",
+          "lemma": "mimic",
+          "is_correct": false,
+          "brief_note": "Copying; does not fit the political division."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mandatory",
+      "answer_lemma": "mandatory",
+      "matched_sense_id": 2166,
+      "matched_synset_id": 16691,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "the mandatory 14-day quarantine",
+        "context_cue": "\"will have to undergo\" shows that it is required.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "manual",
+          "lemma": "manual",
+          "is_correct": false,
+          "brief_note": "Done by hand; does not describe quarantine."
+        },
+        {
+          "label": "B",
+          "text": "mandatory",
+          "lemma": "mandatory",
+          "is_correct": true,
+          "brief_note": "Required by rule; mandatory quarantine is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "obstructed",
+          "lemma": "obstructed",
+          "is_correct": false,
+          "brief_note": "Blocked; does not fit."
+        },
+        {
+          "label": "D",
+          "text": "opposable",
+          "lemma": "opposable",
+          "is_correct": false,
+          "brief_note": "Able to be opposed or placed against, as a thumb; does not fit."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q12",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "resentment",
+      "answer_lemma": "resentment",
+      "matched_sense_id": 2847,
+      "matched_synset_id": 72927,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the depth of the resentment",
+        "context_cue": "\"over three decades of his authoritarian rule\" caused anger and he \"finally resigned\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "resurgence",
+          "lemma": "resurgence",
+          "is_correct": false,
+          "brief_note": "Coming back again; the sentence is about public feeling."
+        },
+        {
+          "label": "B",
+          "text": "reconciliation",
+          "lemma": "reconciliation",
+          "is_correct": false,
+          "brief_note": "Becoming friendly again; would not make him resign."
+        },
+        {
+          "label": "C",
+          "text": "resultant",
+          "lemma": "resultant",
+          "is_correct": false,
+          "brief_note": "A combined force or result; has no depth here."
+        },
+        {
+          "label": "D",
+          "text": "resentment",
+          "lemma": "resentment",
+          "is_correct": true,
+          "brief_note": "Deep anger at unfair treatment; fits long harsh rule."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q13",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "impartially",
+      "answer_lemma": "impartially",
+      "matched_sense_id": 1840,
+      "matched_synset_id": 8061,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "impartially and independently",
+        "context_cue": "\"police, prosecutors and the courts\" must act \"independently\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "allegedly",
+          "lemma": "allegedly",
+          "is_correct": false,
+          "brief_note": "According to what people claim; not a way to consider a matter."
+        },
+        {
+          "label": "B",
+          "text": "dejectedly",
+          "lemma": "dejectedly",
+          "is_correct": false,
+          "brief_note": "Sadly; not how courts should work."
+        },
+        {
+          "label": "C",
+          "text": "impartially",
+          "lemma": "impartially",
+          "is_correct": true,
+          "brief_note": "Without taking sides; goes naturally with independently."
+        },
+        {
+          "label": "D",
+          "text": "substantially",
+          "lemma": "substantially",
+          "is_correct": false,
+          "brief_note": "To a large degree; not a way to judge fairly."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q14",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "painstaking",
+      "answer_lemma": "painstaking",
+      "matched_sense_id": 2453,
+      "matched_synset_id": 6811,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "the painstaking process of rebuilding",
+        "context_cue": "\"rebuilding their zoo\" after a war takes care and effort.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "painstaking",
+          "lemma": "painstaking",
+          "is_correct": true,
+          "brief_note": "Done with great care and effort; fits rebuilding."
+        },
+        {
+          "label": "B",
+          "text": "fraudulent",
+          "lemma": "fraudulent",
+          "is_correct": false,
+          "brief_note": "Meant to deceive; nothing suggests cheating."
+        },
+        {
+          "label": "C",
+          "text": "prohibited",
+          "lemma": "prohibited",
+          "is_correct": false,
+          "brief_note": "Not allowed; he began the work openly."
+        },
+        {
+          "label": "D",
+          "text": "relenting",
+          "lemma": "relent",
+          "is_correct": false,
+          "brief_note": "Becoming less severe; does not describe rebuilding."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_112_Q15",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "annexed",
+      "answer_lemma": "annex",
+      "matched_sense_id": 150,
+      "matched_synset_id": 36350,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "illegally annexed Crimea",
+        "context_cue": "A country \"illegally\" took a territory, \"Crimea\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "annexed",
+          "lemma": "annex",
+          "is_correct": true,
+          "brief_note": "Took control of land; the normal word for taking territory."
+        },
+        {
+          "label": "B",
+          "text": "recognized",
+          "lemma": "recognized",
+          "is_correct": false,
+          "brief_note": "Accepted officially; would not normally be illegal in this sense."
+        },
+        {
+          "label": "C",
+          "text": "forsook",
+          "lemma": "forsake",
+          "is_correct": false,
+          "brief_note": "Abandoned; Russia took it, not left it."
+        },
+        {
+          "label": "D",
+          "text": "patched",
+          "lemma": "patched",
+          "is_correct": false,
+          "brief_note": "Repaired; does not fit land."
+        }
+      ]
+    }
+  ]
+}

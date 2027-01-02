@@ -14,7 +14,7 @@ import sqlite3
 from pathlib import Path
 from typing import Any
 
-DEFAULT_OEWN = Path("/Users/Jackie/Desktop/English Vocabulary/data/raw/oewn-base-2026-sqlite-3.1.0.sqlite")
+DEFAULT_OEWN = Path(__file__).resolve().parents[4] / "data" / "raw" / "oewn-base-2026-sqlite-3.1.0.sqlite"
 
 
 def lemmatize_option(text: str, vocab_words: set[str], oewn_cur: sqlite3.Cursor | None) -> str:

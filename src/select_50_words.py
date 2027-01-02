@@ -3,7 +3,7 @@ import json
 import random
 from pathlib import Path
 
-BASE_DIR = Path("/Users/Jackie/Desktop/English Vocabulary")
+BASE_DIR = Path(__file__).resolve().parents[1]
 CEEC_PATH = BASE_DIR / "data/raw/ceec_108_6k.json"
 OUT_PATH = BASE_DIR / "data/processed/poc_50_selection.json"
 

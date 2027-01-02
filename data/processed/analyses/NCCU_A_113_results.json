@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_A_113_Q01",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "case",
+      "answer_lemma": "case in point",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "A fixed expression meaning a clear example. The nearest single-word sense is 432 (an occurrence of something).",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "A recent case in point",
+        "context_cue": "\"in point\" and \"a featured article\" introduce a clear example.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "case",
+          "lemma": "case",
+          "is_correct": true,
+          "brief_note": "A case in point is a clear example of what is being discussed."
+        },
+        {
+          "label": "B",
+          "text": "power",
+          "lemma": "power",
+          "is_correct": false,
+          "brief_note": "Strength or control; power in point is not an expression."
+        },
+        {
+          "label": "C",
+          "text": "win",
+          "lemma": "win",
+          "is_correct": false,
+          "brief_note": "A victory; win in point is not an expression."
+        },
+        {
+          "label": "D",
+          "text": "call",
+          "lemma": "call",
+          "is_correct": false,
+          "brief_note": "A shout or phone contact; call in point is not an expression."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q02",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "havoc",
+      "answer_lemma": "havoc",
+      "matched_sense_id": 1741,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the virus wreaks havoc on",
+        "context_cue": "\"wreaks\" and \"on our health\" point to a fixed expression for great damage.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "revenge",
+          "lemma": "revenge",
+          "is_correct": false,
+          "brief_note": "Punishment for a wrong; wreak revenge on is used of people who were hurt, not of a virus."
+        },
+        {
+          "label": "B",
+          "text": "outback",
+          "lemma": "outback",
+          "is_correct": false,
+          "brief_note": "Remote parts of Australia; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "scrimmage",
+          "lemma": "scrimmage",
+          "is_correct": false,
+          "brief_note": "A small fight or a line in American football; not used with wreak."
+        },
+        {
+          "label": "D",
+          "text": "havoc",
+          "lemma": "havoc",
+          "is_correct": true,
+          "brief_note": "Great damage; wreak havoc on is a fixed expression."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "pebbles",
+      "answer_lemma": "pebble",
+      "matched_sense_id": 2461,
+      "matched_synset_id": 79417,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "the beautiful pebbles",
+        "context_cue": "\"rock hunting\" and \"put them in a jar\" mean small stones.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "beams",
+          "lemma": "beam",
+          "is_correct": false,
+          "brief_note": "Lines of light or long pieces of wood; cannot be put in a jar."
+        },
+        {
+          "label": "B",
+          "text": "pebbles",
+          "lemma": "pebble",
+          "is_correct": true,
+          "brief_note": "Small smooth stones; found when hunting for rocks."
+        },
+        {
+          "label": "C",
+          "text": "snippets",
+          "lemma": "snippet",
+          "is_correct": false,
+          "brief_note": "Small pieces of text or information; not found on the ground."
+        },
+        {
+          "label": "D",
+          "text": "flecks",
+          "lemma": "fleck",
+          "is_correct": false,
+          "brief_note": "Tiny spots; not collected as beautiful objects."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q04",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "sprinkle",
+      "answer_lemma": "sprinkle",
+      "matched_sense_id": 3275,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "sprinkle with fresh or dried",
+        "context_cue": "\"fresh or dried rosemary\" is added in small pieces \"For an extra taste\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "dapple",
+          "lemma": "dapple",
+          "is_correct": false,
+          "brief_note": "Mark with spots of light; not used in cooking."
+        },
+        {
+          "label": "B",
+          "text": "scorch",
+          "lemma": "scorch",
+          "is_correct": false,
+          "brief_note": "Burn the surface; does not add rosemary."
+        },
+        {
+          "label": "C",
+          "text": "drip",
+          "lemma": "drip",
+          "is_correct": false,
+          "brief_note": "Fall in drops; used of liquid, not herbs."
+        },
+        {
+          "label": "D",
+          "text": "sprinkle",
+          "lemma": "sprinkle",
+          "is_correct": true,
+          "brief_note": "Scatter small pieces over food; sprinkle with herbs is normal in recipes."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q05",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "silver",
+      "answer_lemma": "silver lining",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "A fixed expression meaning something good in a bad situation. The nearest single-word sense is 3199 (having the lustrous sheen of silver).",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "The silver lining",
+        "context_cue": "\"lining\" together with something good that he \"could not persuade himself\" was for him.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "silver",
+          "lemma": "silver",
+          "is_correct": true,
+          "brief_note": "A silver lining is something good in a bad situation."
+        },
+        {
+          "label": "B",
+          "text": "bright",
+          "lemma": "bright",
+          "is_correct": false,
+          "brief_note": "Full of light; bright lining is not an expression."
+        },
+        {
+          "label": "C",
+          "text": "queer",
+          "lemma": "queer",
+          "is_correct": false,
+          "brief_note": "Strange; queer lining is not an expression."
+        },
+        {
+          "label": "D",
+          "text": "deep",
+          "lemma": "deep",
+          "is_correct": false,
+          "brief_note": "Far down; deep lining is not an expression."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q06",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "equilibrium",
+      "answer_lemma": "equilibrium",
+      "matched_sense_id": 1370,
+      "matched_synset_id": 97122,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "are in equilibrium",
+        "context_cue": "Three states of water exist together \"at only one specific pressure\".",
+        "trap_type": "look_alike_spelling"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "equity",
+          "lemma": "equity",
+          "is_correct": false,
+          "brief_note": "Fairness, or the value of a share in property; not a physical state."
+        },
+        {
+          "label": "B",
+          "text": "equilibrium",
+          "lemma": "equilibrium",
+          "is_correct": true,
+          "brief_note": "A state of balance; the three forms exist together without change."
+        },
+        {
+          "label": "C",
+          "text": "capacity",
+          "lemma": "capacity",
+          "is_correct": false,
+          "brief_note": "How much something holds; in capacity does not fit."
+        },
+        {
+          "label": "D",
+          "text": "partiality",
+          "lemma": "partiality",
+          "is_correct": false,
+          "brief_note": "Unfair preference, or a liking; not a physical state."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q07",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "allocation",
+      "answer_lemma": "allocation",
+      "matched_sense_id": 122,
+      "matched_synset_id": 20295,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "Efficient time allocation",
+        "context_cue": "\"project management\" and \"meet deadlines\" are about sharing out time.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "enunciation",
+          "lemma": "enunciation",
+          "is_correct": false,
+          "brief_note": "Clear pronunciation; unrelated to time."
+        },
+        {
+          "label": "B",
+          "text": "allocation",
+          "lemma": "allocation",
+          "is_correct": true,
+          "brief_note": "Sharing out for a purpose; time allocation is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "collection",
+          "lemma": "collection",
+          "is_correct": false,
+          "brief_note": "Gathering things; time is not collected."
+        },
+        {
+          "label": "D",
+          "text": "reimbursement",
+          "lemma": "reimbursement",
+          "is_correct": false,
+          "brief_note": "Paying money back; unrelated to time."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q08",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "scatter",
+      "answer_lemma": "scatter",
+      "matched_sense_id": 2997,
+      "matched_synset_id": 33532,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "scatter into groups",
+        "context_cue": "They \"rearranged their desks to collaborate\", so the class split up.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "fritter",
+          "lemma": "fritter",
+          "is_correct": false,
+          "brief_note": "Waste little by little, as in fritter away; does not fit students."
+        },
+        {
+          "label": "B",
+          "text": "scatter",
+          "lemma": "scatter",
+          "is_correct": true,
+          "brief_note": "Separate and move apart; the only option that describes the class splitting up."
+        },
+        {
+          "label": "C",
+          "text": "fabricate",
+          "lemma": "fabricate",
+          "is_correct": false,
+          "brief_note": "Invent or make; needs an object."
+        },
+        {
+          "label": "D",
+          "text": "resign",
+          "lemma": "resign",
+          "is_correct": false,
+          "brief_note": "Leave a job; does not go with into groups."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q09",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mimic",
+      "answer_lemma": "mimic",
+      "matched_sense_id": 2210,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "mimic human gestures",
+        "context_cue": "\"human gestures and expressions\" made the robot \"incredibly lifelike\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mimic",
+          "lemma": "mimic",
+          "is_correct": true,
+          "brief_note": "Copy closely; mimic gestures is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "squeeze",
+          "lemma": "squeeze",
+          "is_correct": false,
+          "brief_note": "Press hard; does not fit gestures."
+        },
+        {
+          "label": "C",
+          "text": "jiggle",
+          "lemma": "jiggle",
+          "is_correct": false,
+          "brief_note": "Move with quick small shakes; does not make a robot lifelike."
+        },
+        {
+          "label": "D",
+          "text": "concern",
+          "lemma": "concern",
+          "is_correct": false,
+          "brief_note": "Be about or worry; does not fit a robot's program."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "substantially",
+      "answer_lemma": "substantially",
+      "matched_sense_id": 3461,
+      "matched_synset_id": 215,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "revising her research paper substantially",
+        "context_cue": "\"spent an entire year\" shows that the changes were large.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "substantially",
+          "lemma": "substantially",
+          "is_correct": true,
+          "brief_note": "To a great degree; fits a year of revision."
+        },
+        {
+          "label": "B",
+          "text": "immortally",
+          "lemma": "immortally",
+          "is_correct": false,
+          "brief_note": "Forever; does not describe revising."
+        },
+        {
+          "label": "C",
+          "text": "curiously",
+          "lemma": "curiously",
+          "is_correct": false,
+          "brief_note": "With interest or strangely; does not fit the purpose."
+        },
+        {
+          "label": "D",
+          "text": "immediately",
+          "lemma": "immediately",
+          "is_correct": false,
+          "brief_note": "At once; contradicts an entire year."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "validation",
+      "answer_lemma": "validation",
+      "matched_sense_id": 3752,
+      "matched_synset_id": 3221,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the validation of the newly",
+        "context_cue": "\"extensive experiments\" are done to test a \"theory\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "entertainment",
+          "lemma": "entertainment",
+          "is_correct": false,
+          "brief_note": "Amusement; not the purpose of experiments."
+        },
+        {
+          "label": "B",
+          "text": "validation",
+          "lemma": "validation",
+          "is_correct": true,
+          "brief_note": "Proving that something is correct; experiments validate a theory."
+        },
+        {
+          "label": "C",
+          "text": "juggling",
+          "lemma": "juggling",
+          "is_correct": false,
+          "brief_note": "Throwing and catching objects, or handling many tasks; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "colonialism",
+          "lemma": "colonialism",
+          "is_correct": false,
+          "brief_note": "Ruling other countries; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q12",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mitigate",
+      "answer_lemma": "mitigate",
+      "matched_sense_id": 2248,
+      "matched_synset_id": 17540,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "mitigate the patient's pain",
+        "context_cue": "\"prescribed medication\" is meant to reduce \"pain and discomfort\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "encompass",
+          "lemma": "encompass",
+          "is_correct": false,
+          "brief_note": "Include; does not fit pain."
+        },
+        {
+          "label": "B",
+          "text": "acquire",
+          "lemma": "acquire",
+          "is_correct": false,
+          "brief_note": "Get; a doctor would not want this."
+        },
+        {
+          "label": "C",
+          "text": "evaporate",
+          "lemma": "evaporate",
+          "is_correct": false,
+          "brief_note": "Turn into gas; literal, and not caused by medicine."
+        },
+        {
+          "label": "D",
+          "text": "mitigate",
+          "lemma": "mitigate",
+          "is_correct": true,
+          "brief_note": "Make less severe; mitigate pain fits medication."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q13",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "conceived",
+      "answer_lemma": "conceive",
+      "matched_sense_id": 618,
+      "matched_synset_id": 28179,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "conceived a brilliant painting",
+        "context_cue": "\"a brilliant painting\" follows directly as the object.",
+        "trap_type": "grammar_pos"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "consisted",
+          "lemma": "consist",
+          "is_correct": false,
+          "brief_note": "Was made up; needs of and takes no object."
+        },
+        {
+          "label": "B",
+          "text": "reconciled",
+          "lemma": "reconciled",
+          "is_correct": false,
+          "brief_note": "Made friendly again; does not fit a painting."
+        },
+        {
+          "label": "C",
+          "text": "surrendered",
+          "lemma": "surrender",
+          "is_correct": false,
+          "brief_note": "Gave up; does not fit creating art."
+        },
+        {
+          "label": "D",
+          "text": "conceived",
+          "lemma": "conceive",
+          "is_correct": true,
+          "brief_note": "Formed the idea of; an artist can conceive a painting."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q14",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "embark",
+      "answer_lemma": "embark",
+      "matched_sense_id": 1301,
+      "matched_synset_id": 7675,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "embark on their college journey",
+        "context_cue": "\"on their college journey\" needs a verb that goes with on.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "advocate",
+          "lemma": "advocate",
+          "is_correct": false,
+          "brief_note": "Support publicly; takes a direct object, not on."
+        },
+        {
+          "label": "B",
+          "text": "promote",
+          "lemma": "promote",
+          "is_correct": false,
+          "brief_note": "Help to grow or raise in rank; does not take on a journey."
+        },
+        {
+          "label": "C",
+          "text": "embark",
+          "lemma": "embark",
+          "is_correct": true,
+          "brief_note": "Start something new; embark on a journey is a common collocation."
+        },
+        {
+          "label": "D",
+          "text": "identify",
+          "lemma": "identify",
+          "is_correct": false,
+          "brief_note": "Recognize; does not take on."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_113_Q15",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "provocative",
+      "answer_lemma": "provocative",
+      "matched_sense_id": 2669,
+      "matched_synset_id": 31764,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a provocative article",
+        "context_cue": "\"addressed controversial issues and prompted public debate\" shows a strong reaction.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "provocative",
+          "lemma": "provocative",
+          "is_correct": true,
+          "brief_note": "Causing discussion or strong feelings; matches public debate."
+        },
+        {
+          "label": "B",
+          "text": "stagnant",
+          "lemma": "stagnant",
+          "is_correct": false,
+          "brief_note": "Not moving or growing; the opposite effect."
+        },
+        {
+          "label": "C",
+          "text": "affluent",
+          "lemma": "affluent",
+          "is_correct": false,
+          "brief_note": "Rich; describes people or places."
+        },
+        {
+          "label": "D",
+          "text": "cumulative",
+          "lemma": "cumulative",
+          "is_correct": false,
+          "brief_note": "Increasing by adding; does not fit the debate."
+        }
+      ]
+    }
+  ]
+}

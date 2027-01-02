@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_B_113_Q01",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "archived",
+      "answer_lemma": "archive",
+      "matched_sense_id": 200,
+      "matched_synset_id": 24752,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "the file was archived",
+        "context_cue": "The worker \"marked it as inactive\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "archived",
+          "lemma": "archive",
+          "is_correct": true,
+          "brief_note": "Stored away as an old record; this happens to inactive files."
+        },
+        {
+          "label": "B",
+          "text": "celebrated",
+          "lemma": "celebrated",
+          "is_correct": false,
+          "brief_note": "Honoured with a party; does not fit a file."
+        },
+        {
+          "label": "C",
+          "text": "escorted",
+          "lemma": "escort",
+          "is_correct": false,
+          "brief_note": "Gone with for protection; used of people."
+        },
+        {
+          "label": "D",
+          "text": "reconciled",
+          "lemma": "reconciled",
+          "is_correct": false,
+          "brief_note": "Made to agree; not the result of marking a file inactive."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q02",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "fragrance",
+      "answer_lemma": "fragrance",
+      "matched_sense_id": 1649,
+      "matched_synset_id": 63641,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a gentle fragrance",
+        "context_cue": "\"shampoo\" and \"a blend of herb and plant extracts\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "inhabitant",
+          "lemma": "inhabitant",
+          "is_correct": false,
+          "brief_note": "A person who lives in a place; cannot be in shampoo."
+        },
+        {
+          "label": "B",
+          "text": "offspring",
+          "lemma": "offspring",
+          "is_correct": false,
+          "brief_note": "Children or young animals; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "sparrow",
+          "lemma": "sparrow",
+          "is_correct": false,
+          "brief_note": "A small bird; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "fragrance",
+          "lemma": "fragrance",
+          "is_correct": true,
+          "brief_note": "A pleasant smell; gentle fragrance fits shampoo."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "hierarchy",
+      "answer_lemma": "hierarchy",
+      "matched_sense_id": 1749,
+      "matched_synset_id": 77490,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "the corporate hierarchy",
+        "context_cue": "\"from a sales clerk to the position of CEO\" shows moving up the ranks.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "intimacy",
+          "lemma": "intimacy",
+          "is_correct": false,
+          "brief_note": "Closeness between people; nobody climbs it."
+        },
+        {
+          "label": "B",
+          "text": "hierarchy",
+          "lemma": "hierarchy",
+          "is_correct": true,
+          "brief_note": "A system of ranks; corporate hierarchy is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "monument",
+          "lemma": "monument",
+          "is_correct": false,
+          "brief_note": "A building that honours someone; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "diplomacy",
+          "lemma": "diplomacy",
+          "is_correct": false,
+          "brief_note": "Managing relations between countries; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q04",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "scratch",
+      "answer_lemma": "from scratch",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "A fixed expression meaning from the very beginning. The nearest single-word sense is 3041 (the line where a race starts).",
+      "question_usage": {
+        "pos_in_context": "phrase/idiom",
+        "collocation_in_stem": "from scratch",
+        "context_cue": "\"rather than initiating a new system\" means not starting again from nothing.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "repetition",
+          "lemma": "repetition",
+          "is_correct": false,
+          "brief_note": "Doing again; from repetition does not mean from the start."
+        },
+        {
+          "label": "B",
+          "text": "vessel",
+          "lemma": "vessel",
+          "is_correct": false,
+          "brief_note": "A ship or container; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "scratch",
+          "lemma": "scratch",
+          "is_correct": true,
+          "brief_note": "From scratch means from the very beginning."
+        },
+        {
+          "label": "D",
+          "text": "auction",
+          "lemma": "auction",
+          "is_correct": false,
+          "brief_note": "A public sale; unrelated to building a system."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q05",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "chronic",
+      "answer_lemma": "chronic",
+      "matched_sense_id": 498,
+      "matched_synset_id": 789,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "prevent chronic diseases",
+        "context_cue": "Diet helps \"prevent\" long-term \"diseases\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "chronic",
+          "lemma": "chronic",
+          "is_correct": true,
+          "brief_note": "Lasting a long time; chronic diseases is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "federal",
+          "lemma": "federal",
+          "is_correct": false,
+          "brief_note": "Of a central government; does not describe disease."
+        },
+        {
+          "label": "C",
+          "text": "bulky",
+          "lemma": "bulky",
+          "is_correct": false,
+          "brief_note": "Large and hard to carry; does not describe disease."
+        },
+        {
+          "label": "D",
+          "text": "judicial",
+          "lemma": "judicial",
+          "is_correct": false,
+          "brief_note": "Of courts or judges; does not describe disease."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q06",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "decay",
+      "answer_lemma": "decay",
+      "matched_sense_id": 885,
+      "matched_synset_id": 87138,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "preventing dental decay",
+        "context_cue": "\"oral hygiene\" protects teeth.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "closure",
+          "lemma": "closure",
+          "is_correct": false,
+          "brief_note": "Ending or shutting; not a dental problem."
+        },
+        {
+          "label": "B",
+          "text": "decay",
+          "lemma": "decay",
+          "is_correct": true,
+          "brief_note": "Rotting; dental decay is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "fertility",
+          "lemma": "fertility",
+          "is_correct": false,
+          "brief_note": "Ability to produce young or crops; unrelated to teeth."
+        },
+        {
+          "label": "D",
+          "text": "relic",
+          "lemma": "relic",
+          "is_correct": false,
+          "brief_note": "An old object from the past; unrelated."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q07",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "gauge",
+      "answer_lemma": "gauge",
+      "matched_sense_id": 1674,
+      "matched_synset_id": 10904,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "accurately gauge the temperature",
+        "context_cue": "\"use a thermometer\" shows that the meaning is measure.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "liberate",
+          "lemma": "liberate",
+          "is_correct": false,
+          "brief_note": "Set free; does not fit temperature."
+        },
+        {
+          "label": "B",
+          "text": "preside",
+          "lemma": "preside",
+          "is_correct": false,
+          "brief_note": "Be in charge; needs over, as in preside over a meeting."
+        },
+        {
+          "label": "C",
+          "text": "reign",
+          "lemma": "reign",
+          "is_correct": false,
+          "brief_note": "Rule as a king or queen; does not fit."
+        },
+        {
+          "label": "D",
+          "text": "gauge",
+          "lemma": "gauge",
+          "is_correct": true,
+          "brief_note": "Measure; done with an instrument."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q08",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "utensils",
+      "answer_lemma": "utensil",
+      "matched_sense_id": 3748,
+      "matched_synset_id": 57462,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "eating utensils",
+        "context_cue": "\"plates, cups, napkins\" belong with knives and forks.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "outskirts",
+          "lemma": "outskirts",
+          "is_correct": false,
+          "brief_note": "The edges of a town; not objects."
+        },
+        {
+          "label": "B",
+          "text": "mementos",
+          "lemma": "memento",
+          "is_correct": false,
+          "brief_note": "Objects kept as memories; not needed for eating."
+        },
+        {
+          "label": "C",
+          "text": "extracts",
+          "lemma": "extract",
+          "is_correct": false,
+          "brief_note": "Short parts of texts or concentrated substances; not picnic items."
+        },
+        {
+          "label": "D",
+          "text": "utensils",
+          "lemma": "utensil",
+          "is_correct": true,
+          "brief_note": "Tools such as forks and spoons; eating utensils is a common collocation."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q09",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "deprived",
+      "answer_lemma": "deprived",
+      "matched_sense_id": 1015,
+      "matched_synset_id": 31325,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "deprived of sleep",
+        "context_cue": "\"of sleep\" and \"impaired functioning\" show a lack.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deprived",
+          "lemma": "deprived",
+          "is_correct": true,
+          "brief_note": "Not having enough of something needed; deprived of is the pattern."
+        },
+        {
+          "label": "B",
+          "text": "illuminated",
+          "lemma": "illuminated",
+          "is_correct": false,
+          "brief_note": "Lit up; does not take of sleep."
+        },
+        {
+          "label": "C",
+          "text": "mimicked",
+          "lemma": "mimic",
+          "is_correct": false,
+          "brief_note": "Copied; does not take of sleep."
+        },
+        {
+          "label": "D",
+          "text": "magnified",
+          "lemma": "magnified",
+          "is_correct": false,
+          "brief_note": "Made larger; does not take of sleep."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q10",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "pessimism",
+      "answer_lemma": "pessimism",
+      "matched_sense_id": 2500,
+      "matched_synset_id": 72888,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "a period of growing pessimism",
+        "context_cue": "\"a significant decline\" goes with bad expectations.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "gravity",
+          "lemma": "gravity",
+          "is_correct": false,
+          "brief_note": "Seriousness or the force that pulls things down; growing gravity on Wall Street is not natural."
+        },
+        {
+          "label": "B",
+          "text": "pessimism",
+          "lemma": "pessimism",
+          "is_correct": true,
+          "brief_note": "Expecting bad results; fits falling markets."
+        },
+        {
+          "label": "C",
+          "text": "enthusiasm",
+          "lemma": "enthusiasm",
+          "is_correct": false,
+          "brief_note": "Great interest; would push prices up."
+        },
+        {
+          "label": "D",
+          "text": "innovation",
+          "lemma": "innovation",
+          "is_correct": false,
+          "brief_note": "New ideas; does not explain a decline."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q11",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "Initiated",
+      "answer_lemma": "initiate",
+      "matched_sense_id": 1966,
+      "matched_synset_id": 11949,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "Initiated by a United Nations",
+        "context_cue": "\"by a United Nations special representative\" names the person who started \"the peace talks\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "Perceived",
+          "lemma": "perceived",
+          "is_correct": false,
+          "brief_note": "Noticed; does not explain how the talks came about."
+        },
+        {
+          "label": "B",
+          "text": "Recited",
+          "lemma": "recite",
+          "is_correct": false,
+          "brief_note": "Said from memory; does not fit talks."
+        },
+        {
+          "label": "C",
+          "text": "Initiated",
+          "lemma": "initiate",
+          "is_correct": true,
+          "brief_note": "Started; talks are initiated by someone."
+        },
+        {
+          "label": "D",
+          "text": "Exploited",
+          "lemma": "exploited",
+          "is_correct": false,
+          "brief_note": "Used unfairly; does not fit peace talks."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q12",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "appliances",
+      "answer_lemma": "appliance",
+      "matched_sense_id": 192,
+      "matched_synset_id": 43853,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "modern appliances like washing machines",
+        "context_cue": "\"washing machines and vacuum cleaners\" are examples of the missing word.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "appliances",
+          "lemma": "appliance",
+          "is_correct": true,
+          "brief_note": "Machines used in the home; the examples fit."
+        },
+        {
+          "label": "B",
+          "text": "correspondents",
+          "lemma": "correspondent",
+          "is_correct": false,
+          "brief_note": "People who write news or letters; not machines."
+        },
+        {
+          "label": "C",
+          "text": "faculties",
+          "lemma": "faculty",
+          "is_correct": false,
+          "brief_note": "Abilities, or university departments; not machines."
+        },
+        {
+          "label": "D",
+          "text": "mattresses",
+          "lemma": "mattress",
+          "is_correct": false,
+          "brief_note": "Soft parts of beds; washing machines are not these."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q13",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "pedestrians",
+      "answer_lemma": "pedestrian",
+      "matched_sense_id": 2463,
+      "matched_synset_id": 84660,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "cyclists and pedestrians",
+        "context_cue": "The path is not for \"motorists\", so it is for people on bikes and on foot.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "spectators",
+          "lemma": "spectator",
+          "is_correct": false,
+          "brief_note": "People who watch an event; not path users as such."
+        },
+        {
+          "label": "B",
+          "text": "moderators",
+          "lemma": "moderator",
+          "is_correct": false,
+          "brief_note": "People who lead a discussion; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "tenants",
+          "lemma": "tenant",
+          "is_correct": false,
+          "brief_note": "People who rent a home; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "pedestrians",
+          "lemma": "pedestrian",
+          "is_correct": true,
+          "brief_note": "People on foot; they share paths with cyclists."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q14",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "perished",
+      "answer_lemma": "perish",
+      "matched_sense_id": 2481,
+      "matched_synset_id": 7910,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "perished in the earthquake",
+        "context_cue": "\"only a handful of survivors\" shows that most people died.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mingled",
+          "lemma": "mingle",
+          "is_correct": false,
+          "brief_note": "Mixed with others; does not fit survivors."
+        },
+        {
+          "label": "B",
+          "text": "devoured",
+          "lemma": "devour",
+          "is_correct": false,
+          "brief_note": "Ate quickly; needs an object."
+        },
+        {
+          "label": "C",
+          "text": "perished",
+          "lemma": "perish",
+          "is_correct": true,
+          "brief_note": "Died; the opposite of surviving."
+        },
+        {
+          "label": "D",
+          "text": "catered",
+          "lemma": "cater",
+          "is_correct": false,
+          "brief_note": "Provided food; does not fit."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_113_Q15",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lucrative",
+      "answer_lemma": "lucrative",
+      "matched_sense_id": 2118,
+      "matched_synset_id": 31407,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "highly lucrative",
+        "context_cue": "It lets the speaker \"earn a large amount of income\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mischievous",
+          "lemma": "mischievous",
+          "is_correct": false,
+          "brief_note": "Playfully naughty; describes children."
+        },
+        {
+          "label": "B",
+          "text": "lucrative",
+          "lemma": "lucrative",
+          "is_correct": true,
+          "brief_note": "Making a lot of money; highly lucrative is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "aesthetic",
+          "lemma": "aesthetic",
+          "is_correct": false,
+          "brief_note": "About beauty; not about income."
+        },
+        {
+          "label": "D",
+          "text": "cynical",
+          "lemma": "cynical",
+          "is_correct": false,
+          "brief_note": "Believing that people are selfish; not about income."
+        }
+      ]
+    }
+  ]
+}

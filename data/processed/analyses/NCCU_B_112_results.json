@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_B_112_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lambasting",
+      "answer_lemma": "lambast",
+      "matched_sense_id": 2048,
+      "matched_synset_id": 16315,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "lambasting the party supporters",
+        "context_cue": "\"ferociously\" and \"verse satires\" show harsh attack.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "cavorting",
+          "lemma": "cavort",
+          "is_correct": false,
+          "brief_note": "Jumping about happily; takes no such object."
+        },
+        {
+          "label": "B",
+          "text": "delighting",
+          "lemma": "delight",
+          "is_correct": false,
+          "brief_note": "Pleasing; satire attacks its targets."
+        },
+        {
+          "label": "C",
+          "text": "lambasting",
+          "lemma": "lambast",
+          "is_correct": true,
+          "brief_note": "Criticizing very strongly; matches ferociously and satires."
+        },
+        {
+          "label": "D",
+          "text": "relishing",
+          "lemma": "relishing",
+          "is_correct": false,
+          "brief_note": "Enjoying; does not fit ferociously."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q02",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "abdicated",
+      "answer_lemma": "abdicate",
+      "matched_sense_id": 4,
+      "matched_synset_id": 38680,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "When King James abdicated",
+        "context_cue": "The king lost power, so \"Dryden's political credibility was gone\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "abdicated",
+          "lemma": "abdicate",
+          "is_correct": true,
+          "brief_note": "Gave up the throne; used of kings and needs no object."
+        },
+        {
+          "label": "B",
+          "text": "dictated",
+          "lemma": "dictated",
+          "is_correct": false,
+          "brief_note": "Gave orders; does not explain Dryden's loss."
+        },
+        {
+          "label": "C",
+          "text": "abandoned",
+          "lemma": "abandoned",
+          "is_correct": false,
+          "brief_note": "Left; needs an object."
+        },
+        {
+          "label": "D",
+          "text": "addicted",
+          "lemma": "addicted",
+          "is_correct": false,
+          "brief_note": "Dependent on a drug; not a verb used this way."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q03",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "stable",
+      "answer_lemma": "stable",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here stable means a group of people who work for one person or organization. No candidate says this; the nearest is sense 3299 (building for horses).",
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "stable of public poets",
+        "context_cue": "\"of public poets\" needs a word for a group kept by one person.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "school",
+          "lemma": "school",
+          "is_correct": false,
+          "brief_note": "A place to learn, or a group with the same ideas; school of poets is possible, but not the king's own group."
+        },
+        {
+          "label": "B",
+          "text": "stable",
+          "lemma": "stable",
+          "is_correct": true,
+          "brief_note": "A group of people working for the same person; the king's stable of poets."
+        },
+        {
+          "label": "C",
+          "text": "study",
+          "lemma": "study",
+          "is_correct": false,
+          "brief_note": "Learning or a room; does not mean a group."
+        },
+        {
+          "label": "D",
+          "text": "stance",
+          "lemma": "stance",
+          "is_correct": false,
+          "brief_note": "An opinion or way of standing; does not mean a group."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q04",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "cavorting",
+      "answer_lemma": "cavort",
+      "matched_sense_id": 472,
+      "matched_synset_id": 31537,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "cavorting with as many young",
+        "context_cue": "\"made the most of his life\" and \"with as many young men as he pleased\" show lively fun.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "coveting",
+          "lemma": "covet",
+          "is_correct": false,
+          "brief_note": "Wanting what others have; does not take with."
+        },
+        {
+          "label": "B",
+          "text": "leaping",
+          "lemma": "leaping",
+          "is_correct": false,
+          "brief_note": "Jumping; leap with someone does not express this."
+        },
+        {
+          "label": "C",
+          "text": "galloping",
+          "lemma": "gallop",
+          "is_correct": false,
+          "brief_note": "Running fast like a horse; does not express this."
+        },
+        {
+          "label": "D",
+          "text": "cavorting",
+          "lemma": "cavort",
+          "is_correct": true,
+          "brief_note": "Enjoying himself in a lively way, often with sexual meaning; cavort with is the pattern."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q05",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "blunted",
+      "answer_lemma": "blunted",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb blunt, to make less sharp or strong. The only candidate is the adjective, sense 289 (made dull or blunt).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "had not been blunted",
+        "context_cue": "He \"returned to top form\", so his \"wit\" was still sharp.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "blown",
+          "lemma": "blown",
+          "is_correct": false,
+          "brief_note": "Moved by air; does not fit wit."
+        },
+        {
+          "label": "B",
+          "text": "blunted",
+          "lemma": "blunted",
+          "is_correct": true,
+          "brief_note": "Made less sharp; wit is thought of as sharp."
+        },
+        {
+          "label": "C",
+          "text": "retarded",
+          "lemma": "retarded",
+          "is_correct": false,
+          "brief_note": "Slowed in development; not used of wit."
+        },
+        {
+          "label": "D",
+          "text": "blazed",
+          "lemma": "blaze",
+          "is_correct": false,
+          "brief_note": "Burned brightly; does not fit the passive here."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q06",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "shrugged",
+      "answer_lemma": "shrug off",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "A phrasal verb meaning to treat as unimportant. The nearest single-word sense is 3166 (raise one's shoulders).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "shrugged off the judgment",
+        "context_cue": "\"resilient\" and \"off the judgment of men\" show that he did not care.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "hesitated",
+          "lemma": "hesitate",
+          "is_correct": false,
+          "brief_note": "Waited before acting; does not take off."
+        },
+        {
+          "label": "B",
+          "text": "shrugged",
+          "lemma": "shrug",
+          "is_correct": true,
+          "brief_note": "Treated as unimportant; shrug off criticism is a fixed phrase."
+        },
+        {
+          "label": "C",
+          "text": "showed",
+          "lemma": "show",
+          "is_correct": false,
+          "brief_note": "Show off means to display proudly; people do not show off others' judgment."
+        },
+        {
+          "label": "D",
+          "text": "shouldered",
+          "lemma": "shouldered",
+          "is_correct": false,
+          "brief_note": "Carried or accepted; shoulder off is not used."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q07",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "optimistic",
+      "answer_lemma": "optimistic",
+      "matched_sense_id": 2362,
+      "matched_synset_id": 30709,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "tend to be more optimistic",
+        "context_cue": "Defined by \"often expecting that good things will happen\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "efficient",
+          "lemma": "efficient",
+          "is_correct": false,
+          "brief_note": "Working without waste; not about expectations."
+        },
+        {
+          "label": "B",
+          "text": "practical",
+          "lemma": "practical",
+          "is_correct": false,
+          "brief_note": "Realistic and useful; not about expecting good things."
+        },
+        {
+          "label": "C",
+          "text": "changeable",
+          "lemma": "changeable",
+          "is_correct": false,
+          "brief_note": "Likely to change; not about expecting good things."
+        },
+        {
+          "label": "D",
+          "text": "optimistic",
+          "lemma": "optimistic",
+          "is_correct": true,
+          "brief_note": "Expecting good things; exactly what the sentence explains."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q08",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "continuously",
+      "answer_lemma": "continuously",
+      "matched_sense_id": 726,
+      "matched_synset_id": null,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "continuously for three years",
+        "context_cue": "\"No one could beat Paul\" and \"for three years\" show an unbroken run.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "rapidly",
+          "lemma": "rapidly",
+          "is_correct": false,
+          "brief_note": "Quickly; does not go with for three years."
+        },
+        {
+          "label": "B",
+          "text": "urgently",
+          "lemma": "urgently",
+          "is_correct": false,
+          "brief_note": "With great need for speed; does not fit winning."
+        },
+        {
+          "label": "C",
+          "text": "continuously",
+          "lemma": "continuously",
+          "is_correct": true,
+          "brief_note": "Without a break; fits winning year after year."
+        },
+        {
+          "label": "D",
+          "text": "temporarily",
+          "lemma": "temporarily",
+          "is_correct": false,
+          "brief_note": "For a short time; contradicts his long success."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "domestic",
+      "answer_lemma": "domestic",
+      "matched_sense_id": 1212,
+      "matched_synset_id": 19568,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a domestic flight",
+        "context_cue": "\"international, rather than a\" needs the opposite of international.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "liberal",
+          "lemma": "liberal",
+          "is_correct": false,
+          "brief_note": "Open-minded or generous; not a type of flight."
+        },
+        {
+          "label": "B",
+          "text": "domestic",
+          "lemma": "domestic",
+          "is_correct": true,
+          "brief_note": "Inside one country; the opposite of international."
+        },
+        {
+          "label": "C",
+          "text": "connected",
+          "lemma": "connected",
+          "is_correct": false,
+          "brief_note": "Joined; not the opposite of international."
+        },
+        {
+          "label": "D",
+          "text": "universal",
+          "lemma": "universal",
+          "is_correct": false,
+          "brief_note": "For everyone or everywhere; not a type of flight."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q10",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "boasting",
+      "answer_lemma": "boasting",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb boast, to talk too proudly. The candidates give only the noun and the verb form; the nearest is sense 305 (speaking of yourself in superlatives).",
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "boasting to all his friends",
+        "context_cue": "He is \"very proud\" and talks about \"how cool it looks\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "boasting",
+          "lemma": "boasting",
+          "is_correct": true,
+          "brief_note": "Talking too proudly; boast to someone about something."
+        },
+        {
+          "label": "B",
+          "text": "proposing",
+          "lemma": "propose",
+          "is_correct": false,
+          "brief_note": "Suggesting, or offering marriage; does not fit about how cool it looks."
+        },
+        {
+          "label": "C",
+          "text": "gossiping",
+          "lemma": "gossiping",
+          "is_correct": false,
+          "brief_note": "Talking about other people's lives; he talks about his own motorcycle."
+        },
+        {
+          "label": "D",
+          "text": "confessing",
+          "lemma": "confess",
+          "is_correct": false,
+          "brief_note": "Admitting something wrong; he is proud, not sorry."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q11",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "considerably",
+      "answer_lemma": "considerably",
+      "matched_sense_id": 695,
+      "matched_synset_id": 215,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adv",
+        "collocation_in_stem": "have changed considerably",
+        "context_cue": "From \"one of ten children\" to \"the only child\" is a big change.",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "mutually",
+          "lemma": "mutually",
+          "is_correct": false,
+          "brief_note": "Each to the other; does not describe a change over time."
+        },
+        {
+          "label": "B",
+          "text": "narrowly",
+          "lemma": "narrowly",
+          "is_correct": false,
+          "brief_note": "Only just; does not describe a big change."
+        },
+        {
+          "label": "C",
+          "text": "considerably",
+          "lemma": "considerably",
+          "is_correct": true,
+          "brief_note": "Greatly; matches the example."
+        },
+        {
+          "label": "D",
+          "text": "scarcely",
+          "lemma": "scarcely",
+          "is_correct": false,
+          "brief_note": "Almost not; contradicts the example."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q12",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "murmuring",
+      "answer_lemma": "murmuring",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb murmur, to say something quietly. The candidates give nouns, an adjective and the verb form; the nearest is sense 2274 (a low continuous indistinct sound).",
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "murmuring their opinions",
+        "context_cue": "The opposite of \"speak up\", and said \"among themselves\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "reciting",
+          "lemma": "recite",
+          "is_correct": false,
+          "brief_note": "Repeating from memory; not the opposite of speaking up."
+        },
+        {
+          "label": "B",
+          "text": "giggling",
+          "lemma": "giggle",
+          "is_correct": false,
+          "brief_note": "Laughing in a silly way; does not take opinions."
+        },
+        {
+          "label": "C",
+          "text": "murmuring",
+          "lemma": "murmuring",
+          "is_correct": true,
+          "brief_note": "Saying in a low voice; the opposite of speaking up."
+        },
+        {
+          "label": "D",
+          "text": "whistling",
+          "lemma": "whistling",
+          "is_correct": false,
+          "brief_note": "Making a high sound with the lips; does not take opinions."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q13",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "stingy",
+      "answer_lemma": "stingy",
+      "matched_sense_id": 3363,
+      "matched_synset_id": 20775,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "a very stingy person",
+        "context_cue": "\"rich\" but \"never willing to spend any money\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "absolute",
+          "lemma": "absolute",
+          "is_correct": false,
+          "brief_note": "Complete; not used with very, and not about money."
+        },
+        {
+          "label": "B",
+          "text": "precise",
+          "lemma": "precise",
+          "is_correct": false,
+          "brief_note": "Exact; not about spending."
+        },
+        {
+          "label": "C",
+          "text": "economic",
+          "lemma": "economic",
+          "is_correct": false,
+          "brief_note": "About the economy; a careful spender would be economical, not economic."
+        },
+        {
+          "label": "D",
+          "text": "stingy",
+          "lemma": "stingy",
+          "is_correct": true,
+          "brief_note": "Unwilling to spend or give; exactly what the sentence describes."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q14",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "interpret",
+      "answer_lemma": "interpret",
+      "matched_sense_id": 2006,
+      "matched_synset_id": 13306,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "help you interpret them",
+        "context_cue": "\"know what your dreams mean\" is the same as interpreting them.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "overcome",
+          "lemma": "overcome",
+          "is_correct": false,
+          "brief_note": "Defeat a problem; does not give meaning."
+        },
+        {
+          "label": "B",
+          "text": "interpret",
+          "lemma": "interpret",
+          "is_correct": true,
+          "brief_note": "Explain the meaning of; interpret dreams is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "transfer",
+          "lemma": "transfer",
+          "is_correct": false,
+          "brief_note": "Move to another place; does not fit dreams."
+        },
+        {
+          "label": "D",
+          "text": "revise",
+          "lemma": "revise",
+          "is_correct": false,
+          "brief_note": "Change or study again; does not fit dreams."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_B_112_Q15",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "capacity",
+      "answer_lemma": "capacity",
+      "matched_sense_id": 419,
+      "matched_synset_id": 96118,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C/U]",
+        "collocation_in_stem": "The memory capacity",
+        "context_cue": "\"more information can be stored\" refers to how much the computer holds.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "capacity",
+          "lemma": "capacity",
+          "is_correct": true,
+          "brief_note": "The amount something can hold; memory capacity is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "occupation",
+          "lemma": "occupation",
+          "is_correct": false,
+          "brief_note": "A job; does not fit a computer."
+        },
+        {
+          "label": "C",
+          "text": "attachment",
+          "lemma": "attachment",
+          "is_correct": false,
+          "brief_note": "Something joined, such as an e-mail file; does not describe storage size."
+        },
+        {
+          "label": "D",
+          "text": "machinery",
+          "lemma": "machinery",
+          "is_correct": false,
+          "brief_note": "Machines in general; not used with memory."
+        }
+      ]
+    }
+  ]
+}

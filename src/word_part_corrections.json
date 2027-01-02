@@ -1,0 +1,226 @@
+{
+ "_note": "Corrections applied by src/build_site_data.py after pipeline.py picks the word parts. Under root/prefix/suffix/compound: wrong key -> right key, or null to drop it. Reasons are in data/processed/root_review.csv.",
+ "parts": {
+  "root": {
+   "latin:probo": {"canonical": "Latin: probō", "classical": "Latin probō", "meaning": "to test, approve"},
+   "latin:latus": {"canonical": "Latin: latus", "classical": "Latin latus, lateris", "meaning": "side"},
+   "latin:credo": {"canonical": "Latin: crēdō", "classical": "Latin crēdō", "meaning": "to believe, trust"},
+   "latin:dubito": {"canonical": "Latin: dubitō", "classical": "Latin dubitō", "meaning": "to waver, doubt"},
+   "latin:edo": {"canonical": "Latin: edō", "classical": "Latin edō", "meaning": "to eat"},
+   "latin:meditor": {"canonical": "Latin: meditor", "classical": "Latin meditor", "meaning": "to think over, reflect"},
+   "latin:metus": {"canonical": "Latin: metus", "classical": "Latin metus", "meaning": "fear"},
+   "latin:pessimus": {"canonical": "Latin: pessimus", "classical": "Latin pessimus", "meaning": "worst"},
+   "latin:serius": {"canonical": "Latin: sērius", "classical": "Latin sērius", "meaning": "serious, grave"},
+   "latin:linea": {"canonical": "Latin: līnea", "classical": "Latin līnea", "meaning": "line, string"},
+   "ancient greek:στιζω": {"canonical": "Ancient Greek: στίζω", "classical": "Ancient Greek στίζω", "meaning": "to prick, brand, mark"},
+   "old french:bunne": {"canonical": "Old French: bunne", "classical": "Old French bunne", "meaning": "boundary marker, limit"},
+   "old french:mine": {"canonical": "Old French: mine", "classical": "Old French mine", "meaning": "mine, tunnel"}
+  },
+  "suffix": {
+   "-or": {"canonical": "-or", "pos_effect": "n.", "meaning": "state or condition"},
+   "-en": {"canonical": "-en", "pos_effect": "v.", "meaning": "to make, cause to become"}
+  }
+ },
+ "words": {
+  "accidentally": {
+   "root": {"latin:caedo": "latin:cado"}
+  },
+  "alleged": {
+   "root": {"latin:levis": null}
+  },
+  "allegedly": {
+   "root": {"latin:levis": null}
+  },
+  "approbation": {
+   "root": {"latin:sum": "latin:probo"}
+  },
+  "archive": {
+   "suffix": {"-ive": null}
+  },
+  "bilateral": {
+   "root": {"latin:fero": "latin:latus"}
+  },
+  "boundary": {
+   "root": {"ancient greek:βομβος": "old french:bunne"},
+   "drop_pie": ["*bʰuH-"]
+  },
+  "cater": {
+   "root": {"latin:quattuor": "latin:capio"},
+   "suffix": {"-er/-or": null},
+   "drop_lineage": ["French: quatre", "Old French: quatre", "Latin: quattuor", "Proto-Indo-European: *kʷetwóres", "Proto-Italic: *kʷettwōr", "Proto-Indo-European: *kʷetwṓr"]
+  },
+  "comprise": {
+   "suffix": {"-ize/-ise": null}
+  },
+  "conceal": {
+   "suffix": {"-al": null}
+  },
+  "consist": {
+   "suffix": {"-ist": null}
+  },
+  "credit": {
+   "root": {"latin:facio": "latin:credo"},
+   "drop_lineage": ["Proto-Italic: *fakjō"]
+  },
+  "decay": {
+   "root": {"latin:caedo": "latin:cado"},
+   "drop_pie": ["*kh₂eyd-"]
+  },
+  "despise": {
+   "suffix": {"-ize/-ise": null}
+  },
+  "disguise": {
+   "suffix": {"-ize/-ise": null}
+  },
+  "dispassionate": {
+   "root": {"latin:pando": null}
+  },
+  "doubt": {
+   "root": {"latin:capio": "latin:dubito"},
+   "drop_pie": ["*gʰeh₁bʰ-", "*keh₂p-"],
+   "drop_lineage": ["Proto-Indo-European: *gʰeh₁bʰ-"]
+  },
+  "edible": {
+   "root": {"latin:*do": "latin:edo"},
+   "prefix": {"ex-": null},
+   "drop_pie": ["*deh₃-"]
+  },
+  "encompass": {
+   "root": {"latin:patior": null}
+  },
+  "flock": {
+   "root": {"latin:floccus": null},
+   "drop_lineage": ["Old French: floc", "Late Latin: floccus", "Frankish: *flokko", "Proto-Germanic: *flukkōn-"]
+  },
+  "geniality": {
+   "root": {"ancient greek:γενειον": null}
+  },
+  "habitat": {
+   "root": {"latin:capio": null},
+   "drop_pie": ["*keh₂p-"]
+  },
+  "improvise": {
+   "suffix": {"-ize/-ise": null}
+  },
+  "inhabitant": {
+   "root": {"latin:capio": "latin:habeo"},
+   "drop_pie": ["*keh₂p-"],
+   "drop_lineage": ["Proto-Italic: *kapjō", "Proto-Indo-European: *kh₂pyéti"]
+  },
+  "mandate": {
+   "root": {"latin:pando": "latin:do"},
+   "compound": {"man": null, "date": null},
+   "drop_lineage": ["Ancient Greek: μαστιχάω", "Proto-Italic: *patnō"]
+  },
+  "mandatory": {
+   "root": {"latin:pando": "latin:do"}
+  },
+  "meditate": {
+   "root": {"ancient greek:μελετω": "latin:meditor"}
+  },
+  "meticulous": {
+   "root": {"latin:periculum": "latin:metus"},
+   "drop_pie": ["*per-"],
+   "drop_lineage": ["Proto-Indo-European: *per-"]
+  },
+  "minimize": {
+   "root": {"latin:minae": "latin:minor"}
+  },
+  "minimum": {
+   "root": {"latin:minae": "latin:minor"}
+  },
+  "minority": {
+   "root": {"latin:minae": null}
+  },
+  "outrageous": {
+   "root": {"latin:rabio": null},
+   "prefix": {"out-": null},
+   "add_suffix_first": "-age"
+  },
+  "overcome": {
+   "root": {"latin:venio": null}
+  },
+  "pessimism": {
+   "root": {"ancient greek:μηλεα": "latin:pessimus"},
+   "drop_pie": ["*mel-"],
+   "drop_lineage": ["Proto-Italic: *malos", "Proto-Indo-European: *mel-", "Proto-Indo-European: *(s)mal-", "Ancient Greek: μηλέα", "Proto-Indo-European: *masdos"]
+  },
+  "premature": {
+   "suffix": {"-ure": null}
+  },
+  "premise": {
+   "suffix": {"-ize/-ise": null}
+  },
+  "prodigality": {
+   "root": {"latin:aio": null}
+  },
+  "prohibited": {
+   "root": {"latin:capio": null}
+  },
+  "prudent": {
+   "root": {"latin:sum": null}
+  },
+  "putting": {
+   "root": {"old french:pute": null}
+  },
+  "rash": {
+   "root": {"latin:radix": null},
+   "prefix": {"ex-": null},
+   "drop_pie": ["*reh₁d-"],
+   "drop_lineage": ["Middle English: rashe", "Old French: rasche", "Vulgar Latin: *rāsicāre", "Latin: rāsus"]
+  },
+  "seriousness": {
+   "root": {"latin:serus": "latin:serius"}
+  },
+  "stakeout": {
+   "prefix": {"out-": null}
+  },
+  "stigma": {
+   "root": {"ancient greek:στεφω": "ancient greek:στιζω"},
+   "drop_pie": ["*stegʷʰ-"],
+   "drop_lineage": ["Ancient Greek: στέμμα"]
+  },
+  "strengthened": {
+   "prefix": {"en-": null},
+   "add_suffix_first": "-en"
+  },
+  "strengthening": {
+   "prefix": {"en-": null},
+   "add_suffix_first": "-en"
+  },
+  "stupor": {
+   "suffix": {"-er/-or": "-or"}
+  },
+  "tempo": {
+   "root": {"latin:gigno": "latin:tempus"},
+   "drop_pie": ["*ǵenh₁-"],
+   "drop_lineage": ["Proto-Italic: *genos", "Proto-Indo-European: *ǵénh₁os"]
+  },
+  "temporarily": {
+   "root": {"latin:gigno": null},
+   "drop_pie": ["*ǵenh₁-"]
+  },
+  "torment": {
+   "suffix": {"-ent/-ant": "-ment"}
+  },
+  "underline": {
+   "root": {"latin:linas": "latin:linea"}
+  },
+  "undermine": {
+   "root": {"ancient greek:μνα": "old french:mine"}
+  },
+  "unfair": {
+   "root": {"latin:feriae": null}
+  },
+  "unilateral": {
+   "root": {"latin:fero": "latin:latus"}
+  },
+  "unsightly": {
+   "root": {"latin:sedeo": null},
+   "drop_pie": ["*sed-"]
+  },
+  "ventilation": {
+   "root": {"latin:venio": null}
+  }
+ }
+}

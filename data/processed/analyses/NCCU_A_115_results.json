@@ -1,0 +1,712 @@
+{
+  "schema_version": "1.0",
+  "model_name": "claude-opus-5-6",
+  "answer_status": "推導答案（非官方）",
+  "analyses": [
+    {
+      "question_id": "NCCU_A_115_Q01",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "reckless",
+      "answer_lemma": "reckless",
+      "matched_sense_id": 2746,
+      "matched_synset_id": 6872,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "reckless use of personal data",
+        "context_cue": "\"Despite repeated warnings\" shows bad behaviour.",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "judicious",
+          "lemma": "judicious",
+          "is_correct": false,
+          "brief_note": "Showing good judgment; needs no warnings."
+        },
+        {
+          "label": "B",
+          "text": "meticulous",
+          "lemma": "meticulous",
+          "is_correct": false,
+          "brief_note": "Very careful; needs no warnings."
+        },
+        {
+          "label": "C",
+          "text": "reckless",
+          "lemma": "reckless",
+          "is_correct": true,
+          "brief_note": "Without care for the results; explains the warnings."
+        },
+        {
+          "label": "D",
+          "text": "prudent",
+          "lemma": "prudent",
+          "is_correct": false,
+          "brief_note": "Careful and sensible; needs no warnings."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q02",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lucid",
+      "answer_lemma": "lucid",
+      "matched_sense_id": 2113,
+      "matched_synset_id": 9546,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "explanation was so lucid",
+        "context_cue": "\"even first-year students could follow the argument easily\".",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "obscure",
+          "lemma": "obscure",
+          "is_correct": false,
+          "brief_note": "Hard to understand; the opposite."
+        },
+        {
+          "label": "B",
+          "text": "lucid",
+          "lemma": "lucid",
+          "is_correct": true,
+          "brief_note": "Clear; explains why students could follow."
+        },
+        {
+          "label": "C",
+          "text": "prolix",
+          "lemma": "prolix",
+          "is_correct": false,
+          "brief_note": "Using too many words; would be harder to follow."
+        },
+        {
+          "label": "D",
+          "text": "equivocal",
+          "lemma": "equivocal",
+          "is_correct": false,
+          "brief_note": "Having two meanings, often on purpose; would be harder to follow."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q03",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "premise",
+      "answer_lemma": "premise",
+      "matched_sense_id": 2567,
+      "matched_synset_id": 68528,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[C]",
+        "collocation_in_stem": "a clear premise",
+        "context_cue": "A \"research proposal\" needs a basis and \"methodological justification\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "premise",
+          "lemma": "premise",
+          "is_correct": true,
+          "brief_note": "The idea that an argument starts from; a proposal needs one."
+        },
+        {
+          "label": "B",
+          "text": "digression",
+          "lemma": "digression",
+          "is_correct": false,
+          "brief_note": "Moving away from the topic; a proposal should not have one."
+        },
+        {
+          "label": "C",
+          "text": "ventilation",
+          "lemma": "ventilation",
+          "is_correct": false,
+          "brief_note": "Movement of fresh air; unrelated to research."
+        },
+        {
+          "label": "D",
+          "text": "apparel",
+          "lemma": "apparel",
+          "is_correct": false,
+          "brief_note": "Clothes; unrelated to research."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q04",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "deflect",
+      "answer_lemma": "deflect",
+      "matched_sense_id": 968,
+      "matched_synset_id": 39776,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "deflect public criticism",
+        "context_cue": "\"without engaging with the substance of the complaint\" shows avoidance.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deflect",
+          "lemma": "deflect",
+          "is_correct": true,
+          "brief_note": "Turn away; deflect criticism is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "provoke",
+          "lemma": "provoke",
+          "is_correct": false,
+          "brief_note": "Cause; careful wording is used to avoid criticism."
+        },
+        {
+          "label": "C",
+          "text": "operationalize",
+          "lemma": "operationalize",
+          "is_correct": false,
+          "brief_note": "Define so that it can be measured; does not fit criticism."
+        },
+        {
+          "label": "D",
+          "text": "fabricate",
+          "lemma": "fabricate",
+          "is_correct": false,
+          "brief_note": "Invent falsely; he does not invent the criticism."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q05",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "unanimous",
+      "answer_lemma": "unanimous",
+      "matched_sense_id": 3691,
+      "matched_synset_id": 12193,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "a decision that was unanimous",
+        "context_cue": "The \"committee\" agreed \"After hours of intense discussion\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "impromptu",
+          "lemma": "impromptu",
+          "is_correct": false,
+          "brief_note": "Done without planning; contradicts hours of discussion."
+        },
+        {
+          "label": "B",
+          "text": "unanimous",
+          "lemma": "unanimous",
+          "is_correct": true,
+          "brief_note": "Agreed by everyone; unanimous decision is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "immoderate",
+          "lemma": "immoderate",
+          "is_correct": false,
+          "brief_note": "Going too far; nothing suggests this."
+        },
+        {
+          "label": "D",
+          "text": "excessive",
+          "lemma": "excessive",
+          "is_correct": false,
+          "brief_note": "Too much; not used of a decision here."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q06",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "dispassionate",
+      "answer_lemma": "dispassionate",
+      "matched_sense_id": 1167,
+      "matched_synset_id": 29401,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "a tone that is dispassionate",
+        "context_cue": "\"carefully avoiding emotional language\".",
+        "trap_type": "near_synonym"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "irrevocable",
+          "lemma": "irrevocable",
+          "is_correct": false,
+          "brief_note": "Impossible to change; does not describe tone."
+        },
+        {
+          "label": "B",
+          "text": "effusive",
+          "lemma": "effusive",
+          "is_correct": false,
+          "brief_note": "Showing much feeling; the opposite."
+        },
+        {
+          "label": "C",
+          "text": "dispassionate",
+          "lemma": "dispassionate",
+          "is_correct": true,
+          "brief_note": "Not influenced by emotion; exactly what the sentence describes."
+        },
+        {
+          "label": "D",
+          "text": "incendiary",
+          "lemma": "incendiary",
+          "is_correct": false,
+          "brief_note": "Causing anger; the opposite."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q07",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "speculative",
+      "answer_lemma": "speculative",
+      "matched_sense_id": 3267,
+      "matched_synset_id": 16882,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "the claim remains largely speculative",
+        "context_cue": "\"Without sufficient evidence\".",
+        "trap_type": "same_root_confusable"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "corroborated",
+          "lemma": "corroborate",
+          "is_correct": false,
+          "brief_note": "Supported by evidence; the opposite."
+        },
+        {
+          "label": "B",
+          "text": "authenticated",
+          "lemma": "authenticated",
+          "is_correct": false,
+          "brief_note": "Proved to be real; the opposite."
+        },
+        {
+          "label": "C",
+          "text": "speculative",
+          "lemma": "speculative",
+          "is_correct": true,
+          "brief_note": "Based on guessing; fits a lack of evidence."
+        },
+        {
+          "label": "D",
+          "text": "determinative",
+          "lemma": "determinative",
+          "is_correct": false,
+          "brief_note": "Deciding the result; does not fit a lack of evidence."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q08",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "affluent",
+      "answer_lemma": "affluent",
+      "matched_sense_id": 96,
+      "matched_synset_id": 33485,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (attributive)",
+        "collocation_in_stem": "affluent families",
+        "context_cue": "They \"can afford high tuition and extensive extracurricular programs\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "negligible",
+          "lemma": "negligible",
+          "is_correct": false,
+          "brief_note": "Too small to matter; does not describe rich families."
+        },
+        {
+          "label": "B",
+          "text": "ubiquitous",
+          "lemma": "ubiquitous",
+          "is_correct": false,
+          "brief_note": "Found everywhere; does not explain high tuition."
+        },
+        {
+          "label": "C",
+          "text": "unsightly",
+          "lemma": "unsightly",
+          "is_correct": false,
+          "brief_note": "Ugly to look at; unrelated."
+        },
+        {
+          "label": "D",
+          "text": "affluent",
+          "lemma": "affluent",
+          "is_correct": true,
+          "brief_note": "Rich; can pay high tuition."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q09",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "anonymous",
+      "answer_lemma": "anonymous",
+      "matched_sense_id": 162,
+      "matched_synset_id": 2464,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "evaluation forms would remain anonymous",
+        "context_cue": "\"To encourage honest feedback\" names must be hidden.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deceptive",
+          "lemma": "deceptive",
+          "is_correct": false,
+          "brief_note": "Giving a false idea; would not encourage honesty."
+        },
+        {
+          "label": "B",
+          "text": "anonymous",
+          "lemma": "anonymous",
+          "is_correct": true,
+          "brief_note": "With no name shown; people speak honestly when not named."
+        },
+        {
+          "label": "C",
+          "text": "alleged",
+          "lemma": "alleged",
+          "is_correct": false,
+          "brief_note": "Claimed but not proved; does not fit forms."
+        },
+        {
+          "label": "D",
+          "text": "duplicitous",
+          "lemma": "duplicitous",
+          "is_correct": false,
+          "brief_note": "Dishonest; would not encourage honesty."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q10",
+      "predicted_answer": "C",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "preposterous",
+      "answer_lemma": "preposterous",
+      "matched_sense_id": 2573,
+      "matched_synset_id": 41454,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "rejected the proposal as preposterous",
+        "context_cue": "\"internally contradictory\" promises of \"zero cost\" and \"instant results\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "deep-rooted",
+          "lemma": "deep-rooted",
+          "is_correct": false,
+          "brief_note": "Fixed for a long time; describes habits or beliefs."
+        },
+        {
+          "label": "B",
+          "text": "ingrained",
+          "lemma": "ingrained",
+          "is_correct": false,
+          "brief_note": "Fixed deeply; describes habits or beliefs."
+        },
+        {
+          "label": "C",
+          "text": "preposterous",
+          "lemma": "preposterous",
+          "is_correct": true,
+          "brief_note": "Completely unreasonable; fits impossible promises."
+        },
+        {
+          "label": "D",
+          "text": "brillant",
+          "lemma": "brillant",
+          "is_correct": false,
+          "brief_note": "Printed so for brilliant, very clever; would not be a reason to reject it."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q11",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "mitigate",
+      "answer_lemma": "mitigate",
+      "matched_sense_id": 2248,
+      "matched_synset_id": 17540,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "mitigate the impact of",
+        "context_cue": "\"water-saving policies\" aim to reduce harm from \"the drought\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "scorch",
+          "lemma": "scorch",
+          "is_correct": false,
+          "brief_note": "Burn the surface; does not fit impact."
+        },
+        {
+          "label": "B",
+          "text": "mitigate",
+          "lemma": "mitigate",
+          "is_correct": true,
+          "brief_note": "Make less severe; mitigate the impact is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "induce",
+          "lemma": "induce",
+          "is_correct": false,
+          "brief_note": "Cause; policies should not cause the impact."
+        },
+        {
+          "label": "D",
+          "text": "overestimate",
+          "lemma": "overestimate",
+          "is_correct": false,
+          "brief_note": "Judge too highly; not the aim of a policy."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q12",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "allocation",
+      "answer_lemma": "allocation",
+      "matched_sense_id": 122,
+      "matched_synset_id": 20295,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "n[U]",
+        "collocation_in_stem": "the allocation of limited research",
+        "context_cue": "\"departments argued\" about sharing \"limited research funds\".",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "allocation",
+          "lemma": "allocation",
+          "is_correct": true,
+          "brief_note": "Sharing out for a purpose; allocation of funds is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "coalition",
+          "lemma": "coalition",
+          "is_correct": false,
+          "brief_note": "A group working together; does not take of funds."
+        },
+        {
+          "label": "C",
+          "text": "enunciation",
+          "lemma": "enunciation",
+          "is_correct": false,
+          "brief_note": "Clear pronunciation; unrelated to funds."
+        },
+        {
+          "label": "D",
+          "text": "ornamentation",
+          "lemma": "ornamentation",
+          "is_correct": false,
+          "brief_note": "Decoration; unrelated to funds."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q13",
+      "predicted_answer": "D",
+      "confidence": "high",
+      "needs_human_review": true,
+      "answer_text": "reconciled",
+      "answer_lemma": "reconciled",
+      "matched_sense_id": null,
+      "matched_synset_id": null,
+      "fallback_usage_note": "Here it is the verb reconcile, to become friendly again. The candidates give only the adjective and the verb form; the nearest is sense 2751 (made compatible or consistent).",
+      "question_usage": {
+        "pos_in_context": "vi",
+        "collocation_in_stem": "the two colleagues finally reconciled",
+        "context_cue": "\"After years of not speaking\" they worked together \"again\".",
+        "trap_type": "context_logic"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "evaporated",
+          "lemma": "evaporated",
+          "is_correct": false,
+          "brief_note": "Turned into gas; people do not do this."
+        },
+        {
+          "label": "B",
+          "text": "conceived",
+          "lemma": "conceive",
+          "is_correct": false,
+          "brief_note": "Formed an idea or became pregnant; does not fit."
+        },
+        {
+          "label": "C",
+          "text": "embarked",
+          "lemma": "embark",
+          "is_correct": false,
+          "brief_note": "Started a journey or project; does not show that they made up."
+        },
+        {
+          "label": "D",
+          "text": "reconciled",
+          "lemma": "reconciled",
+          "is_correct": true,
+          "brief_note": "Became friendly again; fits the end of years of silence."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q14",
+      "predicted_answer": "A",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "lucrative",
+      "answer_lemma": "lucrative",
+      "matched_sense_id": 2118,
+      "matched_synset_id": 31407,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "adj (predicate)",
+        "collocation_in_stem": "the contract proved lucrative",
+        "context_cue": "\"high royalties and long-term licensing rights\" bring money.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "lucrative",
+          "lemma": "lucrative",
+          "is_correct": true,
+          "brief_note": "Making a lot of money; lucrative contract is a common collocation."
+        },
+        {
+          "label": "B",
+          "text": "dappled",
+          "lemma": "dappled",
+          "is_correct": false,
+          "brief_note": "Marked with spots of light; unrelated."
+        },
+        {
+          "label": "C",
+          "text": "stagnant",
+          "lemma": "stagnant",
+          "is_correct": false,
+          "brief_note": "Not growing; does not fit high royalties."
+        },
+        {
+          "label": "D",
+          "text": "adverse",
+          "lemma": "adverse",
+          "is_correct": false,
+          "brief_note": "Harmful; does not fit high royalties."
+        }
+      ]
+    },
+    {
+      "question_id": "NCCU_A_115_Q15",
+      "predicted_answer": "B",
+      "confidence": "high",
+      "needs_human_review": false,
+      "answer_text": "evade",
+      "answer_lemma": "evade",
+      "matched_sense_id": 1408,
+      "matched_synset_id": 16100,
+      "fallback_usage_note": null,
+      "question_usage": {
+        "pos_in_context": "vt",
+        "collocation_in_stem": "evade the question",
+        "context_cue": "\"by shifting to safer topics\" shows that the spokesperson did not answer.",
+        "trap_type": "collocation_idiom"
+      },
+      "option_analyses": [
+        {
+          "label": "A",
+          "text": "encompass",
+          "lemma": "encompass",
+          "is_correct": false,
+          "brief_note": "Include; does not fit a question."
+        },
+        {
+          "label": "B",
+          "text": "evade",
+          "lemma": "evade",
+          "is_correct": true,
+          "brief_note": "Avoid answering; evade the question is a common collocation."
+        },
+        {
+          "label": "C",
+          "text": "laud",
+          "lemma": "laud",
+          "is_correct": false,
+          "brief_note": "Praise; does not fit changing the topic."
+        },
+        {
+          "label": "D",
+          "text": "resign",
+          "lemma": "resign",
+          "is_correct": false,
+          "brief_note": "Leave a job; does not take a question."
+        }
+      ]
+    }
+  ]
+}

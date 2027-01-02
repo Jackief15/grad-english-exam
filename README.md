@@ -20,6 +20,7 @@
 │   ├── build_kaikki_index.py            # Kaikki English JSONL.gz → 本地 SQLite 索引
 │   ├── morpheme_glossary.py             # 字首 / 字根 / 字尾規範化與核心字義對照
 │   ├── pipeline.py                      # 構詞圖搜尋 + OEWN / Kaikki 整合核心
+│   ├── word_part_corrections.json       # 複查後的字首／字根／字尾更正，建置時套用
 │   └── build_site_data.py               # 建置 vocab_master.sqlite 並匯出 assets/vocab_data.json
 ├── data/
 │   ├── raw/                             # 開源原始離線資料庫（由 .gitignore 排除，不推送至 GitHub）
@@ -38,7 +39,7 @@
 
 | 想做的事 | 範例 prompt |
 |---|---|
-| 全部做完 | 用 exam-pipeline 處理 `past exams/NCCU_115.pdf`，做到第 7 步，先不要推送。 |
+| 全部做完 | 用 exam-pipeline 處理 `past exams/NCCU_115.pdf`，做到第 8 步，先不要推送。 |
 | 只轉錄 | 用 exam-transcriber 轉錄 `NCCU_114.pdf` 的英文 A，只轉錄和檢查。 |
 | 只解題 | 用 exam-vocab-analyzer 解 `NCCU_A_115` 的字彙題。 |
 | 補官方解答 | 這是官方解答，填進 `answers.csv`，列出和推導答案不同的題目。 |

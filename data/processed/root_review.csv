@@ -1,0 +1,268 @@
+﻿word,part,current,verdict,suggestion,reason,link_source,exams,status
+accidentally,root,latin:caedo,錯誤,latin:cado（落下）,accident 來自 ad + cadō；caedō（切）是拼法相近的另一個字。來源 accident 條目寫的是 cadō,etymology-db (Latin:accidō),NCCU_B_114_Q14,已修正
+alleged,root,latin:levis,錯誤,只留 latin:lex（lēgō 委派）,levis（輕）屬於意思是「減輕」的舊同形字 allege,etymology-db (English:allege),NCCU_A_115_Q09,已修正
+allegedly,root,latin:levis,錯誤,只留 latin:lex（lēgō 委派）,同 alleged,etymology-db (English:allege),NCCU_A_112_Q13 NCCU_B_114_Q14,已修正
+approbation,root,latin:sum,錯誤,latin:probo（認可；probus 好的）,來源寫的是 ad + probāre；sum 是經由 prōsum 誤連,etymology-db (Latin:prōsum),NTU_114_Q10,已修正
+bilateral,root,latin:fero,錯誤,"latin:latus, lateris（側邊）",lateral 來自名詞 latus（側）；程式誤連到 ferō 的過去分詞 lātus,etymology-db (English:lateral),NCCU_A_114_Q14,已修正
+boundary,root,ancient greek:βομβος,錯誤,古法文 bunne／bodne（界線）,誤連到 bound「跳躍」那個同形字；這裡是 bound「界限」,etymology-db (ancestor Ancient Greek:βόμβος),NCCU_A_111_Q05,已修正
+cater,root,latin:quattuor,錯誤,古法文 acater（購買）< 拉丁 captāre／capiō,誤連到意思是「四點」的同形字 cater,etymology-db (ancestor Latin:quattuor),NCCU_B_113_Q14,已修正
+credit,root,latin:facio,錯誤,latin:credo（相信）,來源寫的是 crēdere；facio 只是更早的原始印歐語詞根相關,etymology-db (Latin:faciō),NCCU_C_111_Q04,已修正
+decay,root,latin:caedo,錯誤,latin:cado（落下）,來源寫的是 dē + cadō,etymology-db (Latin:dēcidō),NCCU_B_113_Q06,已修正
+dispassionate,root,latin:pando,錯誤,只留 latin:patior（承受）,passus 同形：pandō 的是「步伐」，這裡是 patior 的 passio,etymology-db (Latin:passus),NCCU_A_115_Q06,已修正
+doubt,root,latin:capio,錯誤,latin:dubito / dubius（與 duo「二」相關）,來源寫的是 dubitāre、dubius；capiō 是經由 habeō 的「相關詞」誤連,etymology-db (Latin:capiō),NCCU_B_114_Q13,已修正
+edible,root,latin:*do,錯誤,latin:edo（吃）,edō 被誤拆成 ē- + dō,etymology-db (Latin:edō),NCCU_A_114_Q15 NCCU_B_115_Q13,已修正
+encompass,root,latin:patior,錯誤,只留 latin:pando（passus 步伐）,誤連到 compatior；這裡是 compass < com- + passus,etymology-db (Latin:compatior),NCCU_A_113_Q12 NCCU_A_115_Q15 NTU_113_Q04,已修正
+flock,root,latin:floccus,錯誤,古英文 flocc（群）,考的是「成群前往」；floccus 屬於「棉絮」的同形字 flock,etymology-db (ancestor Late Latin:floccus),NCCU_A_112_Q08 NCCU_B_114_Q04,已修正
+geniality,root,ancient greek:γενειον,錯誤,只留 latin:genius,γένειον 是「下巴」，屬於解剖學的同形字 genial,etymology-db (English:genial),NCCU_A_111_Q13,已修正
+habitat,root,latin:capio,錯誤,只留 latin:habeo（持有）,來源只把 capiō 列為 habeō 的相關詞，不是祖先,etymology-db (Latin:capiō),NCCU_B_114_Q07,已修正
+inhabitant,root,latin:capio,錯誤,latin:habeo（持有）,來源寫的是 in- + habitō < habeō,etymology-db (Latin:capiō),NCCU_B_113_Q02,已修正
+mandate,root,latin:pando,錯誤,latin:do（給），保留 manus,mandō = manus + dō；來源也這樣寫,etymology-db (Latin:pandō),NCCU_C_111_Q06,已修正
+mandatory,root,latin:pando,錯誤,latin:do（給），保留 manus,同 mandate,etymology-db (Latin:pandō),NCCU_A_112_Q11,已修正
+meditate,root,ancient greek:μελετω,錯誤,latin:meditor（思考）,來源只把希臘字列為相關詞，直接來源是 meditārī,etymology-db (ancestor Ancient Greek:μελετῶ),NCCU_C_111_Q06,已修正
+meticulous,root,latin:periculum,錯誤,latin:metus（恐懼）,來源寫的是 metus + -culōsus，periculōsus 只是構詞的類比對象,etymology-db (Latin:perīculōsus),NCCU_A_115_Q01,已修正
+minimize,root,latin:minae,錯誤,latin:minimus / minor（小）,誤連到 minae（威脅）；minor 的同形字造成,etymology-db (Latin:minor),NCCU_C_111_Q06,已修正
+minimum,root,latin:minae,錯誤,latin:minimus / minor（小）,同 minimize,etymology-db (Latin:minor),NCCU_A_111_Q12,已修正
+minority,root,latin:minae,錯誤,只留 latin:minor（較小的）,minae（威脅）屬於同形字，和 minimize 同一個錯,etymology-db (Latin:minor),NTU_113_Q08,已修正
+outrageous,root,latin:rabio,錯誤,只留 latin:uls（ultrā 超過）,outrage < ultrā + -age，和 rage 無關,etymology-db (Latin:rabiēs),NTU_114_Q12,已修正
+overcome,root,latin:venio,錯誤,古英文 ofercuman（over + come）,come 和 veniō 只是同源，不是由它衍生,etymology-db (Latin:veniō),NCCU_B_112_Q14,已修正
+pessimism,root,ancient greek:μηλεα,錯誤,latin:pessimus（最壞的）,μηλέα 是「蘋果樹」；malus「壞」和 malus「蘋果樹」同形造成,etymology-db (ancestor Ancient Greek:μηλέα),NCCU_B_113_Q10,已修正
+prodigality,root,latin:aio,錯誤,只留 latin:ago,aiō 屬於 prōdigium（預兆），這裡是 prōdigō（揮霍）,etymology-db (Latin:prōdigium),NCCU_A_111_Q13,已修正
+prohibited,root,latin:capio,錯誤,只留 latin:habeo（持有）,同 habitat,etymology-db (Latin:capiō),NCCU_A_112_Q14,已修正
+prudent,root,latin:sum,錯誤,只留 latin:video,prūdēns < prōvidēns（預見）；sum 是經由 prōsum 誤連,etymology-db (Latin:prōsum),NCCU_A_115_Q01,已修正
+putting,root,old french:pute,錯誤,古英文 putian（放）,同形字造成；put 是日耳曼字，和古法文 pute 無關,etymology-db (ancestor Old French:pute),NTU_111_Q06,已修正
+rash,root,latin:radix,錯誤,日耳曼字源（中古英文 rash < *raskaz）,考的是形容詞「輕率的」；誤連到另一個同形字,etymology-db (Latin:ērādīcō),NCCU_B_111_Q10,已修正
+seriousness,root,latin:serus,錯誤,latin:serius（認真的）,sērus 是「晚的」，和 sērius 是不同的字,etymology-db (Latin:sērius),NCCU_B_111_Q07,已修正
+stigma,root,ancient greek:στεφω,錯誤,ancient greek:στιζω（刺、烙印）,來源寫的是 στίζω；στέφω 屬於 stemma,etymology-db (Ancient Greek:στέμμα),NCCU_A_112_Q02,已修正
+tempo,root,latin:gigno,錯誤,latin:tempus（時間）,來源只在 tempus 條目把 genus 列為相關詞，和 temporarily 同一個錯,etymology-db (Latin:genus),NTU_113_Q02,已修正
+temporarily,root,latin:gigno,錯誤,只留 latin:tempus,來源只在 tempus 條目把 genus 列為相關詞，兩者沒有衍生關係,etymology-db (Latin:genus),NCCU_B_112_Q08,已修正
+underline,root,latin:linas,錯誤,latin:linea（線）,linas 不是拉丁文的詞條形式,etymology-db (ancestor Latin:linas),NCCU_B_111_Q08,已修正
+undermine,root,ancient greek:μνα,錯誤,古法文 mine（礦坑、坑道）,μνᾶ 是重量／貨幣單位；拼法相同的 mina 造成,etymology-db (ancestor Ancient Greek:μνᾶ),NCCU_A_111_Q02 NCCU_B_111_Q08,已修正
+unfair,root,latin:feriae,錯誤,古英文 fæger（un- + fair）,fēriae 屬於「市集」的 fair，是同形字,etymology-db (ancestor Latin:fēriae),NCCU_A_114_Q09,已修正
+unilateral,root,latin:fero,錯誤,"latin:latus, lateris（側邊）",同 bilateral,etymology-db (English:lateral),NCCU_A_114_Q14,已修正
+unsightly,root,latin:sedeo,錯誤,日耳曼字源 sight（see）,來源寫的是 sightly < sight < see；誤連到拉丁 sēdēs（座位）,etymology-db (Latin:sedes),NCCU_A_114_Q09 NCCU_A_115_Q08,已修正
+ventilation,root,latin:venio,錯誤,只留 latin:ventilo（ventus 風）,誤連到 veniō（來）；ventus「風」另有字源,etymology-db (Latin:ventus),NCCU_A_115_Q03,已修正
+archive,suffix,-ive,錯誤,無,archive < archīvum < ἀρχεῖον，-ive 不是形容詞字尾,surface_suffix_alignment,NCCU_B_113_Q01,已修正
+cater,suffix,-er/-or,錯誤,無,現代英文的 cater 是單一動詞，不能拆成 cat(e) + -er,MorphyNet,NCCU_B_113_Q14,已修正
+comprise,suffix,-ize/-ise,錯誤,無,-prise 來自 prehendō，不是動詞字尾 -ise,surface_suffix_alignment,NCCU_B_111_Q12,已修正
+conceal,suffix,-al,錯誤,無,-ceal 來自 cēlō（藏）,surface_suffix_alignment,NCCU_A_112_Q01,已修正
+consist,suffix,-ist,錯誤,無,-sist 來自 sistō（站立）,surface_suffix_alignment,NCCU_A_113_Q13 NCCU_A_114_Q05,已修正
+despise,suffix,-ize/-ise,錯誤,無,-spise 來自 speciō,surface_suffix_alignment,NCCU_A_114_Q12,已修正
+disguise,suffix,-ize/-ise,錯誤,無,來自古法文 guise（樣子）,surface_suffix_alignment,NCCU_A_111_Q10,已修正
+edible,prefix,ex-,錯誤,無,同上，e- 是字根 ed- 的一部分,etymology-db (Latin:edō),NCCU_A_114_Q15 NCCU_B_115_Q13,已修正
+improvise,suffix,-ize/-ise,錯誤,無,-vise 來自 prōvīsus（videō 看）,surface_suffix_alignment,NCCU_C_111_Q09,已修正
+mandate,compound,man,錯誤,無,不是 man + date 的複合字,compound split,NCCU_C_111_Q06,已修正
+mandate,compound,date,錯誤,無,同上,compound split,NCCU_C_111_Q06,已修正
+outrageous,prefix,out-,錯誤,無（字尾是 -age）,out + rage 是後人的誤解,MorphyNet,NTU_114_Q12,已修正
+premature,suffix,-ure,錯誤,無,mature 來自 mātūrus，不能拆出 -ure,surface_suffix_alignment,NCCU_B_115_Q05,已修正
+premise,suffix,-ize/-ise,錯誤,無,-mise 來自 mittō（送）,surface_suffix_alignment,NCCU_A_115_Q03,已修正
+rash,prefix,ex-,錯誤,無,同上,etymology-db (Latin:ērādīcō),NCCU_B_111_Q10,已修正
+stakeout,prefix,out-,錯誤,複合字 stake + out,out 在字尾，是副詞，不是字首,etymology-db (English:stakeout),NTU_112_Q03,已修正
+strengthened,prefix,en-,錯誤,字尾 -en（動詞化）,strength + -en，en 在字尾不是字首,etymology-db (English:strengthen),NCCU_A_111_Q02,已修正
+strengthening,prefix,en-,錯誤,字尾 -en（動詞化）,同 strengthened,etymology-db (English:strengthen),NCCU_B_114_Q11,已修正
+stupor,suffix,-er/-or,錯誤,-or（抽象名詞字尾：狀態）,網站把 -er/-or 解釋成「做某事的人或物」，這裡是「狀態」,etymology-db (Latin:stupor),NTU_113_Q06,已修正
+torment,suffix,-ent/-ant,錯誤,-ment（tor(qu)- + -mentum）,tormentum < torquēre（扭轉）,surface_suffix_alignment,NCCU_B_114_Q11,已修正
+academia,root,ancient greek:ακη,存疑,人名 Ἀκάδημος／Ἑκάδημος,拆成 ἀκή + δῆμος 不可靠；一般認為來自人名,etymology-db (Ancient Greek:Ἀκαδημία),NCCU_C_111_Q11,
+academia,root,ancient greek:δημος,存疑,人名 Ἀκάδημος／Ἑκάδημος,同上,etymology-db (Ancient Greek:Ἀκαδημία),NCCU_C_111_Q11,
+buoyancy,root,ancient greek:βους,存疑,可能是日耳曼 *baukn（標誌）,來源同時列出兩種說法，尚無定論,etymology-db (Ancient Greek:βόειος),NCCU_C_111_Q13,
+cap,root,latin:caput,存疑,latin:cappa（帽、斗篷）,cappa 是否來自 caput 未定,etymology-db (ancestor Latin:caput),NTU_111_Q03,
+case,root,latin:capio,存疑,依考題義項決定：cadō（情況）或 capsa（盒子）,兩個同形字合在一起；政大 113 A 第 1 題 case in point 屬於 cadō,etymology-db (Latin:capiō),NCCU_A_113_Q01,
+digital,root,latin:dico,存疑,只留 latin:digitus（手指）,來源只列為可能相關,etymology-db (Latin:dīcō),NCCU_B_115_Q14,
+enthusiasm,root,ancient greek:ουσια,存疑,ancient greek:θεος（神）,來源同時列出 ἐν、θεός、οὐσία，但最關鍵的 θεός 沒有收進來,etymology-db (English:enthusiasm),NCCU_B_113_Q10,
+enunciation,root,latin:novus,存疑,latin:nuntius（信使、消息）,novus 只是更早的推測，直接來源是 ēnūntiō,etymology-db (Latin:novus),NCCU_A_113_Q07 NCCU_A_115_Q12,
+fritter,root,old french:friture,存疑,依考題義項決定,friture 是「油炸物」；動詞 fritter (away) 可能是另一個字,etymology-db (ancestor Old French:friture),NCCU_A_113_Q08,
+havoc,root,old french:crier,存疑,只留 old french:havot,crier 來自片語 crier havot（喊「劫掠」），不是 havoc 的字根,etymology-db (English:havoc),NCCU_A_113_Q02,
+insulate,root,latin:salum,存疑,latin:insula（島）,「在海中」(in + salum) 是未定的說法,etymology-db (Latin:insula),NCCU_C_111_Q07,
+memento,root,latin:mens,存疑,latin:memini（記得）,meminī 和 mēns 同源，不是衍生關係,etymology-db (ancestor Latin:mēns),NCCU_B_113_Q08,
+mutate,root,latin:moveo,存疑,latin:muto（改變）,來源寫的是 mūtō；和 moveō 的關聯未定，而且 mutually 用的是 muto,etymology-db (Latin:moveō),NTU_112_Q15,
+mutually,root,latin:moveo,存疑,只留 latin:muto（交換）,moveō 屬於不同的印歐語詞根，關聯未定,etymology-db (Latin:moveō),NCCU_B_112_Q11,
+obsolete,root,latin:olesco,存疑,latin:obsolesco（可能與 soleō「習慣」有關）,字源有兩種說法,etymology-db (Latin:obsolesco),NCCU_B_115_Q03,
+penetrate,root,latin:intra,存疑,latin:penitus / penes（深處）,penetrō 的核心是 pen-；intrō 只影響了字形,etymology-db (ancestor Latin:intrā),NCCU_A_112_Q01,
+personal,root,ancient greek:προς,存疑,只留 latin:persona（面具、人）,經由 πρόσωπον 的推測，persōna 可能來自伊特拉斯坎語,etymology-db (Ancient Greek:πρόσωπον),NCCU_B_115_Q12,
+plucked,root,latin:pila,存疑,日耳曼 *plukkōną,來源把 pluck 列為日耳曼字；pila（球）是同形字造成,etymology-db (Latin:pilāre),NCCU_A_112_Q05,
+plucked,root,latin:pilus,存疑,日耳曼 *plukkōną,「來自 pilus（毛）」是另一種說法，未定,etymology-db (Latin:pilāre),NCCU_A_112_Q05,
+popularity,root,latin:pleo,存疑,只留 latin:populus（人民）,來源只列為可能相關,etymology-db (Latin:pleō),NCCU_B_111_Q13,
+prolix,root,latin:laxus,存疑,latin:liqueo（流動）,常見說法是 prō + liquēre「流出」，與 laxus 的關聯未定,etymology-db (Latin:prōlixus),NCCU_A_115_Q02,
+publicly,root,latin:pubes,存疑,latin:publicus / populus（人民）,pūblicus 的核心是 populus，pūbēs 只影響了字形,etymology-db (ancestor Latin:pūbēs),NCCU_B_114_Q14,
+suggestive,root,latin:ago,存疑,只留 latin:gero（攜帶）,gerō 和 agō 的關聯未定，來源只透過印歐語詞根相連,etymology-db (Latin:agō),NCCU_A_111_Q14,
+taunting,root,latin:tendo,存疑,字源未定,來源列出 tempter（試探）和 tant（這麼多）兩種說法,etymology-db (Latin:temptō),NTU_112_Q04,
+travail,root,ancient greek:πασσαλος,存疑,只留 latin:palus（木樁）,πάσσαλος 和 pālus 只是同源,etymology-db (Late Latin:trepālium),NTU_112_Q05,
+triplet,root,latin:plus,存疑,latin:tres + -plus（倍；與 plico 或 pleo 相關）,「倍」的 -plus 不一定是 plūs「更多」,etymology-db (Latin:triplus),NTU_112_Q05,
+uniformity,root,latin:formis,存疑,latin:forma（形狀）,-fōrmis 是 fōrma 的結合形式，建議併入 forma,etymology-db (Latin:uniformis),NCCU_B_111_Q07,
+approbation,prefix,pro-,存疑,無,probus 的 pro- 是史前成分，在 approbation 裡不是可拆的字首,etymology-db (Latin:prōsum),NTU_114_Q10,
+deploy,prefix,de-,存疑,只留 dis-,古法文 desploiier 的 des- 來自 dis-，兩個字首重複,etymology-db (Latin:dēplicō),NCCU_B_114_Q10,
+insulate,prefix,in-,存疑,無,同上,etymology-db (Latin:insula),NCCU_C_111_Q07,
+intimacy,prefix,inter-,存疑,無，字根 latin:intimus（最內的）,intimus 和 inter 同源，但這裡沒有字首 inter-,etymology-db (Latin:intimus),NCCU_B_113_Q03,
+personal,prefix,per-,存疑,無,per + sonāre 是常見的民間說法，未獲證實,etymology-db (Latin:personō),NCCU_B_115_Q12,
+stable,suffix,-able/-ible,存疑,依考題義項決定,政大 112 B 第 3 題是名詞 stable < stabulum（馬廄），沒有 -able；形容詞 stable 才是 -bilis,etymology-db (English:stable),NCCU_B_111_Q03 NCCU_B_112_Q03,
+summarily,prefix,super-,存疑,只留 latin:superus（summa 總和）,同 summarize,etymology-db (Latin:superus),NCCU_C_111_Q15,
+summarize,prefix,super-,存疑,只留 latin:superus（summa 總和）,同一個 super 算了兩次，英文字面看不到字首,etymology-db (Latin:superus),NTU_115_Q12 NTU_115_Q19,
+artificial,root,,缺漏,latin:ars（技藝）,ars + faciō,,NCCU_B_115_Q13 NCCU_B_115_Q15,
+candid,root,,缺漏,latin:candeo（發白光）,同 incendiary 一族,,NCCU_B_115_Q06 NTU_115_Q08,
+dejectedly,root,,缺漏,latin:iacio（丟）,同 projection 一族,,NCCU_A_112_Q13,
+determinative,root,,缺漏,latin:terminus（界限）,目前只有中古法文 déterminatif,,NCCU_A_115_Q07,
+deviation,root,,缺漏,latin:via（路）,目前只有 devio，沒有接上 trivial 一族,,NTU_111_Q01,
+disgraceful,root,,缺漏,latin:gratia（恩惠、優雅）,gracefully 已有這個字根,,NCCU_A_114_Q08,
+disparity,root,,缺漏,latin:par（相等）,目前只有中古法文 disparité,,NCCU_A_111_Q15,
+efface,root,,缺漏,latin:facio（faciēs 臉）,facade 已用 facio 收錄 faciēs,,NCCU_B_114_Q01,
+escalate,root,,缺漏,latin:scala（梯子）,來源 escalator 條目寫的是 scāla,,NCCU_B_114_Q15 NTU_113_Q03,
+evaporate,root,,缺漏,latin:vapor（蒸氣）,目前只有整個動詞 evaporo,,NCCU_A_113_Q12,
+evaporated,root,,缺漏,latin:vapor（蒸氣）,同 evaporate,,NCCU_A_115_Q13,
+exploited,root,,缺漏,latin:plico（摺）,同 explicitly 一族,,NCCU_B_113_Q11,
+identification,root,,缺漏,latin:idem（相同）,idem + faciō,,NCCU_C_111_Q14,
+identify,root,,缺漏,latin:idem（相同）,idem + faciō,,NCCU_A_113_Q14,
+ideology,root,,缺漏,ancient greek:λεγω（說、論）,-logy；chronological 已有,,NCCU_C_111_Q14,
+incessant,root,,缺漏,latin:cedo（cessō 停止）,cessō 是 cēdō 的反覆動詞,,NCCU_B_111_Q11,
+judicial,root,,缺漏,latin:ius（法）,judicious 和 judgemental 已有這個字根,,NCCU_B_113_Q05,
+magnified,root,,缺漏,latin:magnus（大）,同 majority 一族,,NCCU_B_113_Q09,
+magnified,root,,缺漏,latin:facio（做）,magnus + faciō,,NCCU_B_113_Q09,
+neglected,root,,缺漏,latin:nec（不）,nec + legō,,NCCU_B_115_Q07,
+negligible,root,,缺漏,latin:lego（neglegō 忽略）,neglected 已有這個字根,,NCCU_A_115_Q08,
+negligible,root,,缺漏,latin:nec（不）,nec + legō,,NCCU_A_115_Q08,
+overdose,root,,缺漏,ancient greek:διδωμι（給）,dose < δόσις；antidote 已有這個字根,,NCCU_A_114_Q10,
+precarity,root,,缺漏,latin:prex（祈求）,來源寫的是 prex,,NCCU_C_111_Q13,
+presumptuously,root,,缺漏,latin:emo（拿）,同 presumably；目前只有整個字 praesumptuosus,,NCCU_C_111_Q15,
+proliferation,root,,缺漏,latin:fero（帶來）,prōlēs + ferō,,NCCU_A_112_Q06,
+protrude,root,,缺漏,latin:trudo（推）,,,NCCU_A_112_Q09,
+protruding,root,,缺漏,latin:trudo（推）,同 protrude,,NCCU_B_114_Q11,
+ratified,root,,缺漏,latin:ratus（確定的）,來源寫的是 ratus,,NCCU_B_114_Q05,
+ratified,root,,缺漏,latin:facio（做）,ratus + faciō,,NCCU_B_114_Q05,
+reconciled,root,,缺漏,latin:calo（召集）,reconciliation 已有，兩字應一致,,NCCU_B_113_Q01 NCCU_A_113_Q13 NCCU_A_115_Q13,
+replenish,root,,缺漏,latin:pleo（填滿）,plēnus 屬於 pleō 一族，目前只有古法文 plenir,,NTU_115_Q15,
+reverting,root,,缺漏,latin:verto（轉）,同 reversible 一族,,NTU_114_Q04,
+substantiate,root,,缺漏,latin:sto（站立）,substantia = sub + stō；substantially 已有這個字根,,NTU_114_Q05 NTU_115_Q13,
+telegraphic,root,,缺漏,ancient greek:γραφω（寫）,graphic 已有，目前只有法文 télégraphe,,NCCU_B_115_Q10,
+torment,root,,缺漏,latin:torqueo（扭轉）,來源寫的是 torquēre,,NCCU_B_114_Q11,
+unblemished,root,,缺漏,old french:blemir（弄髒）,blemished 已有這個字根,,NTU_112_Q12,
+uniformity,root,,缺漏,latin:unus（一）,unanimous 已有,,NCCU_B_111_Q07,
+unilateral,root,,缺漏,latin:unus（一）,unanimous 已有,,NCCU_A_114_Q14,
+universal,root,,缺漏,latin:unus（一）,unanimous 已有,,NCCU_B_112_Q09,
+unrivaled,root,,缺漏,latin:rivus（溪流；rīvālis 共用溪水的人）,同 derive 一族,,NTU_112_Q12,
+alignment,prefix,,缺漏,ad-,古法文 a- + ligne,,NCCU_B_111_Q06,
+amenities,suffix,,缺漏,-ity,,,NTU_114_Q10,
+anonymous,prefix,,缺漏,an-（無）,ἀν- + ὄνυμα；目前系統沒有希臘文否定字首 a-/an-,,NCCU_A_114_Q01 NCCU_A_115_Q09,
+antipathy,prefix,,缺漏,anti-,ἀντί + πάθος,,NTU_112_Q10,
+authenticated,prefix,,缺漏,auto-（自己）,αὐτός + *ἕντης,,NCCU_A_115_Q07,
+autocrat,prefix,,缺漏,auto-（自己）,αὐτός + κράτος,,NCCU_B_111_Q04,
+celebrated,suffix,,缺漏,-ate,celebrate + -ed,,NCCU_B_113_Q01,
+commercialized,suffix,,缺漏,-al,commerce + -ial + -ize,,NTU_113_Q10,
+contaminated,suffix,,缺漏,-ate,contaminate + -ed,,NCCU_A_112_Q03,
+cynical,suffix,,缺漏,-ic/-ical,網站只標了 -al,,NCCU_B_113_Q15,
+deep-rooted,compound,,缺漏,複合字 deep + root + -ed,目前完全沒有拆解,,NCCU_A_115_Q10,
+dejectedly,prefix,,缺漏,de-,dē + iaciō,,NCCU_A_112_Q13,
+deliberately,suffix,,缺漏,-ate,deliberate 已有 -ate,,NTU_115_Q19,
+detached,prefix,,缺漏,de-,de- + attach 的反義,,NTU_114_Q09,
+determinative,prefix,,缺漏,de-,dē + terminus,,NCCU_A_115_Q07,
+deviation,prefix,,缺漏,de-,dē + via,,NTU_111_Q01,
+dictated,suffix,,缺漏,-ate,dictate + -ed,,NCCU_B_112_Q02,
+disgraceful,prefix,,缺漏,dis-,dis- + grace,,NCCU_A_114_Q08,
+disguise,prefix,,缺漏,dis-,來源寫的是 des- + guise,,NCCU_A_111_Q10,
+dismantled,prefix,,缺漏,dis-,來源寫的是 des- + mantel,,NTU_114_Q09,
+disparagement,prefix,,缺漏,dis-,來源寫的是 des- + parage,,NTU_114_Q11,
+disparity,prefix,,缺漏,dis-,dis- + pār,,NCCU_A_111_Q15,
+displace,prefix,,缺漏,dis-,dis- + place,,NCCU_A_114_Q12,
+dominated,suffix,,缺漏,-ate,dominate + -ed,,NCCU_A_114_Q07,
+economical,suffix,,缺漏,-ic/-ical,網站只標了 -al,,NCCU_B_115_Q08,
+efface,prefix,,缺漏,ex-,ex- + faciēs,,NCCU_B_114_Q01,
+embeddedness,prefix,,缺漏,en-,來源寫的是 em- + bed,,NCCU_C_111_Q12,
+embeddedness,suffix,,缺漏,-ed,,,NCCU_C_111_Q12,
+enhanced,prefix,,缺漏,en-,來源寫的是 in- + altus,,NCCU_A_111_Q02,
+entity,suffix,,缺漏,-ity,,,NTU_113_Q08,
+equity,suffix,,缺漏,-ity,,,NCCU_A_113_Q06,
+escalate,suffix,,缺漏,-ate,,,NCCU_B_114_Q15 NTU_113_Q03,
+evaporate,prefix,,缺漏,ex-,ē- + vapor,,NCCU_A_113_Q12,
+evaporated,suffix,,缺漏,-ate,evaporate + -ed,,NCCU_A_115_Q13,
+evaporated,prefix,,缺漏,ex-,同 evaporate,,NCCU_A_115_Q13,
+exhilarating,suffix,,缺漏,-ate,exhilarate + -ing,,NTU_114_Q03,
+exhilarating,prefix,,缺漏,ex-,ex- + hilarāre,,NTU_114_Q03,
+experimental,suffix,,缺漏,-ment,experiment + -al,,NTU_115_Q10,
+exploited,prefix,,缺漏,ex-,ex- + plicō（explicitum）,,NCCU_B_113_Q11,
+faculty,suffix,,缺漏,-ity,facul + -tās,,NCCU_B_113_Q12,
+fascinating,suffix,,缺漏,-ate,fascinate + -ing,,NTU_111_Q05,
+fluent,suffix,,缺漏,-ent/-ant,affluent 已有,,NCCU_C_111_Q02,
+frugality,suffix,,缺漏,-al,frugal + -ity,,NCCU_A_111_Q13,
+hallucinating,suffix,,缺漏,-ate,hallucinate + -ing,,NTU_111_Q05,
+identification,suffix,,缺漏,-ion/-ation,,,NCCU_C_111_Q14,
+illuminated,suffix,,缺漏,-ate,illuminate + -ed,,NCCU_B_113_Q09,
+immediately,suffix,,缺漏,-ate,immediate + -ly,,NCCU_A_113_Q10,
+immortally,suffix,,缺漏,-al,immortal + -ly,,NCCU_A_113_Q10,
+incessant,prefix,,缺漏,in-,in-（不）+ cessāre,,NCCU_B_111_Q11,
+incessant,suffix,,缺漏,-ent/-ant,,,NCCU_B_111_Q11,
+incongruous,prefix,,缺漏,com-,in- + con- + gruere,,NTU_115_Q03,
+infrastructure,prefix,,缺漏,infra-（在下）,系統沒有這個字首,,NCCU_B_114_Q07,
+insurmountable,prefix,,缺漏,super-,sur- < super,,NCCU_B_115_Q15,
+magnified,suffix,,缺漏,-ify,,,NCCU_B_113_Q09,
+magnified,suffix,,缺漏,-ed,,,NCCU_B_113_Q09,
+mischievous,prefix,,缺漏,mis-（壞；古法文 mes-）,來源寫的是 mes- + chever,,NCCU_B_113_Q15,
+mutate,suffix,,缺漏,-ate,,,NTU_112_Q15,
+mutually,suffix,,缺漏,-al,mutual + -ly,,NCCU_B_112_Q11,
+negligible,suffix,,缺漏,-able/-ible,,,NCCU_A_115_Q08,
+ornamental,suffix,,缺漏,-ment,ornament + -al,,NCCU_B_115_Q08,
+ornamentation,suffix,,缺漏,-ment,ornament + -ation,,NCCU_A_115_Q12,
+practical,suffix,,缺漏,-ic/-ical,網站只標了 -al,,NCCU_B_112_Q07,
+presumptuously,prefix,,缺漏,pre-,presumably 已有,,NCCU_C_111_Q15,
+presumptuously,prefix,,缺漏,sub-,presumably 已有,,NCCU_C_111_Q15,
+presumptuously,suffix,,缺漏,-ous,,,NCCU_C_111_Q15,
+proliferation,prefix,,缺漏,pro-,同 prolific,,NCCU_A_112_Q06,
+protrude,prefix,,缺漏,pro-,prō + trūdō,,NCCU_A_112_Q09,
+protruding,prefix,,缺漏,pro-,同 protrude,,NCCU_B_114_Q11,
+ratified,suffix,,缺漏,-ify,,,NCCU_B_114_Q05,
+ratified,suffix,,缺漏,-ed,,,NCCU_B_114_Q05,
+reconciled,prefix,,缺漏,com-,reconciliation 已有,,NCCU_B_113_Q01 NCCU_A_113_Q13 NCCU_A_115_Q13,
+revenge,prefix,,缺漏,re-,re- + vindicāre,,NCCU_A_113_Q02,
+reverting,prefix,,缺漏,re-,re- + vertō,,NTU_114_Q04,
+revolutionize,suffix,,缺漏,-ion/-ation,revolution + -ize,,NTU_111_Q10,
+sensualize,suffix,,缺漏,-al,sensual + -ize,,NCCU_A_111_Q08,
+seriousness,suffix,,缺漏,-ous,serious + -ness,,NCCU_B_111_Q07,
+specialized,suffix,,缺漏,-al,special + -ize,,NTU_113_Q10,
+stinginess,suffix,,缺漏,-y,stingy + -ness,,NCCU_A_111_Q13,
+surrender,prefix,,缺漏,super-,來源寫的是 sur- + rendre,,NCCU_A_113_Q13,
+telegraphic,prefix,,缺漏,tele-（遠）,系統沒有這個字首,,NCCU_B_115_Q10,
+temporarily,suffix,,缺漏,-ary/-ory,temporary + -ly,,NCCU_B_112_Q08,
+tenant,suffix,,缺漏,-ent/-ant,,,NCCU_B_113_Q13,
+unblemished,suffix,,缺漏,-ed,,,NTU_112_Q12,
+unrivaled,suffix,,缺漏,-ed,,,NTU_112_Q12,
+unusually,suffix,,缺漏,-al,usual + -ly,,NTU_115_Q20,
+vignette,suffix,,缺漏,-let/-et,vigne + -ette,,NCCU_C_111_Q01,
+administrative,root,latin:ministrare,詞形,只留 latin:ministro,同一個動詞的兩種形式,etymology-db (English:administer),NCCU_A_114_Q08,
+adversary,root,latin:adversus,詞形,只留 latin:verto,重複,etymology-db (Latin:adversārius),NCCU_B_111_Q04,
+ambiguity,root,latin:ambiguus,詞形,只留 latin:ago,ambiguous 只有 ago，兩字應一致,etymology-db (Latin:ambiguitas),NTU_113_Q06,
+antagonist,root,ancient greek:ανταγωνιζομαι,詞形,只留 ancient greek:αγωνιστης（αγων 競賽）,anti- 已經拆出，重複,etymology-db (Ancient Greek:ἀνταγωνιστής),NCCU_B_111_Q04,
+antithetical,root,ancient greek:αντιτιθημι,詞形,ancient greek:τιθημι（放）,anti- 已經拆出,etymology-db (Ancient Greek:ἀντίθεσις),NTU_114_Q12,
+coalition,root,latin:coalitus,詞形,只留 latin:alesco,重複,etymology-db (Medieval Latin:coalitiō),NCCU_A_114_Q11 NCCU_A_115_Q12,
+compatible,root,latin:pati,詞形,latin:patior,同一個動詞，目前沒有和 dispassionate 歸在一起,etymology-db (English:compatible),NTU_114_Q12,
+connected,root,latin:nectere,詞形,latin:necto,同一個動詞，目前沒有和 annex 歸在一起,etymology-db (English:connect),NCCU_B_112_Q09,
+decorative,root,latin:decoratus,詞形,只留 latin:decus,重複,etymology-db (English:decorative),NCCU_B_115_Q04,
+deplorable,root,latin:plorare,詞形,只留 latin:ploro,同一個動詞的兩種形式,etymology-db (English:deplore),NCCU_A_114_Q15,
+deviation,root,latin:devio,詞形,latin:via,見「缺漏」,etymology-db (Medieval Latin:deviatio),NTU_111_Q01,
+devotion,root,latin:devotum,詞形,只留 latin:voveo,重複,etymology-db (English:devotion),NCCU_C_111_Q10 NTU_111_Q04,
+digression,root,latin:digressus,詞形,只留 latin:gradior,重複,etymology-db (English:digression),NCCU_A_115_Q03,
+disillusion,root,latin:ludere,詞形,latin:ludo,同一個動詞，目前沒有和 delude 歸在一起,etymology-db (English:illusion),NTU_111_Q07,
+distinguished,root,latin:stinguere,詞形,只留 latin:stinguo,同一個動詞的兩種形式,etymology-db (English:distinguish),NTU_111_Q05,
+eloquent,root,latin:loqui,詞形,只留 latin:loquor,同一個動詞的兩種形式,etymology-db (English:eloquent),NTU_115_Q06,
+entity,root,latin:esse,詞形,latin:sum（是、存在）,esse 是 sum 的不定詞,etymology-db (ancestor Latin:esse),NTU_113_Q08,
+evaporate,root,latin:evaporo,詞形,latin:vapor,見「缺漏」,etymology-db (ancestor Latin:ēvapōrō),NCCU_A_113_Q12,
+evaporated,root,latin:evaporo,詞形,latin:vapor,見「缺漏」,etymology-db (ancestor Latin:ēvapōrō),NCCU_A_115_Q13,
+extraneous,root,latin:extraneus,詞形,無（extra- 已拆出）,重複,etymology-db (ancestor Latin:extrāneus),NCCU_B_111_Q11,
+feasibility,root,old french:faire,詞形,latin:facio,faire < facere，目前沒有歸進 -fac- 一族,etymology-db (English:feasible),NCCU_B_111_Q07,
+feasible,root,old french:faire,詞形,latin:facio,同 feasibility,etymology-db (English:feasible),NCCU_A_111_Q06,
+immaculate,root,latin:maculatus,詞形,latin:macula（斑點）,,etymology-db (English:immaculate),NCCU_C_111_Q05 NCCU_A_112_Q09,
+immediately,root,latin:mediatus,詞形,latin:medius（中間）,mediocre 已用 medius,etymology-db (English:immediate),NCCU_A_113_Q10,
+impoverish,root,old french:povre,詞形,latin:pauper（窮）,,etymology-db (English:impoverish),NCCU_C_111_Q09,
+improvise,root,latin:provisus,詞形,latin:video（看）+ 字首 pro-,同 revise 一族,etymology-db (Latin:improvisus),NCCU_C_111_Q09,
+impulsive,root,latin:impulsus,詞形,只留 latin:pello,重複,etymology-db (Latin:impulsivus),NTU_115_Q05 NTU_115_Q08,
+incendiary,root,latin:incendium,詞形,只留 latin:candeo,重複,etymology-db (Latin:incendiārius),NCCU_A_115_Q06,
+inevitable,root,latin:evitabilis,詞形,只留 latin:vito,重複,etymology-db (English:inevitable),NCCU_B_114_Q15 NCCU_B_115_Q05,
+infringement,root,latin:frangere,詞形,只留 latin:frango,同一個動詞的兩種形式,etymology-db (English:infringe),NCCU_A_112_Q04,
+intermittent,root,latin:mittens,詞形,只留 latin:mitto,重複,etymology-db (English:intermittent),NCCU_B_111_Q02 NTU_115_Q07,
+invasive,root,latin:invasus,詞形,只留 latin:vado,重複,etymology-db (English:invasive),NCCU_B_111_Q10,
+negative,root,latin:aiere,詞形,latin:aio（說）,aiere 不是拉丁文的詞條形式,etymology-db (English:negate),NCCU_A_111_Q01,
+presumptuously,root,latin:praesumptuosus,詞形,latin:emo,見「缺漏」,etymology-db (ancestor Latin:praesumptuosus),NCCU_C_111_Q15,
+quintessential,root,latin:quinta essentia,詞形,latin:quintus（第五）+ latin:sum,整個片語被當成一個字根,etymology-db (ancestor Medieval Latin:quinta essentia),NCCU_B_114_Q12,
+renowned,root,old french:noun,詞形,latin:nomen（名字）,,etymology-db (English:renown),NCCU_B_114_Q09,
+replenish,root,old french:plenir,詞形,latin:pleo,見「缺漏」,etymology-db (English:replenish),NTU_115_Q15,
+resign,root,latin:signare,詞形,只留 latin:signum,重複,etymology-db (English:resign),NCCU_A_113_Q08 NCCU_A_115_Q15,
+revise,root,latin:visere,詞形,只留 latin:video,重複,etymology-db (English:revise),NCCU_B_112_Q14,
+revised,root,latin:visere,詞形,只留 latin:video,重複,etymology-db (English:revise),NCCU_A_114_Q07,
+substantiate,root,latin:substantiare,詞形,latin:sto,見「缺漏」,etymology-db (ancestor Latin:substantiare),NTU_114_Q05 NTU_115_Q13,
+telegraphic,root,french:telegraphe,詞形,ancient greek:γραφω,見「缺漏」,etymology-db (ancestor French:télégraphe),NCCU_B_115_Q10,
+voracious,root,latin:vorax,詞形,latin:voro（吞）,目前沒有和 devour 歸在一起,etymology-db (Latin:voracitas),NCCU_C_111_Q01,
