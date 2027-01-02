@@ -10,7 +10,7 @@
       "needs_human_review": false,
       "answer_text": "squander",
       "answer_lemma": "squander",
-      "matched_sense_id": 3277,
+      "matched_sense_id": 3505,
       "matched_synset_id": 37089,
       "fallback_usage_note": null,
       "question_usage": {
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "compulsory",
       "answer_lemma": "compulsory",
-      "matched_sense_id": 610,
+      "matched_sense_id": 673,
       "matched_synset_id": 16691,
       "fallback_usage_note": null,
       "question_usage": {
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "monotonous",
       "answer_lemma": "monotonous",
-      "matched_sense_id": 2256,
+      "matched_sense_id": 2399,
       "matched_synset_id": 16102,
       "fallback_usage_note": null,
       "question_usage": {
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "flocked",
       "answer_lemma": "flock",
-      "matched_sense_id": 1581,
+      "matched_sense_id": 1685,
       "matched_synset_id": 33483,
       "fallback_usage_note": null,
       "question_usage": {
@@ -198,7 +198,7 @@
       "needs_human_review": false,
       "answer_text": "permeated",
       "answer_lemma": "permeate",
-      "matched_sense_id": 2484,
+      "matched_sense_id": 2647,
       "matched_synset_id": 22572,
       "fallback_usage_note": null,
       "question_usage": {
@@ -225,7 +225,7 @@
         {
           "label": "C",
           "text": "ratified",
-          "lemma": "ratified",
+          "lemma": "ratify",
           "is_correct": false,
           "brief_note": "Approved officially; used of treaties."
         },
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "hazardous",
       "answer_lemma": "hazardous",
-      "matched_sense_id": 1743,
+      "matched_sense_id": 1868,
       "matched_synset_id": 34031,
       "fallback_usage_note": null,
       "question_usage": {
@@ -292,7 +292,7 @@
       "needs_human_review": false,
       "answer_text": "habitat",
       "answer_lemma": "habitat",
-      "matched_sense_id": 1725,
+      "matched_sense_id": 1850,
       "matched_synset_id": 78375,
       "fallback_usage_note": null,
       "question_usage": {
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "diversity",
       "answer_lemma": "diversity",
-      "matched_sense_id": 1205,
+      "matched_sense_id": 1295,
       "matched_synset_id": 58695,
       "fallback_usage_note": null,
       "question_usage": {
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "renowned",
       "answer_lemma": "renowned",
-      "matched_sense_id": 2822,
+      "matched_sense_id": 3022,
       "matched_synset_id": 24634,
       "fallback_usage_note": null,
       "question_usage": {
@@ -433,7 +433,7 @@
       "needs_human_review": false,
       "answer_text": "trigger",
       "answer_lemma": "trigger",
-      "matched_sense_id": 3658,
+      "matched_sense_id": 3896,
       "matched_synset_id": 28312,
       "fallback_usage_note": null,
       "question_usage": {
@@ -477,12 +477,12 @@
       "question_id": "NCCU_B_114_Q11",
       "predicted_answer": "C",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "strengthening",
-      "answer_lemma": "strengthening",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb strengthen, to make stronger. The candidates give only noun senses and the verb form; the nearest is sense 3374 (the act of increasing the strength of something).",
+      "answer_lemma": "strengthen",
+      "matched_sense_id": 3599,
+      "matched_synset_id": 4747,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "focused primarily on strengthening incentives",
@@ -493,21 +493,21 @@
         {
           "label": "A",
           "text": "flagging",
-          "lemma": "flagging",
+          "lemma": "flag",
           "is_correct": false,
           "brief_note": "Becoming weaker; the opposite of the aim."
         },
         {
           "label": "B",
           "text": "protruding",
-          "lemma": "protruding",
+          "lemma": "protrude",
           "is_correct": false,
           "brief_note": "Sticking out; does not fit incentives."
         },
         {
           "label": "C",
           "text": "strengthening",
-          "lemma": "strengthening",
+          "lemma": "strengthen",
           "is_correct": true,
           "brief_note": "Making stronger; stronger incentives lead to improvement."
         },
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "quintessential",
       "answer_lemma": "quintessential",
-      "matched_sense_id": 2698,
+      "matched_sense_id": 2864,
       "matched_synset_id": 47569,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "bypass",
       "answer_lemma": "bypass",
-      "matched_sense_id": 352,
+      "matched_sense_id": 405,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "accidentally",
       "answer_lemma": "accidentally",
-      "matched_sense_id": 53,
+      "matched_sense_id": 62,
       "matched_synset_id": 1195,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "inevitable",
       "answer_lemma": "inevitable",
-      "matched_sense_id": 1939,
+      "matched_sense_id": 2065,
       "matched_synset_id": 7559,
       "fallback_usage_note": null,
       "question_usage": {

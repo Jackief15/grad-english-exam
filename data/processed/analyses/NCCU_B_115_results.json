@@ -10,7 +10,7 @@
       "needs_human_review": false,
       "answer_text": "supplement",
       "answer_lemma": "supplement",
-      "matched_sense_id": 3491,
+      "matched_sense_id": 3720,
       "matched_synset_id": 38127,
       "fallback_usage_note": null,
       "question_usage": {
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "subtle",
       "answer_lemma": "subtle",
-      "matched_sense_id": 3468,
+      "matched_sense_id": 3697,
       "matched_synset_id": 29325,
       "fallback_usage_note": null,
       "question_usage": {
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "implicit",
       "answer_lemma": "implicit",
-      "matched_sense_id": 1842,
+      "matched_sense_id": 1970,
       "matched_synset_id": 18107,
       "fallback_usage_note": null,
       "question_usage": {
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "coherent",
       "answer_lemma": "coherent",
-      "matched_sense_id": 520,
+      "matched_sense_id": 574,
       "matched_synset_id": 10380,
       "fallback_usage_note": null,
       "question_usage": {
@@ -198,7 +198,7 @@
       "needs_human_review": false,
       "answer_text": "premature",
       "answer_lemma": "premature",
-      "matched_sense_id": 2564,
+      "matched_sense_id": 2734,
       "matched_synset_id": 16209,
       "fallback_usage_note": null,
       "question_usage": {
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "ambiguous",
       "answer_lemma": "ambiguous",
-      "matched_sense_id": 130,
+      "matched_sense_id": 141,
       "matched_synset_id": 17407,
       "fallback_usage_note": null,
       "question_usage": {
@@ -289,12 +289,12 @@
       "question_id": "NCCU_B_115_Q07",
       "predicted_answer": "C",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "neglected",
-      "answer_lemma": "neglected",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb neglect, to fail to pay attention to. The candidates give only adjective senses and the verb form; the nearest is sense 2304 (disregarded).",
+      "answer_lemma": "neglect",
+      "matched_sense_id": 2454,
+      "matched_synset_id": 13198,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "traditional frameworks have largely neglected",
@@ -305,7 +305,7 @@
         {
           "label": "A",
           "text": "resolved",
-          "lemma": "resolved",
+          "lemma": "resolve",
           "is_correct": false,
           "brief_note": "Solved; then no new theory would be needed."
         },
@@ -319,7 +319,7 @@
         {
           "label": "C",
           "text": "neglected",
-          "lemma": "neglected",
+          "lemma": "neglect",
           "is_correct": true,
           "brief_note": "Not given attention to; explains why a new theory is needed."
         },
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "imprecise",
       "answer_lemma": "imprecise",
-      "matched_sense_id": 1850,
+      "matched_sense_id": 1978,
       "matched_synset_id": 30988,
       "fallback_usage_note": null,
       "question_usage": {
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "complex",
       "answer_lemma": "complex",
-      "matched_sense_id": 570,
+      "matched_sense_id": 636,
       "matched_synset_id": 35827,
       "fallback_usage_note": null,
       "question_usage": {
@@ -433,7 +433,7 @@
       "needs_human_review": false,
       "answer_text": "tentative",
       "answer_lemma": "tentative",
-      "matched_sense_id": 3564,
+      "matched_sense_id": 3802,
       "matched_synset_id": 12232,
       "fallback_usage_note": null,
       "question_usage": {
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "prospective",
       "answer_lemma": "prospective",
-      "matched_sense_id": 2661,
+      "matched_sense_id": 2826,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "edible",
       "answer_lemma": "edible",
-      "matched_sense_id": 1271,
+      "matched_sense_id": 1363,
       "matched_synset_id": 16409,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "environmental",
       "answer_lemma": "environmental",
-      "matched_sense_id": 1359,
+      "matched_sense_id": 1452,
       "matched_synset_id": 46894,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "artificial",
       "answer_lemma": "artificial",
-      "matched_sense_id": 210,
+      "matched_sense_id": 221,
       "matched_synset_id": 27324,
       "fallback_usage_note": null,
       "question_usage": {

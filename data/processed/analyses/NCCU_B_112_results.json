@@ -10,7 +10,7 @@
       "needs_human_review": false,
       "answer_text": "lambasting",
       "answer_lemma": "lambast",
-      "matched_sense_id": 2048,
+      "matched_sense_id": 2174,
       "matched_synset_id": 16315,
       "fallback_usage_note": null,
       "question_usage": {
@@ -44,7 +44,7 @@
         {
           "label": "D",
           "text": "relishing",
-          "lemma": "relishing",
+          "lemma": "relish",
           "is_correct": false,
           "brief_note": "Enjoying; does not fit ferociously."
         }
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "abdicated",
       "answer_lemma": "abdicate",
-      "matched_sense_id": 4,
+      "matched_sense_id": 13,
       "matched_synset_id": 38680,
       "fallback_usage_note": null,
       "question_usage": {
@@ -77,23 +77,23 @@
         {
           "label": "B",
           "text": "dictated",
-          "lemma": "dictated",
+          "lemma": "dictate",
           "is_correct": false,
           "brief_note": "Gave orders; does not explain Dryden's loss."
         },
         {
           "label": "C",
           "text": "abandoned",
-          "lemma": "abandoned",
+          "lemma": "abandon",
           "is_correct": false,
           "brief_note": "Left; needs an object."
         },
         {
           "label": "D",
           "text": "addicted",
-          "lemma": "addicted",
+          "lemma": "addict",
           "is_correct": false,
-          "brief_note": "Dependent on a drug; not a verb used this way."
+          "brief_note": "Made dependent on a drug or habit; needs an object and does not fit a king losing power."
         }
       ]
     },
@@ -106,7 +106,7 @@
       "answer_lemma": "stable",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Here stable means a group of people who work for one person or organization. No candidate says this; the nearest is sense 3299 (building for horses).",
+      "fallback_usage_note": "Here stable means a group of people who work for one person or organization. No candidate says this; the nearest is \"building for horses\".",
       "question_usage": {
         "pos_in_context": "n[C]",
         "collocation_in_stem": "stable of public poets",
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "cavorting",
       "answer_lemma": "cavort",
-      "matched_sense_id": 472,
+      "matched_sense_id": 525,
       "matched_synset_id": 31537,
       "fallback_usage_note": null,
       "question_usage": {
@@ -171,7 +171,7 @@
         {
           "label": "B",
           "text": "leaping",
-          "lemma": "leaping",
+          "lemma": "leap",
           "is_correct": false,
           "brief_note": "Jumping; leap with someone does not express this."
         },
@@ -195,12 +195,12 @@
       "question_id": "NCCU_B_112_Q05",
       "predicted_answer": "B",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "blunted",
-      "answer_lemma": "blunted",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb blunt, to make less sharp or strong. The only candidate is the adjective, sense 289 (made dull or blunt).",
+      "answer_lemma": "blunt",
+      "matched_sense_id": 337,
+      "matched_synset_id": 4087,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "had not been blunted",
@@ -211,21 +211,21 @@
         {
           "label": "A",
           "text": "blown",
-          "lemma": "blown",
+          "lemma": "blow",
           "is_correct": false,
           "brief_note": "Moved by air; does not fit wit."
         },
         {
           "label": "B",
           "text": "blunted",
-          "lemma": "blunted",
+          "lemma": "blunt",
           "is_correct": true,
           "brief_note": "Made less sharp; wit is thought of as sharp."
         },
         {
           "label": "C",
           "text": "retarded",
-          "lemma": "retarded",
+          "lemma": "retard",
           "is_correct": false,
           "brief_note": "Slowed in development; not used of wit."
         },
@@ -247,7 +247,7 @@
       "answer_lemma": "shrug off",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "A phrasal verb meaning to treat as unimportant. The nearest single-word sense is 3166 (raise one's shoulders).",
+      "fallback_usage_note": "A phrasal verb meaning to treat as unimportant. The nearest single-word sense is \"raise one's shoulders\".",
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "shrugged off the judgment",
@@ -279,7 +279,7 @@
         {
           "label": "D",
           "text": "shouldered",
-          "lemma": "shouldered",
+          "lemma": "shoulder",
           "is_correct": false,
           "brief_note": "Carried or accepted; shoulder off is not used."
         }
@@ -292,7 +292,7 @@
       "needs_human_review": false,
       "answer_text": "optimistic",
       "answer_lemma": "optimistic",
-      "matched_sense_id": 2362,
+      "matched_sense_id": 2516,
       "matched_synset_id": 30709,
       "fallback_usage_note": null,
       "question_usage": {
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "continuously",
       "answer_lemma": "continuously",
-      "matched_sense_id": 726,
+      "matched_sense_id": 796,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "domestic",
       "answer_lemma": "domestic",
-      "matched_sense_id": 1212,
+      "matched_sense_id": 1302,
       "matched_synset_id": 19568,
       "fallback_usage_note": null,
       "question_usage": {
@@ -430,12 +430,12 @@
       "question_id": "NCCU_B_112_Q10",
       "predicted_answer": "A",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "boasting",
-      "answer_lemma": "boasting",
-      "matched_sense_id": null,
+      "answer_lemma": "boast",
+      "matched_sense_id": 358,
       "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb boast, to talk too proudly. The candidates give only the noun and the verb form; the nearest is sense 305 (speaking of yourself in superlatives).",
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vi",
         "collocation_in_stem": "boasting to all his friends",
@@ -446,7 +446,7 @@
         {
           "label": "A",
           "text": "boasting",
-          "lemma": "boasting",
+          "lemma": "boast",
           "is_correct": true,
           "brief_note": "Talking too proudly; boast to someone about something."
         },
@@ -460,7 +460,7 @@
         {
           "label": "C",
           "text": "gossiping",
-          "lemma": "gossiping",
+          "lemma": "gossip",
           "is_correct": false,
           "brief_note": "Talking about other people's lives; he talks about his own motorcycle."
         },
@@ -480,7 +480,7 @@
       "needs_human_review": false,
       "answer_text": "considerably",
       "answer_lemma": "considerably",
-      "matched_sense_id": 695,
+      "matched_sense_id": 759,
       "matched_synset_id": 215,
       "fallback_usage_note": null,
       "question_usage": {
@@ -524,12 +524,12 @@
       "question_id": "NCCU_B_112_Q12",
       "predicted_answer": "C",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "murmuring",
-      "answer_lemma": "murmuring",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb murmur, to say something quietly. The candidates give nouns, an adjective and the verb form; the nearest is sense 2274 (a low continuous indistinct sound).",
+      "answer_lemma": "murmur",
+      "matched_sense_id": 2417,
+      "matched_synset_id": 19637,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "murmuring their opinions",
@@ -554,14 +554,14 @@
         {
           "label": "C",
           "text": "murmuring",
-          "lemma": "murmuring",
+          "lemma": "murmur",
           "is_correct": true,
           "brief_note": "Saying in a low voice; the opposite of speaking up."
         },
         {
           "label": "D",
           "text": "whistling",
-          "lemma": "whistling",
+          "lemma": "whistle",
           "is_correct": false,
           "brief_note": "Making a high sound with the lips; does not take opinions."
         }
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "stingy",
       "answer_lemma": "stingy",
-      "matched_sense_id": 3363,
+      "matched_sense_id": 3591,
       "matched_synset_id": 20775,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "interpret",
       "answer_lemma": "interpret",
-      "matched_sense_id": 2006,
+      "matched_sense_id": 2132,
       "matched_synset_id": 13306,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "capacity",
       "answer_lemma": "capacity",
-      "matched_sense_id": 419,
+      "matched_sense_id": 472,
       "matched_synset_id": 96118,
       "fallback_usage_note": null,
       "question_usage": {

@@ -21,8 +21,15 @@ STRICT GROUNDING RULES:
   (a) the question tests a multi-word idiom/phrasal expression not represented in single-word senses (e.g., "just about", "stepping stone"), OR
   (b) the correct option is missing from `candidate_senses`, OR
   (c) no candidate expresses the tested meaning, e.g. "pivot to" (change strategy) when only "turn on a pivot" is listed, or the verb "leverage" (use to advantage) when only financial senses are listed. Never force a literal or wrong-part-of-speech sense.
-  In all three cases, set `needs_human_review = true`, and in `fallback_usage_note` give the meaning and the nearest `sense_id`.
+  In all three cases, set `needs_human_review = true`, and in `fallback_usage_note` give the meaning and quote the nearest candidate's definition. Never write a `sense_id` in the note: ids change at every rebuild.
 - `answer_lemma` = the option's `lemma` from the payload, exactly. Only for a fixed expression (a) use the whole expression ("just about", "stepping stone").
+
+VERB QUESTIONS:
+- When the blank is the verb of its clause in any form (past tense, perfect, progressive, passive, gerund, participle phrase), "the" + -ing + "of" ("the breeding of vectors") or "become" + participle ("becoming commercialized"), and the options are verbs, the question tests four verbs; the inflection is only grammar. Treat it as a verb question: `pos_in_context` is `vt` or `vi`, never an adjective label, and the sense must be a verb sense.
+- `lemma` and `answer_lemma` are then base verbs for ALL options ("contaminate", not "contaminated"), while `text`, `answer_text` and `collocation_in_stem` keep the printed forms.
+- Write each `brief_note` about the base verb: "contaminate: make impure; ...".
+- If a payload `lemma` is still inflected (it differs from `verb_base`), do not settle for an adjective sense. If you can run commands, stop and record the question first (SKILL.md, Step 0). If you cannot, still label it `vt`/`vi`; the checker reports it so it can be recorded and aligned again.
+- Not verb questions: nouns other than -ing forms ("the stakes are high"), fixed expressions ("a stepping stone"), and adjectives with a meaning of their own ("a distinguished professor").
 
 ANSWER RULES:
 - Your answers are derived, not official. Never state or imply that they come from an answer key.
@@ -47,10 +54,10 @@ ANSWER RULES:
 Analyze the following exam question batch. Each item contains:
 - `question_id`, `exam_id`, `section_type`, `stem` (and `passage_excerpt` if cloze)
 - `official_answer` (null if unavailable)
-- `options`: list of `{label, text, lemma, candidate_senses: [{sense_id, synset_id, pos, grammar_tags, sensenum, tagcount, definition, source}]}`
+- `options`: list of `{label, text, lemma, verb_base, candidate_senses: [{sense_id, synset_id, pos, grammar_tags, sensenum, tagcount, definition, source}]}`
 
 Decision checklist per question:
-1. Determine the required part of speech and grammatical slot at the blank (e.g., singular/plural `n[C]` vs `n[U]`, `vt` vs `vi`, `attributive` vs `predicate` adjective).
+1. Determine the required part of speech and grammatical slot at the blank (e.g., singular/plural `n[C]` vs `n[U]`, `vt` vs `vi`, `attributive` vs `predicate` adjective). If `verb_base` is filled for the options, decide whether this is a verb question.
 2. Choose the single best option (`predicted_answer`).
 3. Among that option's `candidate_senses`, select the exact `matched_sense_id` matching the sentence meaning.
 4. Extract the exact `collocation_in_stem`: 2-5 consecutive words of the completed sentence that include the answer, e.g., "The omicron variant", "Flight disruptions", "adhering to these precautions". Do not change the word forms.

@@ -9,7 +9,7 @@ Enriches every vocabulary lemma using our offline Track A databases:
   - Open English WordNet 2026 (SQLite, ranked by tagcount DESC, sensenum ASC)
   - Kaikki Standard English Wiktionary (SQLite: n[C]/n[U]/n[S]/n[P], vt/vi, adj pos, modern examples)
   - Kaikki Simple English Wiktionary (plain English glosses & examples)
-  - CEEC 108 Edition 6K Reference Vocabulary List (Level 1-6 badges)
+  - CEEC 108 Edition 6K Reference Vocabulary List (Level 1-6 badges; all Level 5-6 words are added)
 
 Outputs:
   - data/processed/vocab_master.sqlite
@@ -23,6 +23,7 @@ import re
 import sqlite3
 import sys
 import time
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -32,7 +33,7 @@ sys.path.insert(0, str(BASE_DIR / "src"))
 sys.path.insert(0, str(BASE_DIR / ".agents/skills/exam-vocab-analyzer/scripts"))
 
 import pipeline as pl
-from exam_bridge import lemmatize_option
+from exam_bridge import VERB_QUESTIONS, lemmatize_option, load_verb_questions
 
 EXAM_DB = BASE_DIR / "data/processed/past_exams/exam_questions.sqlite"
 CEEC_JSON = BASE_DIR / "data/raw/ceec_108_6k.json"
@@ -51,14 +52,19 @@ LEMMA_OVERRIDES = {
     "tiro": "tyro",
     "hurdles": "hurdle",
     "rafts": "raft",
+    "brillant": "brilliant",  # misprint in NCCU_A_115 Q10; the option keeps the printed spelling
 }
+
+
+# Every word of these reference-list levels joins the word list, whether or not an exam has used it.
+IMPORTED_LEVELS = (5, 6)
 
 
 def load_ceec_levels() -> dict[str, dict[str, Any]]:
     raw = json.loads(CEEC_JSON.read_text(encoding="utf-8"))
     out: dict[str, dict[str, Any]] = {}
     for entry in raw:
-        w = entry["Word"].strip().lower()
+        w = entry["Word"].strip().lower().replace("’", "'")
         lvl = int(entry["Level"])
         if w not in out or lvl < out[w]["level"]:
             out[w] = {"level": lvl, "pos": entry.get("PartsOfSpeech", [])}
@@ -107,11 +113,14 @@ def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) 
 
     qa_map: dict[str, dict[str, Any]] = {}
     if has_qa:
+        columns = {r[1] for r in exam_conn.execute("PRAGMA table_info(question_analyses)")}
+        stored_definition = "matched_definition" if "matched_definition" in columns else "NULL"
         for r in exam_conn.execute(
-            """
+            f"""
             SELECT question_id, model_name, predicted_answer, confidence, needs_human_review,
                    answer_text, answer_lemma, matched_sense_id, matched_synset_id,
-                   fallback_usage_note, pos_in_context, collocation_in_stem, context_cue, trap_type
+                   fallback_usage_note, pos_in_context, collocation_in_stem, context_cue, trap_type,
+                   {stored_definition}
             FROM question_analyses
             """
         ):
@@ -129,6 +138,7 @@ def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) 
                 "collocation_in_stem": r[11],
                 "context_cue": r[12],
                 "trap_type": r[13],
+                "stored_definition": r[14],
                 "option_notes": qoa_map.get(r[0], {}),
             }
 
@@ -144,6 +154,9 @@ def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) 
 
     questions: list[dict[str, Any]] = []
     word_occurrences: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    verb_questions = load_verb_questions()
+    if unknown := verb_questions.keys() - {r[0] for r in q_rows}:
+        print(f"WARNING: {VERB_QUESTIONS.name}: not vocabulary questions: {', '.join(sorted(unknown))}")
 
     for qid, exam_id, num, section, instruction, stem, official_answer in q_rows:
         opt_rows = exam_conn.execute(
@@ -158,7 +171,7 @@ def extract_exam_vocab(exam_conn: sqlite3.Connection, oewn_cur: sqlite3.Cursor) 
 
             if " " not in clean:
                 lem = lemmatize_option(clean, set(), oewn_cur)
-                lem = LEMMA_OVERRIDES.get(lem, lem)
+                lem = verb_questions.get(qid, {}).get(label) or LEMMA_OVERRIDES.get(lem, lem)
                 if lem:
                     linked_lemmas.append(lem)
                     word_occurrences[lem].append(
@@ -455,7 +468,7 @@ def save_unified_sqlite(
             )
 
     # Populate Track B analyses re-linked to this DB's senses(id) via (answer_lemma, matched_synset_id).
-    # Wiktionary senses have no synset_id, so those fall back to matched_sense_id, accepted only when
+    # Wiktionary senses have no synset_id, so those go by their text, then by matched_sense_id, accepted only when
     # the row still belongs to the same word and part of speech.
     for q in questions:
         qa = q.get("analysis")
@@ -476,6 +489,15 @@ def save_unified_sqlite(
         elif qa.get("matched_sense_id") is not None and qa.get("answer_lemma"):
             pos_initial = (qa.get("pos_in_context") or "")[:1]
             hit = cur.execute(
+                """
+                SELECT s.id, s.definition
+                FROM senses s JOIN words w ON w.id = s.word_id
+                WHERE w.word = ? AND s.synset_id IS NULL AND s.definition = ?
+                LIMIT 1
+                """,
+                (qa["answer_lemma"].lower(), qa.get("stored_definition")),
+            ).fetchone()
+            hit = hit or cur.execute(
                 """
                 SELECT s.id, s.definition
                 FROM senses s JOIN words w ON w.id = s.word_id
@@ -543,7 +565,7 @@ def build_dynamic_scope(exams: list[dict]) -> str:
     years = sorted({e["year_roc"] for e in exams if e.get("year_roc")})
     yr_str = f"{years[0]}–{years[-1]} 年" if len(years) >= 2 else (f"{years[0]} 年" if years else "")
     school_str = "、".join(schools) if len(schools) <= 3 else f"{len(schools)} 所大學研究所"
-    return f"收錄 {school_str}（{yr_str}）共 {len(exams)} 份研究所英文試卷 · 字彙大題"
+    return f"收錄 {school_str}（{yr_str}）共 {len(exams)} 份研究所英文試卷 · 字彙大題，以及高中英文參考詞彙表 L{IMPORTED_LEVELS[0]}–L{IMPORTED_LEVELS[-1]} 全部單字"
 
 
 def export_site_json(exams: list[dict], questions: list[dict], records: list[dict[str, Any]]) -> None:
@@ -712,6 +734,8 @@ def export_site_json(exams: list[dict], questions: list[dict], records: list[dic
             "question_count": len(questions),
             "analyzed_count": analyzed_count,
             "word_count": len(words_map),
+            "exam_word_count": sum(1 for x in words_map.values() if x["occurrences"]),
+            "imported_levels": list(IMPORTED_LEVELS),
             "root_count": len(morpheme_lists["root"]),
             "prefix_count": len(morpheme_lists["prefix"]),
             "suffix_count": len(morpheme_lists["suffix"]),
@@ -812,6 +836,12 @@ def apply_word_part_corrections(records: list[dict[str, Any]]) -> None:
                 m["compounds"].remove(wrong)
             else:
                 stale.append(f"compound {wrong}")
+        for kind, f in fields.items():  # parts the sources miss altogether
+            for key in fix.get(f"add_{kind}", []):
+                if any(p["key"] == key for p in m[f]):
+                    stale.append(f"a missing {kind} {key}: it is already there")
+                else:
+                    m[f].append(make_part(kind, key))
         if "add_suffix_first" in fix:
             m["suffixes"].insert(0, make_part("suffix", fix["add_suffix_first"]))
         for f, k in (("pie_roots", "drop_pie"), ("lineage", "drop_lineage")):
@@ -830,6 +860,55 @@ def apply_word_part_corrections(records: list[dict[str, Any]]) -> None:
             m["morphology_type"] = "simplex_root" if m["roots"] or m["pie_roots"] else "simplex"
 
 
+# Sentences that do not belong on a study site, or that are not grammatical ("willing ratify")
+UNSUITABLE_EXAMPLE = re.compile(
+    r"fuck|shit|gloryhol|bitch|breast|penis|clitor|erotic|masturbat|porn|\brap(?:e|ist)\b|(?:had|hot) sex|sexual stimul"
+    r"|whore|slut|hip-grinding|her grapefruits|brassiere back on|willing ratify",
+    re.I,
+)
+
+
+def borrow_examples(records: list[dict[str, Any]], oewn_cur: sqlite3.Cursor, kaikki_cur: sqlite3.Cursor) -> None:
+    """Give imported words without an example sentence one that the dictionaries print under another entry."""
+    missing = {r["word"]: r for r in records if not r["examples"] and r["ceec_level"] in IMPORTED_LEVELS}
+    if not missing:
+        return
+    forms = {w + end: w for w in missing for end in ("", "s")}
+    found: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+
+    def collect(sentence: str, source: str) -> None:
+        if UNSUITABLE_EXAMPLE.search(sentence) or re.search(r"\[|…|\.\.\.", sentence):  # the latter: cut quotations
+            return
+        plain = set(re.findall(r"[a-zé]+", sentence[:1].lower() + sentence[1:]))
+        for token in set(re.findall(r"[a-zé]+", sentence.lower())) & forms.keys():
+            # A capital inside the sentence mostly marks a name; keep those only as a last resort.
+            found[forms[token]][source if token in plain else "capitalized"].add(sentence)
+
+    for (sample,) in oewn_cur.execute("SELECT sample FROM samples"):
+        collect(sample, "oewn")
+    for (texts,) in kaikki_cur.execute("SELECT examples_json FROM kaikki_entries WHERE examples_json != '[]'"):
+        for text in json.loads(texts):
+            collect(text, "kaikki")
+    for w, r in missing.items():
+        oewn, kaikki, capitalized = (sorted(found[w][s]) for s in ("oewn", "kaikki", "capitalized"))
+        picked = pl.pick_best_examples(w, oewn, [], kaikki, limit=2) or pl.pick_best_examples(w, [], [], capitalized, limit=2)
+        r["examples"] = [ex for ex in picked if len(ex["sentence"].split()) >= 5]
+
+
+def unify_part_labels(records: list[dict[str, Any]]) -> None:
+    """Show each word part under one name: the reviewed one, else the spelling with the most length marks."""
+    reviewed = json.loads(CORRECTIONS_JSON.read_text(encoding="utf-8"))["parts"]
+    roots = [rt for r in records for rt in r["morphology"]["roots"]]
+    best: dict[str, dict[str, str]] = {}
+    for rt in roots:
+        marks = len(unicodedata.normalize("NFD", rt["canonical"])) - len(rt["canonical"])
+        if rt["key"] not in best or marks > best[rt["key"]]["marks"]:
+            best[rt["key"]] = {"marks": marks, **{f: rt[f] for f in ("canonical", "classical", "meaning")}}
+    for rt in roots:
+        label = reviewed.get("root", {}).get(rt["key"]) or best[rt["key"]]
+        rt.update({f: label[f] for f in ("canonical", "classical", "meaning")})
+
+
 def main() -> None:
     t0 = time.time()
     exam_conn = sqlite3.connect(EXAM_DB)
@@ -842,7 +921,7 @@ def main() -> None:
 
     ceec_levels = load_ceec_levels()
     exams, questions, word_occurrences = extract_exam_vocab(exam_conn, oewn_cur)
-    target_words = sorted(word_occurrences.keys())
+    target_words = sorted(word_occurrences.keys() | {w for w, v in ceec_levels.items() if v["level"] in IMPORTED_LEVELS})
 
     morphynet = pl.load_morphynet()
     simple_wikt = pl.load_simple_wiktionary(set(target_words))
@@ -857,6 +936,9 @@ def main() -> None:
         word_pos_set = {s["pos"] for s in oewn["senses"]} | set(kaikki["senses_by_pos"].keys())
         morph = pl.analyze_word_morphology(w, etym_cur, morphynet, oewn["derivations"], word_pos_set)
         senses = pl.pick_best_senses(oewn["senses"], sw["senses"], kaikki)
+        if w not in word_occurrences:
+            for entry in (oewn, sw, kaikki):
+                entry["examples"] = [x for x in entry["examples"] if not UNSUITABLE_EXAMPLE.search(x)]
         examples = pl.pick_best_examples(w, oewn["examples"], sw["examples"], kaikki["examples"], limit=2)
         raw_ipa = oewn["ipa"][0] if oewn["ipa"] else (kaikki["ipa"] or (sw["ipa"][0] if sw["ipa"] else ""))
         ipa = raw_ipa.strip().strip("/")
@@ -878,9 +960,11 @@ def main() -> None:
                     "antonyms": oewn["antonyms"],
                     "derivatives": oewn["derivations"],
                 },
-                "occurrences": word_occurrences[w],
+                "occurrences": word_occurrences.get(w, []),
             }
         )
+
+    borrow_examples(records, oewn_cur, kaikki_cur)
 
     exam_conn.close()
     oewn_conn.close()
@@ -888,6 +972,7 @@ def main() -> None:
     kaikki_conn.close()
 
     apply_word_part_corrections(records)
+    unify_part_labels(records)
     label_part_sources(records)
     save_unified_sqlite(exams, questions, records)
     export_site_json(exams, questions, records)

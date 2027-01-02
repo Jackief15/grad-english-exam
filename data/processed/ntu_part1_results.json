@@ -9,7 +9,7 @@
       "needs_human_review": false,
       "answer_text": "variant",
       "answer_lemma": "variant",
-      "matched_sense_id": 1280,
+      "matched_sense_id": 4003,
       "matched_synset_id": 76190,
       "fallback_usage_note": null,
       "question_usage": {
@@ -58,7 +58,7 @@
       "answer_lemma": "just about",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Idiom 'just about' (= almost). Nearest single-word sense: about, sense_id 7 ('slightly short of or not quite accomplished; all but').",
+      "fallback_usage_note": "Idiom 'just about' (= almost). Nearest single-word sense: about ('slightly short of or not quite accomplished; all but').",
       "question_usage": {
         "pos_in_context": "phrase/idiom",
         "collocation_in_stem": "Just about everyone",
@@ -103,7 +103,7 @@
       "needs_human_review": false,
       "answer_text": "coup",
       "answer_lemma": "coup",
-      "matched_sense_id": 265,
+      "matched_sense_id": 845,
       "matched_synset_id": 21266,
       "fallback_usage_note": null,
       "question_usage": {
@@ -150,7 +150,7 @@
       "needs_human_review": false,
       "answer_text": "disruptions",
       "answer_lemma": "disruption",
-      "matched_sense_id": 428,
+      "matched_sense_id": 1275,
       "matched_synset_id": 8490,
       "fallback_usage_note": null,
       "question_usage": {
@@ -197,7 +197,7 @@
       "needs_human_review": false,
       "answer_text": "distinguished",
       "answer_lemma": "distinguished",
-      "matched_sense_id": 433,
+      "matched_sense_id": 1282,
       "matched_synset_id": 23341,
       "fallback_usage_note": null,
       "question_usage": {
@@ -246,7 +246,7 @@
       "answer_lemma": "stepping stone",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Compound idiom 'stepping stone' (= a stage that helps progress). Nearest single-word sense: step, sense_id 1102 ('any maneuver made as part of progress toward a goal').",
+      "fallback_usage_note": "Compound idiom 'stepping stone' (= a stage that helps progress). Nearest single-word sense: step ('any maneuver made as part of progress toward a goal').",
       "question_usage": {
         "pos_in_context": "phrase/idiom",
         "collocation_in_stem": "a stepping stone towards",
@@ -291,7 +291,7 @@
       "needs_human_review": false,
       "answer_text": "emissions",
       "answer_lemma": "emission",
-      "matched_sense_id": 468,
+      "matched_sense_id": 1409,
       "matched_synset_id": 102053,
       "fallback_usage_note": null,
       "question_usage": {
@@ -338,7 +338,7 @@
       "needs_human_review": false,
       "answer_text": "remains",
       "answer_lemma": "remains",
-      "matched_sense_id": 902,
+      "matched_sense_id": 3019,
       "matched_synset_id": 61083,
       "fallback_usage_note": null,
       "question_usage": {
@@ -385,7 +385,7 @@
       "needs_human_review": false,
       "answer_text": "legal",
       "answer_lemma": "legal",
-      "matched_sense_id": 641,
+      "matched_sense_id": 2194,
       "matched_synset_id": 44429,
       "fallback_usage_note": null,
       "question_usage": {
@@ -432,7 +432,7 @@
       "needs_human_review": false,
       "answer_text": "revolutionized",
       "answer_lemma": "revolutionize",
-      "matched_sense_id": 948,
+      "matched_sense_id": 3139,
       "matched_synset_id": 2556,
       "fallback_usage_note": null,
       "question_usage": {
@@ -479,7 +479,7 @@
       "needs_human_review": false,
       "answer_text": "ebb",
       "answer_lemma": "ebb",
-      "matched_sense_id": 456,
+      "matched_sense_id": 1347,
       "matched_synset_id": 12449,
       "fallback_usage_note": null,
       "question_usage": {
@@ -526,7 +526,7 @@
       "needs_human_review": false,
       "answer_text": "shambles",
       "answer_lemma": "shambles",
-      "matched_sense_id": 1046,
+      "matched_sense_id": 3336,
       "matched_synset_id": 100140,
       "fallback_usage_note": null,
       "question_usage": {
@@ -573,7 +573,7 @@
       "needs_human_review": false,
       "answer_text": "stalemate",
       "answer_lemma": "stalemate",
-      "matched_sense_id": 1070,
+      "matched_sense_id": 3543,
       "matched_synset_id": 97535,
       "fallback_usage_note": null,
       "question_usage": {
@@ -620,7 +620,7 @@
       "needs_human_review": false,
       "answer_text": "teetering",
       "answer_lemma": "teeter",
-      "matched_sense_id": 1183,
+      "matched_sense_id": 3780,
       "matched_synset_id": 31507,
       "fallback_usage_note": null,
       "question_usage": {
@@ -647,7 +647,7 @@
         {
           "label": "C",
           "text": "taunting",
-          "lemma": "taunting",
+          "lemma": "taunt",
           "is_correct": false,
           "brief_note": "Mocking; needs a person as object."
         },
@@ -667,7 +667,7 @@
       "needs_human_review": false,
       "answer_text": "travails",
       "answer_lemma": "travail",
-      "matched_sense_id": 1228,
+      "matched_sense_id": 3885,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -713,9 +713,9 @@
       "confidence": "high",
       "needs_human_review": false,
       "answer_text": "contained",
-      "answer_lemma": "contained",
-      "matched_sense_id": 238,
-      "matched_synset_id": 12934,
+      "answer_lemma": "contain",
+      "matched_sense_id": 788,
+      "matched_synset_id": 21051,
       "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
@@ -734,7 +734,7 @@
         {
           "label": "B",
           "text": "contained",
-          "lemma": "contained",
+          "lemma": "contain",
           "is_correct": true,
           "brief_note": "Kept under control; standard for diseases."
         },
@@ -748,7 +748,7 @@
         {
           "label": "D",
           "text": "confounded",
-          "lemma": "confounded",
+          "lemma": "confound",
           "is_correct": false,
           "brief_note": "Confused or puzzled; does not fit a disease."
         }
@@ -761,7 +761,7 @@
       "needs_human_review": false,
       "answer_text": "overhauled",
       "answer_lemma": "overhaul",
-      "matched_sense_id": 764,
+      "matched_sense_id": 2569,
       "matched_synset_id": 5733,
       "fallback_usage_note": null,
       "question_usage": {
@@ -810,7 +810,7 @@
       "answer_lemma": "pivot",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "The figurative business sense 'pivot to' (= change strategy) is not in the database. Nearest literal sense: pivot, sense_id 799 ('turn on a pivot').",
+      "fallback_usage_note": "The figurative business sense 'pivot to' (= change strategy) is not in the database. Nearest literal sense: pivot ('turn on a pivot').",
       "question_usage": {
         "pos_in_context": "vi",
         "collocation_in_stem": "pivoted to airing",
@@ -855,7 +855,7 @@
       "needs_human_review": false,
       "answer_text": "concessions",
       "answer_lemma": "concession",
-      "matched_sense_id": 208,
+      "matched_sense_id": 697,
       "matched_synset_id": 71093,
       "fallback_usage_note": null,
       "question_usage": {
@@ -902,7 +902,7 @@
       "needs_human_review": false,
       "answer_text": "antipathy",
       "answer_lemma": "antipathy",
-      "matched_sense_id": 62,
+      "matched_sense_id": 186,
       "matched_synset_id": 72667,
       "fallback_usage_note": null,
       "question_usage": {
@@ -949,7 +949,7 @@
       "needs_human_review": false,
       "answer_text": "exacerbate",
       "answer_lemma": "exacerbate",
-      "matched_sense_id": 488,
+      "matched_sense_id": 1524,
       "matched_synset_id": 4450,
       "fallback_usage_note": null,
       "question_usage": {
@@ -996,7 +996,7 @@
       "needs_human_review": false,
       "answer_text": "unscathed",
       "answer_lemma": "unscathed",
-      "matched_sense_id": 1267,
+      "matched_sense_id": 3978,
       "matched_synset_id": 23821,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1043,7 +1043,7 @@
       "needs_human_review": false,
       "answer_text": "insipid",
       "answer_lemma": "insipid",
-      "matched_sense_id": 612,
+      "matched_sense_id": 2106,
       "matched_synset_id": 24223,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1090,7 +1090,7 @@
       "needs_human_review": false,
       "answer_text": "rifts",
       "answer_lemma": "rift",
-      "matched_sense_id": 954,
+      "matched_sense_id": 3155,
       "matched_synset_id": 71620,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1137,7 +1137,7 @@
       "needs_human_review": false,
       "answer_text": "mutate",
       "answer_lemma": "mutate",
-      "matched_sense_id": 716,
+      "matched_sense_id": 2425,
       "matched_synset_id": 2424,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1184,7 +1184,7 @@
       "needs_human_review": false,
       "answer_text": "debut",
       "answer_lemma": "debut",
-      "matched_sense_id": 297,
+      "matched_sense_id": 963,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1231,7 +1231,7 @@
       "needs_human_review": false,
       "answer_text": "facade",
       "answer_lemma": "facade",
-      "matched_sense_id": 530,
+      "matched_sense_id": 1610,
       "matched_synset_id": 68554,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1278,7 +1278,7 @@
       "needs_human_review": false,
       "answer_text": "alleviate",
       "answer_lemma": "alleviate",
-      "matched_sense_id": 36,
+      "matched_sense_id": 121,
       "matched_synset_id": 1209,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1325,7 +1325,7 @@
       "needs_human_review": false,
       "answer_text": "grasp",
       "answer_lemma": "grasp",
-      "matched_sense_id": 546,
+      "matched_sense_id": 1830,
       "matched_synset_id": 12725,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1372,7 +1372,7 @@
       "needs_human_review": false,
       "answer_text": "monuments",
       "answer_lemma": "monument",
-      "matched_sense_id": 705,
+      "matched_sense_id": 2402,
       "matched_synset_id": 78480,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1419,7 +1419,7 @@
       "needs_human_review": false,
       "answer_text": "ambiguity",
       "answer_lemma": "ambiguity",
-      "matched_sense_id": 42,
+      "matched_sense_id": 138,
       "matched_synset_id": 59052,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1466,7 +1466,7 @@
       "needs_human_review": false,
       "answer_text": "emissions",
       "answer_lemma": "emission",
-      "matched_sense_id": 468,
+      "matched_sense_id": 1409,
       "matched_synset_id": 102053,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1513,7 +1513,7 @@
       "needs_human_review": false,
       "answer_text": "minority",
       "answer_lemma": "minority",
-      "matched_sense_id": 691,
+      "matched_sense_id": 2378,
       "matched_synset_id": 60609,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1560,7 +1560,7 @@
       "needs_human_review": false,
       "answer_text": "selection",
       "answer_lemma": "selection",
-      "matched_sense_id": 1038,
+      "matched_sense_id": 3309,
       "matched_synset_id": 94935,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1606,12 +1606,12 @@
       "confidence": "medium",
       "needs_human_review": true,
       "answer_text": "commercialized",
-      "answer_lemma": "commercialized",
-      "matched_sense_id": 160,
-      "matched_synset_id": 10780,
+      "answer_lemma": "commercialize",
+      "matched_sense_id": 588,
+      "matched_synset_id": 10479,
       "fallback_usage_note": "Option D 'specialized' is also grammatical and partly plausible; check against the official key.",
       "question_usage": {
-        "pos_in_context": "adj (predicate)",
+        "pos_in_context": "vt",
         "collocation_in_stem": "becoming commercialized",
         "context_cue": "Making models \"smaller and faster\" while keeping performance suggests preparing them for use as products.",
         "trap_type": "context_logic"
@@ -1620,14 +1620,14 @@
         {
           "label": "A",
           "text": "commercialized",
-          "lemma": "commercialized",
+          "lemma": "commercialize",
           "is_correct": true,
           "brief_note": "Turned into commercial products; explains the concern with size and speed."
         },
         {
           "label": "B",
           "text": "subsidized",
-          "lemma": "subsidized",
+          "lemma": "subsidize",
           "is_correct": false,
           "brief_note": "Supported with public money; does not explain the focus on efficiency."
         },
@@ -1641,7 +1641,7 @@
         {
           "label": "D",
           "text": "specialized",
-          "lemma": "specialized",
+          "lemma": "specialize",
           "is_correct": false,
           "brief_note": "Made for a narrow purpose; possible, but explains the focus on size and speed less directly."
         }
@@ -1654,7 +1654,7 @@
       "needs_human_review": false,
       "answer_text": "complement",
       "answer_lemma": "complement",
-      "matched_sense_id": 181,
+      "matched_sense_id": 625,
       "matched_synset_id": 10144,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1748,7 +1748,7 @@
       "needs_human_review": false,
       "answer_text": "morbid",
       "answer_lemma": "morbid",
-      "matched_sense_id": 709,
+      "matched_sense_id": 2406,
       "matched_synset_id": 28100,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1795,7 +1795,7 @@
       "needs_human_review": false,
       "answer_text": "adhering",
       "answer_lemma": "adhere",
-      "matched_sense_id": 29,
+      "matched_sense_id": 80,
       "matched_synset_id": 10826,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1808,7 +1808,7 @@
         {
           "label": "A",
           "text": "reverting",
-          "lemma": "reverting",
+          "lemma": "revert",
           "is_correct": false,
           "brief_note": "'Revert to' means go back to; not about following rules."
         },
@@ -1822,7 +1822,7 @@
         {
           "label": "C",
           "text": "contributing",
-          "lemma": "contributing",
+          "lemma": "contribute",
           "is_correct": false,
           "brief_note": "'Contribute to' means help cause or give; not follow."
         },
@@ -1842,7 +1842,7 @@
       "needs_human_review": false,
       "answer_text": "substantiate",
       "answer_lemma": "substantiate",
-      "matched_sense_id": 1144,
+      "matched_sense_id": 3692,
       "matched_synset_id": 13959,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1889,7 +1889,7 @@
       "needs_human_review": false,
       "answer_text": "analogous",
       "answer_lemma": "analogous",
-      "matched_sense_id": 49,
+      "matched_sense_id": 155,
       "matched_synset_id": 34183,
       "fallback_usage_note": null,
       "question_usage": {
@@ -1938,7 +1938,7 @@
       "answer_lemma": "leverage",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "The verb sense 'use to maximum advantage' is not in the database. Nearest: leverage, sense_id 649 (noun, 'strategic advantage; power to act effectively'); verb senses 648 and 650 do not match.",
+      "fallback_usage_note": "The verb sense 'use to maximum advantage' is not in the database. Nearest: leverage (noun, 'strategic advantage; power to act effectively'); its verb senses do not match.",
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "leverage single-cell technology",
@@ -1983,7 +1983,7 @@
       "needs_human_review": false,
       "answer_text": "tenacious",
       "answer_lemma": "tenacious",
-      "matched_sense_id": 1190,
+      "matched_sense_id": 3791,
       "matched_synset_id": 37951,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2030,7 +2030,7 @@
       "needs_human_review": false,
       "answer_text": "expunged",
       "answer_lemma": "expunge",
-      "matched_sense_id": 517,
+      "matched_sense_id": 1563,
       "matched_synset_id": 27008,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2057,14 +2057,14 @@
         {
           "label": "C",
           "text": "detached",
-          "lemma": "detached",
+          "lemma": "detach",
           "is_correct": false,
           "brief_note": "Separated physically; not used of passages in a text."
         },
         {
           "label": "D",
           "text": "dismantled",
-          "lemma": "dismantled",
+          "lemma": "dismantle",
           "is_correct": false,
           "brief_note": "Taken apart; used of machines or systems."
         }
@@ -2077,7 +2077,7 @@
       "needs_human_review": false,
       "answer_text": "profanities",
       "answer_lemma": "profanity",
-      "matched_sense_id": 819,
+      "matched_sense_id": 2785,
       "matched_synset_id": 70637,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2124,7 +2124,7 @@
       "needs_human_review": false,
       "answer_text": "grievance",
       "answer_lemma": "grievance",
-      "matched_sense_id": 555,
+      "matched_sense_id": 1844,
       "matched_synset_id": 71062,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2171,7 +2171,7 @@
       "needs_human_review": false,
       "answer_text": "antithetical",
       "answer_lemma": "antithetical",
-      "matched_sense_id": 70,
+      "matched_sense_id": 194,
       "matched_synset_id": 34102,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2218,7 +2218,7 @@
       "needs_human_review": false,
       "answer_text": "ambivalent",
       "answer_lemma": "ambivalent",
-      "matched_sense_id": 45,
+      "matched_sense_id": 145,
       "matched_synset_id": 7444,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2265,7 +2265,7 @@
       "needs_human_review": false,
       "answer_text": "mitigate",
       "answer_lemma": "mitigate",
-      "matched_sense_id": 701,
+      "matched_sense_id": 2391,
       "matched_synset_id": 17540,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2312,7 +2312,7 @@
       "needs_human_review": false,
       "answer_text": "incongruous",
       "answer_lemma": "incongruous",
-      "matched_sense_id": 587,
+      "matched_sense_id": 2033,
       "matched_synset_id": 12336,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2359,7 +2359,7 @@
       "needs_human_review": false,
       "answer_text": "obscure",
       "answer_lemma": "obscure",
-      "matched_sense_id": 722,
+      "matched_sense_id": 2473,
       "matched_synset_id": 11863,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2406,7 +2406,7 @@
       "needs_human_review": false,
       "answer_text": "pragmatic",
       "answer_lemma": "pragmatic",
-      "matched_sense_id": 808,
+      "matched_sense_id": 2715,
       "matched_synset_id": 32369,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2453,7 +2453,7 @@
       "needs_human_review": false,
       "answer_text": "eloquent",
       "answer_lemma": "eloquent",
-      "matched_sense_id": 464,
+      "matched_sense_id": 1389,
       "matched_synset_id": 3153,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2500,7 +2500,7 @@
       "needs_human_review": false,
       "answer_text": "ubiquitous",
       "answer_lemma": "ubiquitous",
-      "matched_sense_id": 1250,
+      "matched_sense_id": 3919,
       "matched_synset_id": 31105,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2547,7 +2547,7 @@
       "needs_human_review": false,
       "answer_text": "circumspect",
       "answer_lemma": "circumspect",
-      "matched_sense_id": 153,
+      "matched_sense_id": 559,
       "matched_synset_id": 31800,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2594,7 +2594,7 @@
       "needs_human_review": false,
       "answer_text": "tenuous",
       "answer_lemma": "tenuous",
-      "matched_sense_id": 1197,
+      "matched_sense_id": 3807,
       "matched_synset_id": 35644,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2641,7 +2641,7 @@
       "needs_human_review": false,
       "answer_text": "conventional",
       "answer_lemma": "conventional",
-      "matched_sense_id": 254,
+      "matched_sense_id": 815,
       "matched_synset_id": 28947,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2688,7 +2688,7 @@
       "needs_human_review": false,
       "answer_text": "derive",
       "answer_lemma": "derive",
-      "matched_sense_id": 332,
+      "matched_sense_id": 1107,
       "matched_synset_id": 44035,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2735,7 +2735,7 @@
       "needs_human_review": false,
       "answer_text": "scrutinize",
       "answer_lemma": "scrutinize",
-      "matched_sense_id": 1023,
+      "matched_sense_id": 3292,
       "matched_synset_id": 14446,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2782,7 +2782,7 @@
       "needs_human_review": false,
       "answer_text": "substantiate",
       "answer_lemma": "substantiate",
-      "matched_sense_id": 1144,
+      "matched_sense_id": 3692,
       "matched_synset_id": 13959,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2829,7 +2829,7 @@
       "needs_human_review": false,
       "answer_text": "paradoxical",
       "answer_lemma": "paradoxical",
-      "matched_sense_id": 798,
+      "matched_sense_id": 2609,
       "matched_synset_id": 18082,
       "fallback_usage_note": null,
       "question_usage": {
@@ -2876,7 +2876,7 @@
       "needs_human_review": false,
       "answer_text": "relegated",
       "answer_lemma": "relegate",
-      "matched_sense_id": 892,
+      "matched_sense_id": 3001,
       "matched_synset_id": 38965,
       "fallback_usage_note": null,
       "question_usage": {
@@ -3019,7 +3019,7 @@
       "answer_lemma": "loosely connected suppositions",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Multi-word option. Head noun in the database: supposition, sense_id 1155 ('a hypothesis that is taken for granted').",
+      "fallback_usage_note": "Multi-word option. Head noun in the database: supposition ('a hypothesis that is taken for granted').",
       "question_usage": {
         "pos_in_context": "n[P]",
         "collocation_in_stem": "depended on loosely connected suppositions",
@@ -3066,7 +3066,7 @@
       "answer_lemma": "selectively integrates",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Multi-word option. Head verb in the database: integrate, sense_id 620 ('make into a whole or make part of a whole').",
+      "fallback_usage_note": "Multi-word option. Head verb in the database: integrate ('make into a whole or make part of a whole').",
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "selectively integrates earlier findings into",
@@ -3113,7 +3113,7 @@
       "answer_lemma": "carefully noncommittal",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Multi-word option. Head adjective in the database: noncommittal, sense_id 718 ('refusing to bind oneself to a particular course of action or view or the like').",
+      "fallback_usage_note": "Multi-word option. Head adjective in the database: noncommittal ('refusing to bind oneself to a particular course of action or view or the like').",
       "question_usage": {
         "pos_in_context": "adj (predicate)",
         "collocation_in_stem": "was carefully noncommittal",

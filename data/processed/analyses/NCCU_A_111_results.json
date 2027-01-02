@@ -10,7 +10,7 @@
       "needs_human_review": true,
       "answer_text": "graphic",
       "answer_lemma": "graphic",
-      "matched_sense_id": 1701,
+      "matched_sense_id": 1826,
       "matched_synset_id": 32375,
       "fallback_usage_note": "Negative and damaging also fit the grammar; graphic is the best match with \"declines in movie violence\".",
       "question_usage": {
@@ -59,7 +59,7 @@
       "answer_lemma": "undermine",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Here undermine means to weaken a belief gradually. No candidate says this; the nearest is sense 3706 (hinder normal operations).",
+      "fallback_usage_note": "Here undermine means to weaken a belief gradually. No candidate says this; the nearest is \"destroy property or hinder normal operations\".",
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "experience is undermined",
@@ -70,14 +70,14 @@
         {
           "label": "A",
           "text": "enhanced",
-          "lemma": "enhanced",
+          "lemma": "enhance",
           "is_correct": false,
           "brief_note": "Improved; the belief becomes weaker, not better."
         },
         {
           "label": "B",
           "text": "strengthened",
-          "lemma": "strengthened",
+          "lemma": "strengthen",
           "is_correct": false,
           "brief_note": "Made stronger; the opposite of what the sentence needs."
         },
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "shields",
       "answer_lemma": "shield",
-      "matched_sense_id": 3135,
+      "matched_sense_id": 3351,
       "matched_synset_id": 21029,
       "fallback_usage_note": null,
       "question_usage": {
@@ -124,7 +124,7 @@
         {
           "label": "B",
           "text": "damages",
-          "lemma": "damages",
+          "lemma": "damage",
           "is_correct": false,
           "brief_note": "Harms; the ozone layer does the opposite."
         },
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "acceptance",
       "answer_lemma": "acceptance",
-      "matched_sense_id": 37,
+      "matched_sense_id": 46,
       "matched_synset_id": 65782,
       "fallback_usage_note": null,
       "question_usage": {
@@ -198,7 +198,7 @@
       "needs_human_review": false,
       "answer_text": "ornaments",
       "answer_lemma": "ornament",
-      "matched_sense_id": 2374,
+      "matched_sense_id": 2528,
       "matched_synset_id": 49564,
       "fallback_usage_note": null,
       "question_usage": {
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "feasible",
       "answer_lemma": "feasible",
-      "matched_sense_id": 1532,
+      "matched_sense_id": 1626,
       "matched_synset_id": 30772,
       "fallback_usage_note": null,
       "question_usage": {
@@ -292,7 +292,7 @@
       "needs_human_review": false,
       "answer_text": "exorbitant",
       "answer_lemma": "exorbitant",
-      "matched_sense_id": 1453,
+      "matched_sense_id": 1544,
       "matched_synset_id": 26812,
       "fallback_usage_note": null,
       "question_usage": {
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "fostered",
       "answer_lemma": "foster",
-      "matched_sense_id": 1634,
+      "matched_sense_id": 1747,
       "matched_synset_id": 41157,
       "fallback_usage_note": null,
       "question_usage": {
@@ -352,7 +352,7 @@
         {
           "label": "A",
           "text": "frosted",
-          "lemma": "frosted",
+          "lemma": "frost",
           "is_correct": false,
           "brief_note": "Covered with ice or icing; literal only."
         },
@@ -366,7 +366,7 @@
         {
           "label": "C",
           "text": "sensitized",
-          "lemma": "sensitized",
+          "lemma": "sensitize",
           "is_correct": false,
           "brief_note": "Made more sensitive; people are sensitized, not learning."
         },
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "evolved",
       "answer_lemma": "evolve",
-      "matched_sense_id": 1432,
+      "matched_sense_id": 1523,
       "matched_synset_id": null,
       "fallback_usage_note": "Transitive use: to develop a feature over many generations.",
       "question_usage": {
@@ -399,7 +399,7 @@
         {
           "label": "A",
           "text": "induced",
-          "lemma": "induced",
+          "lemma": "induce",
           "is_correct": false,
           "brief_note": "Caused to happen; bacteria do not induce their own adaptations."
         },
@@ -420,7 +420,7 @@
         {
           "label": "D",
           "text": "revolved",
-          "lemma": "revolved",
+          "lemma": "revolve",
           "is_correct": false,
           "brief_note": "Turned around a centre; takes no such object."
         }
@@ -433,7 +433,7 @@
       "needs_human_review": false,
       "answer_text": "decline",
       "answer_lemma": "decline",
-      "matched_sense_id": 901,
+      "matched_sense_id": 985,
       "matched_synset_id": 94408,
       "fallback_usage_note": null,
       "question_usage": {
@@ -479,12 +479,12 @@
       "confidence": "high",
       "needs_human_review": false,
       "answer_text": "breeding",
-      "answer_lemma": "breeding",
-      "matched_sense_id": 316,
-      "matched_synset_id": 16679,
+      "answer_lemma": "breed",
+      "matched_sense_id": 368,
+      "matched_synset_id": 1030,
       "fallback_usage_note": null,
       "question_usage": {
-        "pos_in_context": "n[U]",
+        "pos_in_context": "vi",
         "collocation_in_stem": "the breeding of vectors",
         "context_cue": "\"careless storage and disposal of wastes\" lets disease-carrying animals multiply.",
         "trap_type": "context_logic"
@@ -500,14 +500,14 @@
         {
           "label": "B",
           "text": "breeding",
-          "lemma": "breeding",
+          "lemma": "breed",
           "is_correct": true,
           "brief_note": "Producing young; vectors such as rats and flies multiply in waste."
         },
         {
           "label": "C",
           "text": "composing",
-          "lemma": "composing",
+          "lemma": "compose",
           "is_correct": false,
           "brief_note": "Forming or writing; not used of animals."
         },
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "minerals",
       "answer_lemma": "mineral",
-      "matched_sense_id": 2221,
+      "matched_sense_id": 2364,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "frugality",
       "answer_lemma": "frugality",
-      "matched_sense_id": 1659,
+      "matched_sense_id": 1779,
       "matched_synset_id": 59403,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "inactive",
       "answer_lemma": "inactive",
-      "matched_sense_id": 1885,
+      "matched_sense_id": 2013,
       "matched_synset_id": 539,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "euphemism",
       "answer_lemma": "euphemism",
-      "matched_sense_id": 1405,
+      "matched_sense_id": 1498,
       "matched_synset_id": 67727,
       "fallback_usage_note": null,
       "question_usage": {

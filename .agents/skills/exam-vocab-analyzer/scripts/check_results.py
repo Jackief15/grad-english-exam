@@ -38,6 +38,10 @@ def check(question, item):
         if not analysed[label]["brief_note"].strip():
             yield "ERROR", f"option {label}: empty brief_note"
 
+    inflected = [f"{o['lemma']} -> {o['verb_base']}" for o in options.values() if o.get("verb_base") and o["lemma"] != o["verb_base"]]
+    if item["question_usage"]["pos_in_context"].startswith("v") and inflected:
+        yield "ERROR", f"tests verbs, but the word list has {', '.join(inflected)}: run `exam_bridge.py verbs --set {item['question_id']}`, rebuild, prepare and align again"
+
     sense, review = item["matched_sense_id"], item["needs_human_review"]
     if sense is not None:
         candidate = next((c for c in answer["candidate_senses"] if c["sense_id"] == sense), None)

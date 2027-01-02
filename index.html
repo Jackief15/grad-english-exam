@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20270102-2" />
+  <link rel="stylesheet" href="./styles.css?v=20270102-6" />
 </head>
 <body>
   <header class="topbar">
@@ -25,7 +25,7 @@
       <div class="legend-inner">
         <span class="legend-label">標記圖例</span>
         <span class="legend-item"><span class="legend-pill-selected">word</span> 目前檢視</span>
-        <span class="legend-item"><span class="pill-badge pill-ans">★</span> 推導答案（非官方）</span>
+        <span class="legend-item"><span class="pill-badge pill-ans">★</span> LLM 答案（非官方）</span>
         <span class="legend-item"><span class="pill-badge">×2</span> 出現 ≥2 題</span>
         <span class="legend-item"><span class="meta-tag ceec">L1–L6</span> 高中英文參考詞彙表分級</span>
       </div>
@@ -35,7 +35,10 @@
   <section class="toolbar">
     <div class="toolbar-inner">
       <nav class="tabs" role="tablist" aria-label="分類檢視">
-        <button class="tab active" data-tab="root" role="tab" aria-selected="true">
+        <button class="tab active" data-tab="words" role="tab" aria-selected="true">
+          全部單字 All Words <span class="tab-count" id="count-words">0</span>
+        </button>
+        <button class="tab" data-tab="root" role="tab" aria-selected="false">
           <span class="dot dot-root"></span>字根 Roots <span class="tab-count" id="count-root">0</span>
         </button>
         <button class="tab" data-tab="prefix" role="tab" aria-selected="false">
@@ -43,9 +46,6 @@
         </button>
         <button class="tab" data-tab="suffix" role="tab" aria-selected="false">
           <span class="dot dot-suffix"></span>字尾 Suffixes <span class="tab-count" id="count-suffix">0</span>
-        </button>
-        <button class="tab" data-tab="words" role="tab" aria-selected="false">
-          全部單字 All Words <span class="tab-count" id="count-words">0</span>
         </button>
       </nav>
 
@@ -99,6 +99,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20270102-2"></script>
+  <script src="./app.js?v=20270102-6"></script>
 </body>
 </html>

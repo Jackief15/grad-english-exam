@@ -1,5 +1,5 @@
 {
- "_note": "Corrections applied by src/build_site_data.py after pipeline.py picks the word parts. Under root/prefix/suffix/compound: wrong key -> right key, or null to drop it. Reasons are in data/processed/root_review.csv.",
+ "_note": "Corrections applied by src/build_site_data.py after pipeline.py picks the word parts. Under root/prefix/suffix/compound: wrong key -> right key, or null to drop it. add_root/add_prefix/add_suffix list parts that are missing. Reasons are in data/processed/root_review.csv.",
  "parts": {
   "root": {
    "latin:probo": {"canonical": "Latin: probō", "classical": "Latin probō", "meaning": "to test, approve"},
@@ -13,8 +13,42 @@
    "latin:serius": {"canonical": "Latin: sērius", "classical": "Latin sērius", "meaning": "serious, grave"},
    "latin:linea": {"canonical": "Latin: līnea", "classical": "Latin līnea", "meaning": "line, string"},
    "ancient greek:στιζω": {"canonical": "Ancient Greek: στίζω", "classical": "Ancient Greek στίζω", "meaning": "to prick, brand, mark"},
-   "old french:bunne": {"canonical": "Old French: bunne", "classical": "Old French bunne", "meaning": "boundary marker, limit"},
-   "old french:mine": {"canonical": "Old French: mine", "classical": "Old French mine", "meaning": "mine, tunnel"}
+   "old french:mine": {"canonical": "Old French: mine", "classical": "Old French mine", "meaning": "mine, tunnel"},
+   "ancient greek:αριθμος": {"canonical": "Ancient Greek: ἀριθμός", "classical": "Ancient Greek ἀριθμός", "meaning": "number"},
+   "ancient greek:γενος": {"canonical": "Ancient Greek: γένος", "classical": "Ancient Greek γένος", "meaning": "birth, race, kind"},
+   "ancient greek:μετρον": {"canonical": "Ancient Greek: μέτρον", "classical": "Ancient Greek μέτρον", "meaning": "measure"},
+   "ancient greek:ναυτης": {"canonical": "Ancient Greek: ναύτης", "classical": "Ancient Greek ναύτης", "meaning": "sailor"},
+   "ancient greek:σχολειον": {"canonical": "Ancient Greek: σχολεῖον", "classical": "Ancient Greek σχολεῖον", "meaning": "school"},
+   "ancient greek:υγιης": {"canonical": "Ancient Greek: ὑγιής", "classical": "Ancient Greek ὑγιής", "meaning": "healthy, sound"},
+   "ancient greek:χορος": {"canonical": "Ancient Greek: χορός", "classical": "Ancient Greek χορός", "meaning": "dance, chorus"},
+   "ancient greek:πετρα": {"canonical": "Ancient Greek: πέτρα", "classical": "Ancient Greek πέτρα", "meaning": "rock"},
+   "ancient greek:δραω": {"canonical": "Ancient Greek: δράω", "classical": "Ancient Greek δράω", "meaning": "to do, act"},
+   "ancient greek:γιγνωσκω": {"canonical": "Ancient Greek: γιγνώσκω", "classical": "Ancient Greek γιγνώσκω", "meaning": "to know"},
+   "french:quarante": {"canonical": "French: quarante", "classical": "French quarante", "meaning": "forty"},
+   "latin:*quaranta": {"canonical": "Latin: *quaranta", "classical": "Latin *quaranta", "meaning": "forty"},
+   "latin:avis": {"canonical": "Latin: avis", "classical": "Latin avis", "meaning": "bird"},
+   "latin:certus": {"canonical": "Latin: certus", "classical": "Latin certus", "meaning": "certain, settled"},
+   "latin:fiscus": {"canonical": "Latin: fiscus", "classical": "Latin fiscus", "meaning": "purse, treasury"},
+   "latin:latitudo": {"canonical": "Latin: lātitūdō", "classical": "Latin lātitūdō", "meaning": "width (from lātus, wide)"},
+   "latin:maior": {"canonical": "Latin: maior", "classical": "Latin maior", "meaning": "greater"},
+   "latin:mons": {"canonical": "Latin: mōns", "classical": "Latin mōns, montis", "meaning": "mountain"},
+   "latin:pateo": {"canonical": "Latin: pateō", "classical": "Latin pateō", "meaning": "to lie open"},
+   "latin:retro": {"canonical": "Latin: retrō", "classical": "Latin retrō", "meaning": "back, behind"},
+   "latin:serenus": {"canonical": "Latin: serēnus", "classical": "Latin serēnus", "meaning": "clear, calm"},
+   "latin:taedeo": {"canonical": "Latin: taedeō", "classical": "Latin taedeō", "meaning": "to weary, disgust"},
+   "latin:terra": {"canonical": "Latin: terra", "classical": "Latin terra", "meaning": "earth, land"},
+   "latin:torreo": {"canonical": "Latin: torreō", "classical": "Latin torreō", "meaning": "to dry up, scorch"},
+   "latin:trudo": {"canonical": "Latin: trūdō", "classical": "Latin trūdō", "meaning": "to push, thrust"},
+   "latin:radius": {"canonical": "Latin: radius", "classical": "Latin radius", "meaning": "spoke, ray"},
+   "latin:vitium": {"canonical": "Latin: vitium", "classical": "Latin vitium", "meaning": "fault, defect"},
+   "latin:mutus": {"canonical": "Latin: mūtus", "classical": "Latin mūtus", "meaning": "silent"},
+   "latin:sero": {"canonical": "Latin: serō", "classical": "Latin serō", "meaning": "to join, link"},
+   "latin:lacertus": {"canonical": "Latin: lacertus", "classical": "Latin lacertus", "meaning": "lizard"},
+   "latin:scando": {"canonical": "Latin: scandō", "classical": "Latin scandō", "meaning": "to climb"},
+   "latin:maneo": {"canonical": "Latin: maneō", "classical": "Latin maneō", "meaning": "to stay"},
+   "latin:battuo": {"canonical": "Latin: battuō", "classical": "Latin battuō", "meaning": "to beat"},
+   "old french:estraier": {"canonical": "Old French: estraier", "classical": "Old French estraier", "meaning": "to wander"},
+   "old french:guarant": {"canonical": "Old French: guarant", "classical": "Old French guarant", "meaning": "protector, guarantee"}
   },
   "suffix": {
    "-or": {"canonical": "-or", "pos_effect": "n.", "meaning": "state or condition"},
@@ -22,63 +56,195 @@
   }
  },
  "words": {
+  "abnormal": {
+   "root": {"ancient greek:ομαλος": null}
+  },
   "accidentally": {
    "root": {"latin:caedo": "latin:cado"}
   },
-  "alleged": {
-   "root": {"latin:levis": null}
+  "admiral": {
+   "prefix": {"ad-": null},
+   "root": {"latin:miror": null},
+   "suffix": {"-al": null},
+   "drop_lineage": ["Latin: admīrābilis"]
   },
-  "allegedly": {
-   "root": {"latin:levis": null}
+  "alligator": {
+   "prefix": {"ad-": null},
+   "root": {"latin:ligo": "latin:lacertus"},
+   "suffix": {"-er/-or": null}
   },
-  "approbation": {
-   "root": {"latin:sum": "latin:probo"}
+  "annex": {
+   "add_prefix": ["ad-"],
+   "root": {"latin:annecto": "latin:necto"}
   },
   "archive": {
    "suffix": {"-ive": null}
   },
+  "arithmetic": {
+   "add_root": ["ancient greek:αριθμος"],
+   "add_suffix": ["-ic/-ical"]
+  },
+  "arouse": {
+   "prefix": {"re-": null},
+   "root": {"latin:causa": null}
+  },
+  "astronaut": {
+   "add_root": ["ancient greek:ναυτης"]
+  },
+  "auditorium": {
+   "root": {"latin:auditor": null},
+   "add_suffix": ["-ary/-ory"]
+  },
+  "aviation": {
+   "root": {"french:avis": "latin:avis"}
+  },
+  "batter": {
+   "root": {"ancient greek:βασταζω": "latin:battuo"},
+   "drop_pie": ["*gʷem-", "*gʷeh₂-"]
+  },
+  "betray": {
+   "add_prefix": ["trans-"],
+   "add_root": ["latin:do"]
+  },
   "bilateral": {
    "root": {"latin:fero": "latin:latus"}
   },
+  "bodily": {
+   "suffix": {"-y": null}
+  },
   "boundary": {
-   "root": {"ancient greek:βομβος": "old french:bunne"},
    "drop_pie": ["*bʰuH-"]
+  },
+  "boxer": {
+   "root": {"ancient greek:πυξος": null}
+  },
+  "boxing": {
+   "root": {"ancient greek:πυξος": null}
+  },
+  "carnival": {
+   "suffix": {"-al": null},
+   "drop_lineage": ["Gaulish: *karros"]
   },
   "cater": {
    "root": {"latin:quattuor": "latin:capio"},
    "suffix": {"-er/-or": null},
    "drop_lineage": ["French: quatre", "Old French: quatre", "Latin: quattuor", "Proto-Indo-European: *kʷetwóres", "Proto-Italic: *kʷettwōr", "Proto-Indo-European: *kʷetwṓr"]
   },
-  "comprise": {
-   "suffix": {"-ize/-ise": null}
+  "cathedral": {
+   "root": {"latin:ecclesia": null}
+  },
+  "certainty": {
+   "root": {"latin:cresco": "latin:certus"}
+  },
+  "certificate": {
+   "add_root": ["latin:certus", "latin:facio"],
+   "add_suffix": ["-ate"]
+  },
+  "certify": {
+   "add_root": ["latin:certus"],
+   "add_suffix": ["-ify"]
+  },
+  "choir": {
+   "prefix": {"re-": null},
+   "root": {"latin:qua": "ancient greek:χορος"},
+   "drop_lineage": ["Latin: quare"]
+  },
+  "coincidence": {
+   "root": {"latin:caedo": "latin:cado"}
+  },
+  "collector": {
+   "root": {"latin:ligo": null},
+   "drop_pie": ["*leyǵ-"]
+  },
+  "commentary": {
+   "add_prefix": ["com-"],
+   "root": {"latin:commentum": "latin:*miniscor"}
+  },
+  "commentator": {
+   "add_prefix": ["com-"],
+   "root": {"latin:commentum": "latin:*miniscor"}
+  },
+  "commonplace": {
+   "root": {"ancient greek:κοινος τοπος": null}
+  },
+  "communism": {
+   "root": {"french:commun": "latin:communis"}
+  },
+  "communist": {
+   "root": {"french:commun": "latin:communis"}
+  },
+  "compact": {
+   "root": {"latin:pingo": null}
+  },
+  "compass": {
+   "root": {"latin:patior": null}
   },
   "conceal": {
    "suffix": {"-al": null}
   },
-  "consist": {
-   "suffix": {"-ist": null}
+  "contention": {
+   "root": {"latin:teneo": null}
   },
-  "credit": {
-   "root": {"latin:facio": "latin:credo"},
-   "drop_lineage": ["Proto-Italic: *fakjō"]
+  "convict": {
+   "root": {"latin:vivo": null},
+   "drop_pie": ["*gʷeyh₃-"]
+  },
+  "credibility": {
+   "root": {"french:credible": null}
+  },
+  "curry": {
+   "root": {"latin:coquo": null},
+   "drop_lineage": ["Middle English: cury", "Middle French: cuyre", "Vulgar Latin: cocere", "Latin: coquere"]
   },
   "decay": {
    "root": {"latin:caedo": "latin:cado"},
    "drop_pie": ["*kh₂eyd-"]
   },
-  "despise": {
-   "suffix": {"-ize/-ise": null}
+  "deplorable": {
+   "root": {"french:deplorer": null}
   },
-  "disguise": {
-   "suffix": {"-ize/-ise": null}
+  "deputy": {
+   "suffix": {"-y": null}
+  },
+  "descent": {
+   "add_prefix": ["de-"],
+   "root": {"anglo-norman:descendre": "latin:scando"},
+   "suffix": {"-ent/-ant": null}
+  },
+  "destined": {
+   "add_prefix": ["de-"],
+   "root": {"old french:destiner": "latin:sto"}
+  },
+  "detain": {
+   "add_prefix": ["de-"],
+   "add_root": ["latin:teneo"]
+  },
+  "diagnose": {
+   "add_prefix": ["dia-"],
+   "add_root": ["ancient greek:γιγνωσκω"]
+  },
+  "diameter": {
+   "root": {"ancient greek:γραφω": "ancient greek:μετρον"},
+   "drop_pie": ["*gerbʰ-"]
+  },
+  "disable": {
+   "suffix": {"-able/-ible": null}
+  },
+  "disbelief": {
+   "prefix": {"be-": null}
   },
   "dispassionate": {
    "root": {"latin:pando": null}
   },
+  "dome": {
+   "add_root": ["latin:domus"]
+  },
   "doubt": {
-   "root": {"latin:capio": "latin:dubito"},
-   "drop_pie": ["*gʰeh₁bʰ-", "*keh₂p-"],
+   "drop_pie": ["*gʰeh₁bʰ-"],
    "drop_lineage": ["Proto-Indo-European: *gʰeh₁bʰ-"]
+  },
+  "drastic": {
+   "root": {"ancient greek:δρασις": "ancient greek:δραω"}
   },
   "edible": {
    "root": {"latin:*do": "latin:edo"},
@@ -88,139 +254,347 @@
   "encompass": {
    "root": {"latin:patior": null}
   },
-  "flock": {
-   "root": {"latin:floccus": null},
-   "drop_lineage": ["Old French: floc", "Late Latin: floccus", "Frankish: *flokko", "Proto-Germanic: *flukkōn-"]
+  "excess": {
+   "add_prefix": ["ex-"],
+   "root": {"latin:excessus": "latin:cedo"}
+  },
+  "expedition": {
+   "add_prefix": ["ex-"],
+   "add_root": ["latin:pes"],
+   "add_suffix": ["-ion/-ation"]
+  },
+  "eyelid": {
+   "root": {"latin:palpo": null},
+   "drop_lineage": ["Proto-Indo-European: *pel-"]
+  },
+  "fiscal": {
+   "root": {"latin:findo": "latin:fiscus"}
+  },
+  "format": {
+   "root": {"latin:libero": "latin:forma"}
+  },
+  "genetic": {
+   "root": {"ancient greek:γενεα": "ancient greek:γενος"}
   },
   "geniality": {
    "root": {"ancient greek:γενειον": null}
   },
-  "habitat": {
-   "root": {"latin:capio": null},
-   "drop_pie": ["*keh₂p-"]
+  "gospel": {
+   "root": {"ancient greek:αγγελος": null}
   },
-  "improvise": {
-   "suffix": {"-ize/-ise": null}
+  "hygiene": {
+   "add_root": ["ancient greek:υγιης"]
   },
-  "inhabitant": {
-   "root": {"latin:capio": "latin:habeo"},
-   "drop_pie": ["*keh₂p-"],
-   "drop_lineage": ["Proto-Italic: *kapjō", "Proto-Indo-European: *kh₂pyéti"]
+  "imminent": {
+   "add_prefix": ["in-"],
+   "root": {"latin:mineo": "latin:*mineo"}
+  },
+  "implication": {
+   "root": {"latin:pleo": null},
+   "drop_pie": ["*pleh₁-"]
+  },
+  "intervene": {
+   "add_prefix": ["inter-"],
+   "add_root": ["latin:venio"]
+  },
+  "intrude": {
+   "add_prefix": ["in-"],
+   "add_root": ["latin:trudo"]
+  },
+  "intruder": {
+   "add_prefix": ["in-"],
+   "add_root": ["latin:trudo"]
+  },
+  "judgemental": {
+   "root": {"latin:iudex": "latin:ius"},
+   "add_root": ["latin:dico"]
+  },
+  "jury": {
+   "prefix": {"ad-": null},
+   "root": {"latin:iuvo": "latin:ius"}
+  },
+  "laser": {
+   "root": {"latin:laser": null},
+   "suffix": {"-er/-or": null},
+   "drop_lineage": ["Latin: laser"]
+  },
+  "latitude": {
+   "root": {"latin:fero": "latin:latitudo"},
+   "drop_pie": ["*telh₂-"],
+   "drop_lineage": ["Proto-Italic: *tlātos", "Proto-Indo-European: *tl̥h₂tós"]
+  },
+  "lavish": {
+   "add_root": ["latin:lavo"]
+  },
+  "legacy": {
+   "root": {"latin:lego": "latin:lex"}
+  },
+  "liability": {
+   "add_root": ["latin:ligo"]
+  },
+  "liable": {
+   "add_root": ["latin:ligo"],
+   "add_suffix": ["-able/-ible"]
+  },
+  "liner": {
+   "add_root": ["latin:linea"]
+  },
+  "majestic": {
+   "root": {"latin:maiestas": "latin:maior"}
+  },
+  "majesty": {
+   "root": {"latin:maiestas": "latin:maior"}
   },
   "mandate": {
-   "root": {"latin:pando": "latin:do"},
-   "compound": {"man": null, "date": null},
-   "drop_lineage": ["Ancient Greek: μαστιχάω", "Proto-Italic: *patnō"]
+   "add_root": ["latin:do"],
+   "compound": {"man": null, "date": null}
   },
   "mandatory": {
-   "root": {"latin:pando": "latin:do"}
+   "add_root": ["latin:do"]
+  },
+  "mansion": {
+   "root": {"latin:manus": "latin:maneo"},
+   "drop_pie": ["*deh₃-"]
+  },
+  "medication": {
+   "root": {"latin:medus": null}
   },
   "meditate": {
-   "root": {"ancient greek:μελετω": "latin:meditor"}
+   "root": {"latin:medeor": "latin:meditor"}
+  },
+  "melancholy": {
+   "suffix": {"-ly": null}
   },
   "meticulous": {
    "root": {"latin:periculum": "latin:metus"},
    "drop_pie": ["*per-"],
    "drop_lineage": ["Proto-Indo-European: *per-"]
   },
-  "minimize": {
-   "root": {"latin:minae": "latin:minor"}
-  },
-  "minimum": {
-   "root": {"latin:minae": "latin:minor"}
-  },
   "minority": {
    "root": {"latin:minae": null}
+  },
+  "miscellaneous": {
+   "root": {"latin:minor": null}
+  },
+  "mistress": {
+   "root": {"latin:minister": "latin:magis"}
+  },
+  "mount": {
+   "prefix": {"ex-": null},
+   "root": {"latin:*mineo": "latin:mons"}
+  },
+  "mute": {
+   "root": {"middle french:mu": "latin:mutus"}
+  },
+  "nasty": {
+   "root": {"old french:vilein": null}
+  },
+  "outlet": {
+   "suffix": {"-let/-et": null}
+  },
+  "outrage": {
+   "prefix": {"out-": null},
+   "root": {"latin:rabio": null}
   },
   "outrageous": {
    "root": {"latin:rabio": null},
    "prefix": {"out-": null},
    "add_suffix_first": "-age"
   },
-  "overcome": {
-   "root": {"latin:venio": null}
+  "overlap": {
+   "root": {"latin:loppe": null}
+  },
+  "passionate": {
+   "root": {"latin:pando": null}
+  },
+  "patent": {
+   "root": {"middle french:patente": "latin:pateo"}
+  },
+  "pedal": {
+   "add_root": ["latin:pes"],
+   "add_suffix": ["-al"]
   },
   "pessimism": {
    "root": {"ancient greek:μηλεα": "latin:pessimus"},
    "drop_pie": ["*mel-"],
    "drop_lineage": ["Proto-Italic: *malos", "Proto-Indo-European: *mel-", "Proto-Indo-European: *(s)mal-", "Ancient Greek: μηλέα", "Proto-Indo-European: *masdos"]
   },
-  "premature": {
-   "suffix": {"-ure": null}
+  "phase": {
+   "root": {"ancient greek:φημι": null},
+   "drop_lineage": ["Latin: phase", "Hebrew: פָּסַח"]
   },
-  "premise": {
-   "suffix": {"-ize/-ise": null}
+  "pier": {
+   "root": {"ancient greek:πηρα": "ancient greek:πετρα"}
+  },
+  "pitcher": {
+   "root": {"latin:pix": null},
+   "suffix": {"-er/-or": null},
+   "drop_pie": ["*peyH-", "*weyḱ-"]
+  },
+  "plea": {
+   "root": {"latin:placo": "latin:placeo"}
+  },
+  "premium": {
+   "add_prefix": ["pre-"],
+   "add_root": ["latin:emo"]
   },
   "prodigality": {
    "root": {"latin:aio": null}
   },
-  "prohibited": {
-   "root": {"latin:capio": null}
-  },
   "prudent": {
    "root": {"latin:sum": null}
   },
-  "putting": {
-   "root": {"old french:pute": null}
+  "pyramid": {
+   "root": {"ancient greek:πυρος": null, "ancient greek:αμαω": null}
   },
-  "rash": {
-   "root": {"latin:radix": null},
-   "prefix": {"ex-": null},
-   "drop_pie": ["*reh₁d-"],
-   "drop_lineage": ["Middle English: rashe", "Old French: rasche", "Vulgar Latin: *rāsicāre", "Latin: rāsus"]
+  "quarantine": {
+   "root": {"latin:quarentina": "latin:*quaranta"},
+   "add_root": ["french:quarante"]
+  },
+  "radius": {
+   "root": {"ancient greek:αρδις": "latin:radius"}
+  },
+  "realism": {
+   "root": {"latin:rex": null},
+   "drop_pie": ["*h₃reǵ-"]
+  },
+  "realm": {
+   "suffix": {"-al": null}
+  },
+  "rear": {
+   "add_root": ["latin:retro"]
+  },
+  "recommend": {
+   "add_root": ["latin:do"]
+  },
+  "recommendation": {
+   "add_root": ["latin:do"]
+  },
+  "recruit": {
+   "add_prefix": ["re-"],
+   "add_root": ["latin:cresco"]
+  },
+  "render": {
+   "suffix": {"-er/-or": null}
+  },
+  "sandal": {
+   "suffix": {"-al": null}
+  },
+  "school": {
+   "add_root": ["ancient greek:σχολειον"]
+  },
+  "sector": {
+   "root": {"latin:sequor": null}
+  },
+  "serene": {
+   "root": {"latin:serum": "latin:serenus"},
+   "drop_lineage": ["Proto-Italic: *serom", "Proto-Indo-European: *ser-"]
   },
   "seriousness": {
    "root": {"latin:serus": "latin:serius"}
+  },
+  "sermon": {
+   "root": {"latin:sermo": "latin:sero"}
+  },
+  "stable": {
+   "add_suffix": ["-able/-ible"]
   },
   "stakeout": {
    "prefix": {"out-": null}
   },
   "stigma": {
-   "root": {"ancient greek:στεφω": "ancient greek:στιζω"},
-   "drop_pie": ["*stegʷʰ-"],
-   "drop_lineage": ["Ancient Greek: στέμμα"]
+   "root": {"ancient greek:στιγμα": "ancient greek:στιζω"}
   },
-  "strengthened": {
-   "prefix": {"en-": null},
-   "add_suffix_first": "-en"
+  "strain": {
+   "add_root": ["latin:stringo"]
   },
-  "strengthening": {
+  "stray": {
+   "add_root": ["old french:estraier"]
+  },
+  "strengthen": {
    "prefix": {"en-": null},
    "add_suffix_first": "-en"
   },
   "stupor": {
    "suffix": {"-er/-or": "-or"}
   },
-  "tempo": {
-   "root": {"latin:gigno": "latin:tempus"},
-   "drop_pie": ["*ǵenh₁-"],
-   "drop_lineage": ["Proto-Italic: *genos", "Proto-Indo-European: *ǵénh₁os"]
+  "successor": {
+   "add_prefix": ["sub-"],
+   "root": {"old french:succeder": "latin:cedo"},
+   "add_suffix": ["-er/-or"]
   },
-  "temporarily": {
-   "root": {"latin:gigno": null},
-   "drop_pie": ["*ǵenh₁-"]
+  "superintendent": {
+   "add_prefix": ["super-", "in-"],
+   "root": {"ancient greek:σκοπος": "latin:tendo"}
   },
-  "torment": {
-   "suffix": {"-ent/-ant": "-ment"}
+  "suspend": {
+   "add_prefix": ["sub-"],
+   "add_root": ["latin:pendo"]
+  },
+  "tedious": {
+   "root": {"latin:taeter": "latin:taedeo"}
+  },
+  "terrace": {
+   "root": {"french:terrasse": "latin:terra"}
+  },
+  "torrent": {
+   "root": {"latin:torrens": "latin:torreo"}
+  },
+  "unconditional": {
+   "root": {"latin:facio": null},
+   "drop_pie": ["*dʰeh₁-"]
   },
   "underline": {
-   "root": {"latin:linas": "latin:linea"}
+   "add_root": ["latin:linea"]
   },
   "undermine": {
-   "root": {"ancient greek:μνα": "old french:mine"}
+   "add_root": ["old french:mine"]
   },
-  "unfair": {
-   "root": {"latin:feriae": null}
+  "unification": {
+   "root": {"latin:unificare": "latin:unus"}
+  },
+  "unify": {
+   "root": {"latin:unificare": "latin:unus"},
+   "add_suffix": ["-ify"]
   },
   "unilateral": {
    "root": {"latin:fero": "latin:latus"}
   },
+  "unprecedented": {
+   "add_prefix": ["pre-"],
+   "add_root": ["latin:cedo"],
+   "add_suffix_first": "-ent/-ant"
+  },
   "unsightly": {
-   "root": {"latin:sedeo": null},
    "drop_pie": ["*sed-"]
+  },
+  "update": {
+   "root": {"ancient greek:δακτυλος": "latin:do"}
   },
   "ventilation": {
    "root": {"latin:venio": null}
+  },
+  "vice": {
+   "root": {"latin:vicis": "latin:vitium"},
+   "drop_pie": ["*weyk-"],
+   "drop_lineage": ["Latin: vice"]
+  },
+  "vinegar": {
+   "suffix": {"-ar": null}
+  },
+  "vowel": {
+   "root": {"latin:voveo": null},
+   "drop_pie": ["*h₁wegʷʰ-"]
+  },
+  "warrant": {
+   "add_root": ["old french:guarant"]
+  },
+  "warranty": {
+   "root": {"old french:guarantir": "old french:guarant"}
+  },
+  "whiskey": {
+   "root": {"latin:aqua": null},
+   "drop_lineage": ["Latin: aqua vitae"]
   }
  }
 }

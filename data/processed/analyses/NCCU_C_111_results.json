@@ -10,7 +10,7 @@
       "needs_human_review": false,
       "answer_text": "venerated",
       "answer_lemma": "venerate",
-      "matched_sense_id": 3770,
+      "matched_sense_id": 4008,
       "matched_synset_id": 30127,
       "fallback_usage_note": null,
       "question_usage": {
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "lucrative",
       "answer_lemma": "lucrative",
-      "matched_sense_id": 2118,
+      "matched_sense_id": 2259,
       "matched_synset_id": 31407,
       "fallback_usage_note": null,
       "question_usage": {
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "relegate",
       "answer_lemma": "relegate",
-      "matched_sense_id": 2807,
+      "matched_sense_id": 3003,
       "matched_synset_id": 15090,
       "fallback_usage_note": null,
       "question_usage": {
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "copious",
       "answer_lemma": "copious",
-      "matched_sense_id": 758,
+      "matched_sense_id": 826,
       "matched_synset_id": 216,
       "fallback_usage_note": null,
       "question_usage": {
@@ -198,7 +198,7 @@
       "needs_human_review": false,
       "answer_text": "shoddy",
       "answer_lemma": "shoddy",
-      "matched_sense_id": 3143,
+      "matched_sense_id": 3359,
       "matched_synset_id": 38230,
       "fallback_usage_note": null,
       "question_usage": {
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "mandate",
       "answer_lemma": "mandate",
-      "matched_sense_id": 2161,
+      "matched_sense_id": 2304,
       "matched_synset_id": 15269,
       "fallback_usage_note": null,
       "question_usage": {
@@ -292,7 +292,7 @@
       "needs_human_review": false,
       "answer_text": "insanitary",
       "answer_lemma": "insanitary",
-      "matched_sense_id": 1978,
+      "matched_sense_id": 2104,
       "matched_synset_id": 34854,
       "fallback_usage_note": null,
       "question_usage": {
@@ -336,12 +336,12 @@
       "question_id": "NCCU_C_111_Q08",
       "predicted_answer": "D",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "dwindling",
-      "answer_lemma": "dwindling",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb dwindle, to become gradually smaller. The candidates give only the adjective, the noun and the verb form; the nearest is sense 1248 (gradually decreasing until little remains).",
+      "answer_lemma": "dwindle",
+      "matched_sense_id": 1341,
+      "matched_synset_id": 5861,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vi",
         "collocation_in_stem": "dwindling into insignificance",
@@ -359,21 +359,21 @@
         {
           "label": "B",
           "text": "folding",
-          "lemma": "folding",
+          "lemma": "fold",
           "is_correct": false,
           "brief_note": "Bending over; fold into insignificance is not used."
         },
         {
           "label": "C",
           "text": "swelling",
-          "lemma": "swelling",
+          "lemma": "swell",
           "is_correct": false,
           "brief_note": "Growing bigger; the opposite direction."
         },
         {
           "label": "D",
           "text": "dwindling",
-          "lemma": "dwindling",
+          "lemma": "dwindle",
           "is_correct": true,
           "brief_note": "Becoming gradually smaller; dwindle into insignificance is a common collocation."
         }
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "improvise",
       "answer_lemma": "improvise",
-      "matched_sense_id": 1859,
+      "matched_sense_id": 1987,
       "matched_synset_id": 41630,
       "fallback_usage_note": null,
       "question_usage": {
@@ -435,7 +435,7 @@
       "answer_lemma": "precipitant",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "Here precipitant means something that triggers an illness or event. The candidates cover only the chemical noun (2555) and the adjective for hasty (2556).",
+      "fallback_usage_note": "Here precipitant means something that triggers an illness or event. The candidates cover only the chemical noun and the adjective for hasty.",
       "question_usage": {
         "pos_in_context": "n[C]",
         "collocation_in_stem": "a major precipitant of",
@@ -480,7 +480,7 @@
       "needs_human_review": false,
       "answer_text": "academia",
       "answer_lemma": "academia",
-      "matched_sense_id": 35,
+      "matched_sense_id": 44,
       "matched_synset_id": 77002,
       "fallback_usage_note": null,
       "question_usage": {
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "embodiment",
       "answer_lemma": "embodiment",
-      "matched_sense_id": 1307,
+      "matched_sense_id": 1399,
       "matched_synset_id": 64757,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "precarity",
       "answer_lemma": "precarity",
-      "matched_sense_id": 2549,
+      "matched_sense_id": 2719,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "identification",
       "answer_lemma": "identification",
-      "matched_sense_id": 1794,
+      "matched_sense_id": 1919,
       "matched_synset_id": 3175,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "presumably",
       "answer_lemma": "presumably",
-      "matched_sense_id": 2590,
+      "matched_sense_id": 2755,
       "matched_synset_id": 990,
       "fallback_usage_note": null,
       "question_usage": {

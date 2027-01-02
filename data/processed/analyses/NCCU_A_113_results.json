@@ -12,7 +12,7 @@
       "answer_lemma": "case in point",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "A fixed expression meaning a clear example. The nearest single-word sense is 432 (an occurrence of something).",
+      "fallback_usage_note": "A fixed expression meaning a clear example. The nearest single-word sense is \"an occurrence of something\".",
       "question_usage": {
         "pos_in_context": "phrase/idiom",
         "collocation_in_stem": "A recent case in point",
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "havoc",
       "answer_lemma": "havoc",
-      "matched_sense_id": 1741,
+      "matched_sense_id": 1866,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "pebbles",
       "answer_lemma": "pebble",
-      "matched_sense_id": 2461,
+      "matched_sense_id": 2627,
       "matched_synset_id": 79417,
       "fallback_usage_note": null,
       "question_usage": {
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "sprinkle",
       "answer_lemma": "sprinkle",
-      "matched_sense_id": 3275,
+      "matched_sense_id": 3503,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -200,7 +200,7 @@
       "answer_lemma": "silver lining",
       "matched_sense_id": null,
       "matched_synset_id": null,
-      "fallback_usage_note": "A fixed expression meaning something good in a bad situation. The nearest single-word sense is 3199 (having the lustrous sheen of silver).",
+      "fallback_usage_note": "A fixed expression meaning something good in a bad situation. The nearest single-word sense is \"having the lustrous sheen of silver\".",
       "question_usage": {
         "pos_in_context": "phrase/idiom",
         "collocation_in_stem": "The silver lining",
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "equilibrium",
       "answer_lemma": "equilibrium",
-      "matched_sense_id": 1370,
+      "matched_sense_id": 1463,
       "matched_synset_id": 97122,
       "fallback_usage_note": null,
       "question_usage": {
@@ -292,7 +292,7 @@
       "needs_human_review": false,
       "answer_text": "allocation",
       "answer_lemma": "allocation",
-      "matched_sense_id": 122,
+      "matched_sense_id": 133,
       "matched_synset_id": 20295,
       "fallback_usage_note": null,
       "question_usage": {
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "scatter",
       "answer_lemma": "scatter",
-      "matched_sense_id": 2997,
+      "matched_sense_id": 3210,
       "matched_synset_id": 33532,
       "fallback_usage_note": null,
       "question_usage": {
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "mimic",
       "answer_lemma": "mimic",
-      "matched_sense_id": 2210,
+      "matched_sense_id": 2353,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -433,7 +433,7 @@
       "needs_human_review": false,
       "answer_text": "substantially",
       "answer_lemma": "substantially",
-      "matched_sense_id": 3461,
+      "matched_sense_id": 3690,
       "matched_synset_id": 215,
       "fallback_usage_note": null,
       "question_usage": {
@@ -480,7 +480,7 @@
       "needs_human_review": false,
       "answer_text": "validation",
       "answer_lemma": "validation",
-      "matched_sense_id": 3752,
+      "matched_sense_id": 3990,
       "matched_synset_id": 3221,
       "fallback_usage_note": null,
       "question_usage": {
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "mitigate",
       "answer_lemma": "mitigate",
-      "matched_sense_id": 2248,
+      "matched_sense_id": 2391,
       "matched_synset_id": 17540,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "conceived",
       "answer_lemma": "conceive",
-      "matched_sense_id": 618,
+      "matched_sense_id": 681,
       "matched_synset_id": 28179,
       "fallback_usage_note": null,
       "question_usage": {
@@ -594,7 +594,7 @@
         {
           "label": "B",
           "text": "reconciled",
-          "lemma": "reconciled",
+          "lemma": "reconcile",
           "is_correct": false,
           "brief_note": "Made friendly again; does not fit a painting."
         },
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "embark",
       "answer_lemma": "embark",
-      "matched_sense_id": 1301,
+      "matched_sense_id": 1393,
       "matched_synset_id": 7675,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "provocative",
       "answer_lemma": "provocative",
-      "matched_sense_id": 2669,
+      "matched_sense_id": 2832,
       "matched_synset_id": 31764,
       "fallback_usage_note": null,
       "question_usage": {

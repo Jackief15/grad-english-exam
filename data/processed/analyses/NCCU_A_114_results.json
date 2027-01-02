@@ -10,7 +10,7 @@
       "needs_human_review": false,
       "answer_text": "ubiquitous",
       "answer_lemma": "ubiquitous",
-      "matched_sense_id": 3681,
+      "matched_sense_id": 3919,
       "matched_synset_id": 31105,
       "fallback_usage_note": null,
       "question_usage": {
@@ -57,7 +57,7 @@
       "needs_human_review": false,
       "answer_text": "construction",
       "answer_lemma": "construction",
-      "matched_sense_id": 710,
+      "matched_sense_id": 774,
       "matched_synset_id": 17615,
       "fallback_usage_note": null,
       "question_usage": {
@@ -104,7 +104,7 @@
       "needs_human_review": false,
       "answer_text": "skillful",
       "answer_lemma": "skillful",
-      "matched_sense_id": 3216,
+      "matched_sense_id": 3440,
       "matched_synset_id": 36548,
       "fallback_usage_note": null,
       "question_usage": {
@@ -151,7 +151,7 @@
       "needs_human_review": false,
       "answer_text": "diligently",
       "answer_lemma": "diligently",
-      "matched_sense_id": 1099,
+      "matched_sense_id": 1187,
       "matched_synset_id": 6866,
       "fallback_usage_note": null,
       "question_usage": {
@@ -198,7 +198,7 @@
       "needs_human_review": false,
       "answer_text": "evade",
       "answer_lemma": "evade",
-      "matched_sense_id": 1408,
+      "matched_sense_id": 1501,
       "matched_synset_id": 16100,
       "fallback_usage_note": null,
       "question_usage": {
@@ -245,7 +245,7 @@
       "needs_human_review": false,
       "answer_text": "redundant",
       "answer_lemma": "redundant",
-      "matched_sense_id": 2758,
+      "matched_sense_id": 2954,
       "matched_synset_id": 27460,
       "fallback_usage_note": null,
       "question_usage": {
@@ -289,12 +289,12 @@
       "question_id": "NCCU_A_114_Q07",
       "predicted_answer": "D",
       "confidence": "high",
-      "needs_human_review": true,
+      "needs_human_review": false,
       "answer_text": "dominated",
-      "answer_lemma": "dominated",
-      "matched_sense_id": null,
-      "matched_synset_id": null,
-      "fallback_usage_note": "Here it is the verb dominate, to be the largest or most important group in something. The candidates give only adjective senses and the verb form; the nearest is sense 1220 (controlled by superior power).",
+      "answer_lemma": "dominate",
+      "matched_sense_id": 1310,
+      "matched_synset_id": 42466,
+      "fallback_usage_note": null,
       "question_usage": {
         "pos_in_context": "vt",
         "collocation_in_stem": "a profession dominated by women",
@@ -305,7 +305,7 @@
         {
           "label": "A",
           "text": "revised",
-          "lemma": "revised",
+          "lemma": "revise",
           "is_correct": false,
           "brief_note": "Changed or corrected; does not show that most were women."
         },
@@ -319,14 +319,14 @@
         {
           "label": "C",
           "text": "reduced",
-          "lemma": "reduced",
+          "lemma": "reduce",
           "is_correct": false,
           "brief_note": "Made smaller; does not show that most were women."
         },
         {
           "label": "D",
           "text": "dominated",
-          "lemma": "dominated",
+          "lemma": "dominate",
           "is_correct": true,
           "brief_note": "Having one group as the largest or strongest part; dominated by is the pattern."
         }
@@ -339,7 +339,7 @@
       "needs_human_review": false,
       "answer_text": "prestigious",
       "answer_lemma": "prestigious",
-      "matched_sense_id": 2587,
+      "matched_sense_id": 2752,
       "matched_synset_id": 32953,
       "fallback_usage_note": null,
       "question_usage": {
@@ -386,7 +386,7 @@
       "needs_human_review": false,
       "answer_text": "unsightly",
       "answer_lemma": "unsightly",
-      "matched_sense_id": 3741,
+      "matched_sense_id": 3979,
       "matched_synset_id": 4816,
       "fallback_usage_note": null,
       "question_usage": {
@@ -433,7 +433,7 @@
       "needs_human_review": false,
       "answer_text": "overtake",
       "answer_lemma": "overtake",
-      "matched_sense_id": 2432,
+      "matched_sense_id": 2586,
       "matched_synset_id": null,
       "fallback_usage_note": null,
       "question_usage": {
@@ -480,7 +480,7 @@
       "needs_human_review": false,
       "answer_text": "crisis",
       "answer_lemma": "crisis",
-      "matched_sense_id": 828,
+      "matched_sense_id": 896,
       "matched_synset_id": 97116,
       "fallback_usage_note": null,
       "question_usage": {
@@ -527,7 +527,7 @@
       "needs_human_review": false,
       "answer_text": "embrace",
       "answer_lemma": "embrace",
-      "matched_sense_id": 1313,
+      "matched_sense_id": 1405,
       "matched_synset_id": 12959,
       "fallback_usage_note": null,
       "question_usage": {
@@ -574,7 +574,7 @@
       "needs_human_review": false,
       "answer_text": "strike",
       "answer_lemma": "strike",
-      "matched_sense_id": 3386,
+      "matched_sense_id": 3614,
       "matched_synset_id": 22816,
       "fallback_usage_note": null,
       "question_usage": {
@@ -621,7 +621,7 @@
       "needs_human_review": false,
       "answer_text": "bilateral",
       "answer_lemma": "bilateral",
-      "matched_sense_id": 260,
+      "matched_sense_id": 271,
       "matched_synset_id": 32438,
       "fallback_usage_note": null,
       "question_usage": {
@@ -668,7 +668,7 @@
       "needs_human_review": false,
       "answer_text": "vulnerable",
       "answer_lemma": "vulnerable",
-      "matched_sense_id": 3799,
+      "matched_sense_id": 4037,
       "matched_synset_id": 40811,
       "fallback_usage_note": null,
       "question_usage": {

@@ -70,6 +70,19 @@ WALKABLE_RELTYPES = {
     "etymologically_related_to",
 }
 
+# "X comes from Y", as opposed to etymologically_related_to, which only says that the entry mentions Y:
+# a cognate, a contrast, another word of the family, or sometimes the real source of an undocumented form.
+ANCESTRAL_RELTYPES = {
+    "inherited_from",
+    "borrowed_from",
+    "derived_from",
+    "learned_borrowing_from",
+    "semi_learned_borrowing_from",
+    "unadapted_borrowing_from",
+}
+ENGLISH_STAGES = {"English", "Middle English", "Old English"}
+NATIVE_LANGS = {"Old English", "Proto-West Germanic", "Proto-Germanic"}
+
 # Productive Latinate suffixes that may remain on the English surface word when etymology-db
 # records the classical participle/noun directly without an explicit suffix edge.
 SURFACE_SUFFIX_RULES: list[tuple[str, str]] = [
@@ -221,6 +234,22 @@ def normalize_classical_lemma(lang: str, term: str) -> tuple[str, str]:
     return lang_norm, t
 
 
+def latin_verb_lemmas(infinitive: str) -> list[str]:
+    """Dictionary forms an accent-stripped infinitive may belong to, likeliest first (cavere -> caveo, not cavo)."""
+    stem = infinitive[:-3]
+    if infinitive in ("fugere", "rapere", "cupere", "sapere", "fodere"):
+        return [stem + "io"]
+    if infinitive.endswith("ere") and stem:
+        return [stem + "eo", stem + "o", stem + "io"]
+    if infinitive.endswith("are") and stem:
+        return [stem + "o"]
+    if infinitive.endswith("ire") and stem:
+        return [stem + "io"]
+    if infinitive.endswith("ari") and stem:
+        return [stem + "or"]
+    return []
+
+
 def lookup_etym_rows(cur: sqlite3.Cursor, lang: str, term: str) -> list[tuple]:
     """Fetch etymology-db rows for (lang, term), with accent-stripped and Latin verb-stem fallbacks."""
     rows = cur.execute(
@@ -243,12 +272,7 @@ def lookup_etym_rows(cur: sqlite3.Cursor, lang: str, term: str) -> list[tuple]:
         low = stripped.lower()
         if low in LATIN_STEM_CANONICAL:
             candidates.append(LATIN_STEM_CANONICAL[low])
-        if low.endswith("ere"):
-            candidates.extend([low[:-3] + "o", low[:-3] + "io", low[:-3] + "eo"])
-        elif low.endswith("are"):
-            candidates.append(low[:-3] + "o")
-        elif low.endswith("ire"):
-            candidates.append(low[:-3] + "io")
+        candidates.extend(latin_verb_lemmas(low))
 
     seen = set()
     for lg in lookup_langs:
@@ -266,6 +290,35 @@ def lookup_etym_rows(cur: sqlite3.Cursor, lang: str, term: str) -> list[tuple]:
             if rows:
                 return rows
     return []
+
+
+def first_etymology(lang: str, rows: list[tuple]) -> list[tuple]:
+    """Keep only the first etymology of an English entry.
+
+    etymology-db merges all same-spelled words of a language into one entry and drops the "Etymology 1/2"
+    headings, but keeps the page order. A new word has begun when the chain jumps back to Middle English,
+    or when a word already traced to Proto-Germanic is suddenly taken from Latin, Greek or French.
+    """
+    if lang not in ENGLISH_STAGES:
+        return rows
+    reached_source = native_root = useful = borrowed = False
+    native_group = None
+    for i, (rt, rl, rterm, _rtid, _pos, _gt, pt, _ppos) in enumerate(rows):
+        if rt not in ANCESTRAL_RELTYPES or not rterm:
+            continue
+        if rl == "Middle English" and reached_source:
+            # A first word from elsewhere (compound "enclosure", from Malay) says nothing about Latin or native parts
+            return rows[:i] if useful else first_etymology(lang, rows[i:])
+        if native_root and rl in CLASSICAL_LANGS and (pt is None or pt != native_group):
+            return rows[:i]
+        if rl in CLASSICAL_LANGS or rl in NATIVE_LANGS:
+            useful = True
+        borrowed = borrowed or rl in CLASSICAL_LANGS
+        if rl == "Proto-Germanic" and not borrowed:  # French words of Frankish origin stay French
+            native_root, native_group = True, pt
+        if rl not in ENGLISH_STAGES or rl == "Old English":
+            reached_source = True
+    return rows
 
 
 def is_prefix_token(token: str, reltype: str) -> bool:
@@ -669,6 +722,26 @@ def suffix_compatible_with_word(word: str, skey: str, word_pos_set: set[str]) ->
     return any(p in tail for p in patterns)
 
 
+def suffix_is_part_of_root(word: str, end: str, roots: list[dict[str, str]], ancestors: list[tuple[str, str, float]]) -> bool:
+    """Tell a real suffix from a word ending that belongs to the root (con-sent, com-pile, criter-ion)."""
+    if end == "ise" and word.endswith(("mise", "vise", "prise", "cise", "guise", "spise")):
+        return True
+    if end in ("ent", "ant") and word.endswith("ment") or end == "ist" and word.endswith("sist"):
+        return True
+    greek_endings = {"al": ("αλον", "αλος", "αλλος"), "ile": ("ιλος",), "ion": ("ιον",)}.get(end, ())
+    if greek_endings and any("Greek" in lang and strip_accents(term).endswith(greek_endings) for lang, term, _d in ancestors):
+        return True
+    if end not in ("ent", "ant", "ile", "ive", "ure", "al"):
+        return False
+    for root in roots:
+        lang, lemma = root["key"].split(":", 1)
+        stem = re.sub(r"(io|eo|or|us|um|is|o|a)$", "", lemma) if lang == "latin" else ""
+        at = word.find(stem) if len(stem) >= 3 else -1
+        if at >= 0 and at + len(stem) > len(word) - len(end):
+            return True
+    return False
+
+
 def analyze_word_morphology(
     word: str,
     etym_cur: sqlite3.Cursor,
@@ -699,6 +772,8 @@ def analyze_word_morphology(
     def add_prefix(raw_token: str, lang: str, source: str) -> None:
         norm = clean_morpheme_token(raw_token)
         key = PREFIX_ALIAS_MAP.get(norm)
+        if key == "bi-" and lang in ENGLISH_STAGES and lang != "English":
+            key = "be-"  # Old and Middle English bi- is be-, not Latin bi- "two"
         if not key:
             return
         if key in seen_prefix_keys:
@@ -743,7 +818,14 @@ def analyze_word_morphology(
 
     def add_root(lang: str, raw_term: str, source: str) -> None:
         lang_norm, lemma = normalize_classical_lemma(lang, raw_term)
-        if not lemma or len(lemma) < 2:
+        if lang_norm == "latin" and (lang_norm, lemma) not in ROOT_FAMILY_GLOSSARY:
+            for verb in latin_verb_lemmas(lemma):  # file infinitives under the verb: cavere -> caveo
+                if etym_cur.execute("SELECT 1 FROM etym WHERE lang = 'Latin' AND term = ? LIMIT 1", (verb,)).fetchone():
+                    lemma = raw_term = LATIN_STEM_CANONICAL.get(verb, verb)
+                    break
+        if len(lemma or "") < 2 or not any(ch.isalpha() for ch in lemma):  # some source rows hold only "()"
+            return
+        if lemma == "cum":  # the preposition behind the prefix com-
             return
         # Avoid accidentally recording a pure prefix/suffix or the English word itself as classical root
         if clean_morpheme_token(raw_term) in PREFIX_ALIAS_MAP or clean_morpheme_token(raw_term) in SUFFIX_ALIAS_MAP:
@@ -847,7 +929,7 @@ def analyze_word_morphology(
     for idx, stem in enumerate(en_stems):
         queue.append(("English", stem, 0 if idx == 0 else 1, "direct" if idx == 0 else f"stem:{stem}"))
 
-    classical_candidates: list[tuple[str, str, int]] = []
+    classical_candidates: list[tuple[str, str, float]] = []
     affix_components_found = False
 
     while queue:
@@ -857,7 +939,7 @@ def analyze_word_morphology(
             continue
         visited_nodes.add(norm_key)
 
-        rows = lookup_etym_rows(etym_cur, lang, term)
+        rows = first_etymology(lang, lookup_etym_rows(etym_cur, lang, term))
         if not rows:
             continue
 
@@ -965,27 +1047,32 @@ def analyze_word_morphology(
         # 2. If a node already has direct ancestral edges (inherited_from / borrowed_from / derived_from)
         #    to a classical language, NEVER follow cross-language `etymologically_related_to` edges on that node
         #    (fixes Old French 'grief' inherited_from Latin 'gravis' vs sideways etymologically_related_to 'levis').
-        # 3. Only descend into Middle English when no direct classical ancestor is already listed.
-        DIRECT_ANCESTRAL_RELS = {
-            "inherited_from",
-            "borrowed_from",
-            "derived_from",
-            "learned_borrowing_from",
-            "semi_learned_borrowing_from",
-            "unadapted_borrowing_from",
-        }
+        # 3. A word that has an origin of its own does not come from the words its entry merely mentions
+        #    (Latin habeō mentions capiō; English kin, from Old English cynn, mentions Latin genus).
+        # 4. Only descend into Middle English when no direct classical ancestor is already listed.
         has_direct_classical = any(
-            rl in CLASSICAL_LANGS and rt in DIRECT_ANCESTRAL_RELS and group_types.get(pt) != "group_related_root"
+            rl in CLASSICAL_LANGS and rt in ANCESTRAL_RELTYPES and group_types.get(pt) != "group_related_root"
             for rt, rl, rterm, _rtid, _pos, _gt, pt, _ppos in rows
             if rterm and rl
         )
+        if lang in ENGLISH_STAGES:
+            has_own_origin = not has_direct_classical and any(
+                rt in ANCESTRAL_RELTYPES and rl in NATIVE_LANGS for rt, rl, *_ in rows
+            )
+        else:
+            has_own_origin = bool(affix_items) or any(rt in ANCESTRAL_RELTYPES and rterm for rt, _rl, rterm, *_ in rows)
         if depth < 4 and not is_prefix_token(term, "") and not is_suffix_token(term, ""):
             cur_norm_lang, cur_norm_lem = normalize_classical_lemma(lang, term)
             cur_is_terminal_root = (cur_norm_lang, cur_norm_lem) in ROOT_FAMILY_GLOSSARY and lang in CLASSICAL_LANGS
             if not cur_is_terminal_root:
+                before: tuple[str, str] | None = None  # the classical ancestor named just before a mention
+                step = 0.0  # within one entry, each further ancestor is a little older than the one before
+                past_prehistory = False
                 for rt, rl, rterm, _rtid, _pos, _gt, pt, _ppos in rows:
                     if not rterm or not rl:
                         continue
+                    if rt in ANCESTRAL_RELTYPES and rl in ("Proto-Indo-European", "Proto-Italic"):
+                        past_prehistory = True  # mentions from here on are cognates
                     if rt not in WALKABLE_RELTYPES:
                         continue
                     # Skip sideways cognate / related-word clusters
@@ -993,6 +1080,8 @@ def analyze_word_morphology(
                         continue
                     # Never queue a prefix or suffix node for upstream expansion
                     if is_prefix_token(rterm, rt) or is_suffix_token(rterm, rt):
+                        continue
+                    if rt == "etymologically_related_to" and (has_own_origin or past_prehistory):
                         continue
                     if rl in CLASSICAL_LANGS:
                         # When a non-Latin node (e.g. Old French 'grief') already has a direct inherited/borrowed/derived
@@ -1009,7 +1098,28 @@ def analyze_word_morphology(
                             t_b = strip_accents(rterm).lower()
                             if len(t_b) > len(t_a) + 3 or (t_a[:2] != t_b[:2] and t_b not in LATIN_STEM_CANONICAL):
                                 continue
-                        classical_candidates.append((rl, rterm, depth + 1))
+                        # "From Latin optiō, from optō": the word mentioned next is the base of the one before
+                        is_base = (
+                            rt == "etymologically_related_to"
+                            and before is not None
+                            and before[0] == rl
+                            and strip_accents(before[1]).lower()[:2] == strip_accents(rterm).lower()[:2]
+                        )
+                        if rt in ANCESTRAL_RELTYPES:
+                            step += 0.01
+                            before = (rl, rterm)
+                        if rt in ANCESTRAL_RELTYPES:
+                            age = step
+                        elif (
+                            "Latin" in lang
+                            and "Latin" in rl
+                            and len(rterm) <= len(term)
+                            and strip_accents(term).lower()[:3] == strip_accents(rterm).lower()[:3]
+                        ):
+                            age = 0.5  # a Latin word without an origin of its own names its base: petītiō -> petō
+                        else:
+                            age = step + 0.005 if is_base else 0
+                        classical_candidates.append((rl, rterm, depth + 1 + age))
                         queue.append((rl, rterm, depth + 1, origin_tag))
                     elif not has_direct_classical and rl in ("Middle English", "Old English") and rt in ("inherited_from", "derived_from") and depth < 2:
                         queue.append((rl, rterm, depth + 1, origin_tag))
@@ -1019,14 +1129,14 @@ def analyze_word_morphology(
     if not roots and not compounds:
         # Prefer known Latin/Greek root families first, else deepest Latin/Greek ancestor
         prioritized = []
-        for rl, rterm, d in classical_candidates:
+        for order, (rl, rterm, d) in enumerate(classical_candidates):
             ln, lem = normalize_classical_lemma(rl, rterm)
             in_gloss = (ln, lem) in ROOT_FAMILY_GLOSSARY
             is_core_lang = rl in ("Latin", "Ancient Greek")
-            prioritized.append((0 if in_gloss else 1, 0 if is_core_lang else 1, -d, rl, rterm))
+            prioritized.append((0 if in_gloss else 1, 0 if is_core_lang else 1, -d, order, rl, rterm))
         prioritized.sort()
         if prioritized:
-            _g, _c, _d, rl, rterm = prioritized[0]
+            *_rank, rl, rterm = prioritized[0]
             add_root(rl, rterm, f"etymology-db (ancestor {rl}:{rterm})")
 
     # 5) Check for a classical prefix omitted in a Latin entry (e.g., Latin:recipio -> capio)
@@ -1049,10 +1159,15 @@ def analyze_word_morphology(
             if prefixes:
                 break
 
+    if word.endswith(("ary", "ory")) and {"-y", "-ary/-ory"} <= seen_suffix_keys:
+        suffixes = [s for s in suffixes if s["key"] != "-y"]  # advis-ory, not advis-or-y
+
     # 6) Check productive English Latinate suffix if word clearly carries one not yet captured
     if roots and not suffixes:
         for end, skey in SURFACE_SUFFIX_RULES:
-            if word.endswith(end) and len(word) - len(end) >= 4:
+            if word.endswith(end) and len(word) - len(end) >= (3 if end == "ment" else 4):
+                if suffix_is_part_of_root(word, end, roots, classical_candidates):
+                    continue
                 # Guard: '-eive' (conceive, perceive, receive, deceive) is the Latin root -cipere/-capere, NOT suffix -ive
                 if end == "ive" and word.endswith("eive"):
                     continue
@@ -1096,6 +1211,8 @@ def analyze_word_morphology(
             roots = gloss_roots[:2]
         else:
             roots = roots[:2]
+
+    compounds = [c.split("#", 1)[0] for c in compounds]  # "lay#Etymology 3" -> "lay"
 
     return {
         "morphology_type": morph_type,

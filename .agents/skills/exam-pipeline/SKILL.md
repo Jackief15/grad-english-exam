@@ -15,7 +15,7 @@ Order matters: the vocabulary database is built from the imported questions, and
 |---|---|---|---|
 | 1 | Transcribe | skill `exam-transcriber`, steps 1–4 | `check_transcription.py` shows no `ERROR`, and every `CHECK` was settled from the image |
 | 2 | Import | `python3 src/build_exam_import.py` | question count rises by exactly the new questions |
-| 3 | Add the new words | `python3 src/build_site_data.py` | new words appear in `vocab_master.sqlite` |
+| 3 | Settle verb questions, add the new words | skill `exam-vocab-analyzer`, step 0 | every question that `verbs` lists was judged; new words appear in `vocab_master.sqlite`, verb questions as base verbs |
 | 4 | Solve | skill `exam-vocab-analyzer`, steps 1–3 | `check_results.py` shows no `ERROR`; import reports N/N |
 | 5 | Rebuild with analyses | `python3 src/build_site_data.py` | no `WARNING` lines |
 | 6 | Verify | `python3 .agents/skills/exam-pipeline/scripts/verify_build.py` | no `ERROR`, and every `CHECK` is explained |
@@ -38,7 +38,7 @@ Do only the stages the user asked for. If they name one stage, check that the ea
 Commit or push only when the user asks. The site is public, and GitHub Pages serves `main` from the repository root.
 
 1. `git fetch`, then confirm that `main` is not behind `origin/main`.
-2. Stage files by name, never `git add -A`. Usually: the new `data/processed/past_exams/<id>.md`, `answers.csv`, `exam_questions.json`, `exam_questions.sqlite`, `data/processed/analyses/<id>_results.json`, `data/processed/root_review.csv`, `data/processed/root_review_manual.csv`, `src/word_part_corrections.json`, `data/processed/vocab_master.sqlite`, `assets/vocab_data.json`.
+2. Stage files by name, never `git add -A`. Usually: the new `data/processed/past_exams/<id>.md`, `answers.csv`, `exam_questions.json`, `exam_questions.sqlite`, `data/processed/analyses/<id>_results.json`, `data/processed/root_review.csv`, `data/processed/root_review_manual.csv`, `src/word_part_corrections.json`, `data/processed/verb_questions.json`, `data/processed/vocab_master.sqlite`, `assets/vocab_data.json`.
 3. Read `git diff --cached --stat`, commit, push.
 4. Deployment takes a minute or two. Compare `https://jackief15.github.io/grad-english-exam/assets/vocab_data.json` with the committed file before saying it is live.
 

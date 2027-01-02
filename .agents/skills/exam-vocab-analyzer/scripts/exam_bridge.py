@@ -1,6 +1,7 @@
 """Track B bridge between exam_questions.sqlite and Track A vocabulary SQLite.
 
 Commands:
+  verbs    - List questions whose options are all verb forms, or record that they test the base verbs (--set).
   prepare  - Export unanswered/targeted exam questions with grounded candidate senses from Track A DB.
   import   - Validate LLM analysis JSON against Track A senses & exam_questions, then store in SQLite.
   summary  - Print Track B analysis stats and cross-question links (same sense / same synset / same root).
@@ -15,6 +16,49 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_OEWN = Path(__file__).resolve().parents[4] / "data" / "raw" / "oewn-base-2026-sqlite-3.1.0.sqlite"
+# {question_id: {option label: base verb}}, read by `prepare` and by src/build_site_data.py
+VERB_QUESTIONS = Path(__file__).resolve().parents[4] / "data" / "processed" / "verb_questions.json"
+
+
+def load_verb_questions() -> dict[str, dict[str, str]]:
+    return json.loads(VERB_QUESTIONS.read_text(encoding="utf-8")) if VERB_QUESTIONS.exists() else {}
+
+
+def verb_base(text: str, oewn_cur: sqlite3.Cursor) -> str | None:
+    """Base form of a one-word verb form ('enhanced' -> 'enhance', 'hit' -> 'hit'), or None if it cannot be a verb."""
+    form = text.strip().lower()
+    if not re.fullmatch(r"[a-z]+(-[a-z]+)?", form):
+        return None
+
+    def is_verb(word: str) -> bool:
+        return bool(
+            oewn_cur.execute(
+                "SELECT 1 FROM words w JOIN lexes l ON l.wordid = w.wordid WHERE w.word = ? AND l.posid = 'v' LIMIT 1", (word,)
+            ).fetchone()
+        )
+
+    row = oewn_cur.execute(
+        """
+        SELECT w.word FROM morphs m JOIN lexes_morphs lm ON lm.morphid = m.morphid JOIN words w ON w.wordid = lm.wordid
+        WHERE m.morph = ? AND lm.posid = 'v' ORDER BY w.word = m.morph DESC, LENGTH(w.word) DESC LIMIT 1
+        """,
+        (form,),
+    ).fetchone()
+    if row:
+        return row[0].lower()
+
+    candidates: list[str] = []
+    for ending in ("ed", "ing", "es", "s"):
+        if form.endswith(ending) and len(form) - len(ending) >= 2 and not (ending == "s" and form.endswith("ss")):
+            stem = form[: -len(ending)]
+            if ending in ("ed", "es") and stem.endswith("i"):
+                candidates.append(stem[:-1] + "y")
+            if ending in ("ed", "ing"):
+                candidates.append(stem + "e")  # before the bare stem: hoped -> hope, not hop (that is hopped)
+            candidates.append(stem)
+            if ending in ("ed", "ing") and len(stem) > 2 and stem[-1] == stem[-2]:
+                candidates.append(stem[:-1])
+    return next((c for c in [*candidates, form] if is_verb(c)), None)
 
 
 def lemmatize_option(text: str, vocab_words: set[str], oewn_cur: sqlite3.Cursor | None) -> str:
@@ -98,7 +142,8 @@ def ensure_track_b_tables(conn: sqlite3.Connection) -> None:
             collocation_in_stem TEXT NOT NULL,
             context_cue TEXT NOT NULL,
             trap_type TEXT NOT NULL,
-            created_at TEXT DEFAULT CURRENT_TIMESTAMP
+            created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+            matched_definition TEXT
         );
 
         CREATE TABLE IF NOT EXISTS question_option_analyses (
@@ -116,6 +161,9 @@ def ensure_track_b_tables(conn: sqlite3.Connection) -> None:
         CREATE INDEX IF NOT EXISTS idx_qa_synset ON question_analyses(matched_synset_id);
         """
     )
+    # Senses without a synset_id are found again by their text, because sense ids shift when words are added or changed
+    if "matched_definition" not in {r[1] for r in conn.execute("PRAGMA table_info(question_analyses)")}:
+        conn.execute("ALTER TABLE question_analyses ADD COLUMN matched_definition TEXT")
     conn.commit()
 
 
@@ -129,6 +177,42 @@ def extract_cloze_excerpt(passage_text: str, q_num: int, window: int = 380) -> s
     prefix = "..." if start > 0 else ""
     suffix = "..." if end < len(passage_text) else ""
     return prefix + passage_text[start:end].strip() + suffix
+
+
+def cmd_verbs(args: argparse.Namespace) -> None:
+    exam_conn = sqlite3.connect(f"{Path(args.exam_db).resolve().as_uri()}?mode=ro", uri=True)
+    oewn_cur = sqlite3.connect(args.oewn_db).cursor()
+    known = load_verb_questions()
+
+    def options_of(qid: str) -> list[tuple[str, str]]:
+        return exam_conn.execute("SELECT label, text FROM exam_options WHERE question_id = ? ORDER BY label", (qid,)).fetchall()
+
+    if args.set:
+        for qid in args.set:
+            options = options_of(qid)
+            bases = {label: verb_base(text, oewn_cur) for label, text in options}
+            if not options or None in bases.values():
+                raise SystemExit(f"{qid}: not every option is a verb form: {dict(options)} -> {bases}. Nothing was saved.")
+            known[qid] = bases
+        lines = [f"  {json.dumps(q)}: {json.dumps(v)}" for q, v in sorted(known.items())]
+        VERB_QUESTIONS.write_text("{\n" + ",\n".join(lines) + "\n}\n", encoding="utf-8")
+        print(f"Recorded {len(args.set)} question(s) in {VERB_QUESTIONS.name}. Rebuild with src/build_site_data.py, then run prepare.")
+        return
+
+    rows = exam_conn.execute(
+        f"SELECT id, stem FROM exam_questions WHERE section_type = ? AND exam_id IN ({','.join('?' * len(args.exam_id))}) ORDER BY exam_id, number",
+        (args.section, *args.exam_id),
+    ).fetchall()
+    shown = 0
+    for qid, stem in rows:
+        options = options_of(qid)
+        bases = [verb_base(text, oewn_cur) for _, text in options]
+        if None in bases or all(b == text.strip().lower() for b, (_, text) in zip(bases, options)):
+            continue
+        shown += 1
+        print(f"{qid}{'  [recorded]' if qid in known else ''}: {stem or '(cloze)'}")
+        print("   " + "  ".join(f"({label}) {text} -> {base}" for (label, text), base in zip(options, bases)))
+    print(f"{shown} of {len(rows)} questions have only verb forms as options. Record the ones that test the verbs with --set.")
 
 
 def cmd_prepare(args: argparse.Namespace) -> None:
@@ -159,6 +243,9 @@ def cmd_prepare(args: argparse.Namespace) -> None:
     if args.section:
         where_clauses.append("q.section_type = ?")
         params.append(args.section)
+    if args.question_id:
+        where_clauses.append(f"q.id IN ({','.join('?' * len(args.question_id))})")
+        params += args.question_id
     if args.exam_id:
         where_clauses.append("q.exam_id = ?")
         params.append(args.exam_id)
@@ -178,6 +265,7 @@ def cmd_prepare(args: argparse.Namespace) -> None:
 
     questions_out = []
     missing_lemmas: set[str] = set()
+    verb_questions = load_verb_questions()
 
     for qid, exam_id, qnum, sec_type, stem, passage_id, official_ans, passage_text in q_rows:
         opt_rows = exam_conn.execute(
@@ -185,9 +273,16 @@ def cmd_prepare(args: argparse.Namespace) -> None:
             (qid,),
         ).fetchall()
 
+        # Base verbs, only when every option is a verb form; lets check_results.py catch an unrecorded verb question
+        bases = [verb_base(text, oewn_cur) if oewn_cur else None for _, text in opt_rows]
+        if None in bases:
+            bases = [None] * len(opt_rows)
+
         options_out = []
-        for label, otext in opt_rows:
-            lemma = linked.get((qid, label)) or lemmatize_option(otext, vocab_words, oewn_cur)
+        for (label, otext), base in zip(opt_rows, bases):
+            lemma = verb_questions.get(qid, {}).get(label) or linked.get((qid, label)) or lemmatize_option(otext, vocab_words, oewn_cur)
+            if base and verb_base(lemma, oewn_cur) == lemma:
+                base = lemma  # already a plain verb, perhaps another spelling (lambast / lambaste)
             senses_rows = vocab_conn.execute(
                 """
                 SELECT s.id, s.synset_id, s.pos, s.grammar_tags, s.sensenum, s.tagcount, s.definition, s.source
@@ -222,6 +317,7 @@ def cmd_prepare(args: argparse.Namespace) -> None:
                     "label": label,
                     "text": otext,
                     "lemma": lemma,
+                    "verb_base": base,
                     "candidate_senses": candidate_senses,
                 }
             )
@@ -297,11 +393,12 @@ def cmd_import(args: argparse.Namespace) -> None:
             errors.append(f"[{qid}] predicted_answer '{pred}' not in options {sorted(valid_labels)}")
             continue
 
+        definition = None
         # Strictly verify matched_sense_id against Track A vocabulary SQLite
         if sense_id is not None:
             s_row = vocab_conn.execute(
                 """
-                SELECT s.synset_id, w.word
+                SELECT s.synset_id, w.word, s.definition
                 FROM senses s
                 JOIN words w ON w.id = s.word_id
                 WHERE s.id = ?
@@ -311,7 +408,7 @@ def cmd_import(args: argparse.Namespace) -> None:
             if not s_row:
                 errors.append(f"[{qid}] matched_sense_id={sense_id} does not exist in Track A senses")
                 continue
-            db_synset_id, db_word = s_row
+            db_synset_id, db_word, definition = s_row
             if db_word.lower() != ans_lemma:
                 errors.append(
                     f"[{qid}] matched_sense_id={sense_id} belongs to '{db_word}', not answer_lemma='{ans_lemma}'"
@@ -331,8 +428,9 @@ def cmd_import(args: argparse.Namespace) -> None:
             INSERT OR REPLACE INTO question_analyses (
                 question_id, model_name, predicted_answer, confidence, needs_human_review,
                 answer_text, answer_lemma, matched_sense_id, matched_synset_id,
-                fallback_usage_note, pos_in_context, collocation_in_stem, context_cue, trap_type
-            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                fallback_usage_note, pos_in_context, collocation_in_stem, context_cue, trap_type,
+                matched_definition
+            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
             """,
             (
                 qid,
@@ -349,6 +447,7 @@ def cmd_import(args: argparse.Namespace) -> None:
                 usage.get("collocation_in_stem", ""),
                 usage.get("context_cue", ""),
                 usage.get("trap_type", "context_logic"),
+                definition,
             ),
         )
 
@@ -429,12 +528,21 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Track B Exam Vocabulary Analyzer Bridge")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
+    p_verbs = sub.add_parser("verbs", help="List or record questions that test the base verbs")
+    p_verbs.add_argument("--exam-db", required=True)
+    p_verbs.add_argument("--oewn-db", default=str(DEFAULT_OEWN))
+    p_verbs.add_argument("--section", default="vocabulary")
+    group = p_verbs.add_mutually_exclusive_group(required=True)
+    group.add_argument("--exam-id", nargs="+", help="list the candidates in these exams")
+    group.add_argument("--set", nargs="+", metavar="QUESTION_ID", help="record these questions as testing verbs")
+
     p_prep = sub.add_parser("prepare", help="Prepare grounded batch payload for LLM")
     p_prep.add_argument("--exam-db", required=True)
     p_prep.add_argument("--vocab-db", required=True)
     p_prep.add_argument("--oewn-db", default=str(DEFAULT_OEWN))
     p_prep.add_argument("--section", default="vocabulary", help="vocabulary, cloze, etc. (empty for all)")
     p_prep.add_argument("--exam-id", default=None)
+    p_prep.add_argument("--question-id", nargs="+", default=None, help="only these questions")
     p_prep.add_argument("--limit", type=int, default=10)
     p_prep.add_argument("--include-analyzed", action="store_true")
     p_prep.add_argument("--out", required=True)
@@ -449,7 +557,9 @@ def main() -> None:
     p_sum.add_argument("--vocab-db", required=True)
 
     args = parser.parse_args()
-    if args.cmd == "prepare":
+    if args.cmd == "verbs":
+        cmd_verbs(args)
+    elif args.cmd == "prepare":
         cmd_prepare(args)
     elif args.cmd == "import":
         cmd_import(args)

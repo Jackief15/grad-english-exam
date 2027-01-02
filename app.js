@@ -6,13 +6,13 @@
     data: null,
     examLookup: {},
     morphemeLookup: { prefix: {}, root: {}, suffix: {} },
-    activeTab: "root",          // "root" | "prefix" | "suffix" | "words"
+    activeTab: "words",         // "words" | "root" | "prefix" | "suffix"
     query: "",
     rootMultiOnly: true,        // Default to showing multi-word root families first
     selectedExams: new Set(),   // Empty = all papers; non-empty = selected exam ids (school × year matrix)
+    selectedLevels: new Set(),  // Imported reference-list levels (5, 6), picked like a school but without years
     matrixOpen: window.innerWidth > 980, // School × year matrix panel
     levelBuckets: { L14: true, L56: true, NONE: true }, // Independent include/exclude toggles across ALL tabs
-    answerOnly: false,          // In All Words tab: show only past-exam inferred-answer words
     showAllAnswers: false,      // Practice mode (false) vs Study mode (true)
     revealedQids: new Set(),    // Individual questions manually revealed in Practice mode
     selectedWord: null,
@@ -28,7 +28,7 @@
     context_logic: "語境邏輯",
   };
 
-  const DATA_VERSION = "20270102-2";
+  const DATA_VERSION = "20270102-6";
 
   const els = {
     metaScope: document.getElementById("meta-scope"),
@@ -62,6 +62,33 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function formatSuffixPos(posEffect) {
+    if (!posEffect) return "";
+    return posEffect
+      .split("/")
+      .map((p) => {
+        const t = p.trim().toLowerCase().replace(/\.$/, "");
+        if (t === "n") return "N";
+        if (t === "v") return "V";
+        if (t === "adj") return "Adj";
+        if (t === "adv") return "Adv";
+        return p.trim();
+      })
+      .filter(Boolean)
+      .join("/");
+  }
+
+  function compactMorphemeGloss(meaning) {
+    if (!meaning) return "";
+    return meaning
+      .replace(/\s*\([^)]*\)/g, "")
+      .replace(/^past-participial adjective:\s*/i, "")
+      .replace(/^present-participial adjective or\s*/i, "present part. / ")
+      .replace(/'not'\s+as negative prefix/i, "not")
+      .replace(/;\s*or\s+/g, "; ")
+      .trim();
   }
 
   function highlightBlank(stem) {
@@ -140,9 +167,11 @@
     bindEvents();
     restoreFromHash();
 
-    // Pre-select a rich example word on desktop so the detail pane is immediately informative
+    // Pre-select a rich example word near the top of All Words on desktop
     if (!state.selectedWord && window.innerWidth > 980) {
-      const defaultWord = state.data.words["noncommittal"]
+      const defaultWord = state.data.words["accessible"]
+        ? "accessible"
+        : state.data.words["noncommittal"]
         ? "noncommittal"
         : Object.keys(state.data.words)[0];
       state.selectedWord = defaultWord;
@@ -222,9 +251,12 @@
     if (!state.data.words[word]) return;
     state.selectedWord = word;
     renderDetail();
-    // Refresh selected highlight on word pills without losing scroll
+    // Refresh selected highlight on word pills and All Words rows without losing scroll
     document.querySelectorAll(".word-pill").forEach((p) => {
       p.classList.toggle("selected", p.dataset.word === word);
+    });
+    document.querySelectorAll("tr[data-row-word]").forEach((tr) => {
+      tr.classList.toggle("row-highlight", tr.dataset.rowWord === word);
     });
     openMobileDrawer();
     syncHash();
@@ -307,8 +339,8 @@
 
     // School × year matrix toggle
     parts.push(
-      `<button class="filter-chip matrix-toggle ${state.matrixOpen || state.selectedExams.size ? "active" : ""}" data-action="toggle-matrix" aria-expanded="${state.matrixOpen}" aria-controls="exam-matrix">學校與年度 <b>${
-        state.selectedExams.size ? `${state.selectedExams.size} 份` : "全部"
+      `<button class="filter-chip matrix-toggle ${state.matrixOpen || hasSourceFilter() ? "active" : ""}" data-action="toggle-matrix" aria-expanded="${state.matrixOpen}" aria-controls="exam-matrix">學校與年度 <b>${
+        [state.selectedExams.size ? `${state.selectedExams.size} 份` : "", ...pickedLevels().map((n) => `L${n}`)].filter(Boolean).join("、") || "全部"
       }</b> ${state.matrixOpen ? "▴" : "▾"}</button>`
     );
 
@@ -331,15 +363,9 @@
     // Practice vs Study mode toggle
     if (state.data.meta.analyzed_count > 0) {
       parts.push(
-        `<button class="filter-chip ${state.showAllAnswers ? "active" : ""}" data-action="toggle-answers" title="切換考題卡片預設顯示或隱藏推導答案（非官方）">${
-          state.showAllAnswers ? "📖 解析模式（預設展開推導答案）" : "✏️ 刷題模式（點擊再看推導答案）"
+        `<button class="filter-chip ${state.showAllAnswers ? "active" : ""}" data-action="toggle-answers" title="切換考題卡片預設顯示或隱藏 LLM 答案（非官方）">${
+          state.showAllAnswers ? "📖 解析模式（預設展開 LLM 答案）" : "✏️ 刷題模式（點擊再看 LLM 答案）"
         }</button>`
-      );
-    }
-
-    if (state.activeTab === "words" && state.data.meta.analyzed_count > 0) {
-      parts.push(
-        `<button class="filter-chip ${state.answerOnly ? "active" : ""}" data-action="answer-only">★ 僅看推導答案字（非官方）</button>`
       );
     }
 
@@ -365,13 +391,6 @@
         state.showAllAnswers = !state.showAllAnswers;
         renderSubbar();
         renderDetail();
-      })
-    );
-    els.subbar.querySelectorAll("[data-action='answer-only']").forEach((b) =>
-      b.addEventListener("click", () => {
-        state.answerOnly = !state.answerOnly;
-        renderSubbar();
-        renderList();
       })
     );
     els.subbar.querySelector("[data-action='toggle-matrix']").addEventListener("click", () => {
@@ -410,8 +429,21 @@
     return true;
   }
 
-  function wordMatchesExam(wObj) {
-    return state.selectedExams.size === 0 || wObj.occurrences.some((o) => state.selectedExams.has(o.exam_id));
+  function pickedLevels() {
+    return [...state.selectedLevels].sort();
+  }
+
+  function hasSourceFilter() {
+    return state.selectedExams.size + state.selectedLevels.size > 0;
+  }
+
+  // A word is shown if it comes from any selected paper or any selected reference-list level
+  function wordMatchesSource(wObj) {
+    return (
+      !hasSourceFilter() ||
+      state.selectedLevels.has(wObj.ceec_level) ||
+      wObj.occurrences.some((o) => state.selectedExams.has(o.exam_id))
+    );
   }
 
   function morphemeMatchesQuery(m, q) {
@@ -436,7 +468,22 @@
   function toggleExams(ids) {
     const allOn = ids.every((id) => state.selectedExams.has(id));
     ids.forEach((id) => (allOn ? state.selectedExams.delete(id) : state.selectedExams.add(id)));
-    if (state.selectedExams.size === state.data.exams.length) state.selectedExams.clear();
+    clearIfAllSelected();
+  }
+
+  function toggleLevel(level) {
+    if (state.selectedLevels.delete(level)) return;
+    state.selectedLevels.add(level);
+    state.levelBuckets.L56 = true; // Otherwise the list would stay empty
+    clearIfAllSelected();
+  }
+
+  function clearIfAllSelected() {
+    const imported = state.data.meta.imported_levels || [];
+    if (state.selectedExams.size < state.data.exams.length) return;
+    if (state.selectedLevels.size < imported.length) return;
+    state.selectedExams.clear();
+    state.selectedLevels.clear();
   }
 
   function renderExamMatrix() {
@@ -450,14 +497,17 @@
       if (!rows.has(label)) rows.set(label, []);
       rows.get(label).push(ex);
     }
-    // Words per paper under the current level, search and answer-only conditions
+    // Words per paper under the current level and search conditions
     const searchKinds = state.activeTab === "words" ? ["prefix", "root", "suffix"] : [state.activeTab];
     const wordsByExam = {};
+    const wordsByLevel = {};
+    const shown = new Set(); // Words of the current selection, or all words when nothing is selected
     for (const wObj of Object.values(state.data.words)) {
       if (!wordMatchesLevel(wObj)) continue;
-      if (state.activeTab === "words" && state.answerOnly && !wObj.is_exam_answer) continue;
       if (state.query && !wordMatchesQuery(wObj, state.query) && !wordMatchesMorphemeMeta(wObj, state.query, searchKinds)) continue;
       for (const o of wObj.occurrences) (wordsByExam[o.exam_id] ||= new Set()).add(wObj.word);
+      if (wObj.ceec_level) wordsByLevel[wObj.ceec_level] = (wordsByLevel[wObj.ceec_level] || 0) + 1;
+      if (wordMatchesSource(wObj)) shown.add(wObj.word);
     }
     const countWords = (exams) => new Set(exams.flatMap((ex) => [...(wordsByExam[ex.id] || [])])).size;
     const isOn = (exams) => exams.length > 0 && exams.every((ex) => state.selectedExams.has(ex.id));
@@ -482,24 +532,32 @@
       })
       .join("");
 
+    const levelRows = (state.data.meta.imported_levels || [])
+      .map((level) => {
+        const on = state.selectedLevels.has(level);
+        const count = wordsByLevel[level] || 0;
+        return `<tr class="mx-level-row"><th scope="row"><button class="mx-school ${on ? "on" : ""}" data-level="${level}" aria-pressed="${on}" title="高中英文參考詞彙表第 ${level} 級，${count} 個單字"><span>L${level}</span><span class="mx-total">${count}</span></button></th><td colspan="${years.length}"><span class="mx-level-note">高中英文參考詞彙表第 ${level} 級</span></td></tr>`;
+      })
+      .join("");
+
     const picked = [...rows]
       .map(([label, exams]) => {
         const on = exams.filter((ex) => state.selectedExams.has(ex.id));
         if (!on.length) return "";
         return `${label} ${on.length === exams.length ? "全部年度" : on.map((ex) => ex.year_roc).sort((a, b) => b - a).join("、")}`;
       })
-      .filter(Boolean);
-    const scope = state.selectedExams.size ? state.data.exams.filter((ex) => state.selectedExams.has(ex.id)) : state.data.exams;
+      .filter(Boolean)
+      .concat(pickedLevels().map((level) => `L${level}`));
 
     els.examMatrix.innerHTML = `
       <div class="mx-card">
         <div class="mx-head">
-          <b>學校 × 年度</b>
-          <span class="mx-hint">點擊單格、校名或年度切換選取；數字為符合目前條件的單字數</span>
-          <button class="mx-all" data-action="all-exams" ${state.selectedExams.size ? "" : "disabled"}>顯示全部</button>
+          <b>學校 × 年度／詞彙表分級</b>
+          <span class="mx-hint">點擊單格、校名、年度或 L5／L6 切換選取；數字為符合目前條件的單字數</span>
+          <button class="mx-all" data-action="all-exams" ${hasSourceFilter() ? "" : "disabled"}>顯示全部</button>
         </div>
-        <div class="mx-scroll"><table class="mx-table"><thead><tr><th scope="col" aria-label="校系與考科"></th>${head}</tr></thead><tbody>${body}</tbody></table></div>
-        <div class="mx-foot">已選：${esc(picked.length ? picked.join("；") : "全部考卷")}（共 ${countWords(scope)} 個不重複單字）</div>
+        <div class="mx-scroll"><table class="mx-table"><thead><tr><th scope="col" aria-label="校系與考科"></th>${head}</tr></thead><tbody>${body}${levelRows}</tbody></table></div>
+        <div class="mx-foot">已選：${esc(picked.length ? picked.join("；") : "全部考卷與 L5–L6")}（共 ${shown.size} 個不重複單字）</div>
       </div>`;
 
     const refresh = (selector) => {
@@ -513,8 +571,15 @@
         refresh(`.${b.classList[0]}[data-exams="${CSS.escape(b.dataset.exams)}"]`);
       })
     );
+    els.examMatrix.querySelectorAll("[data-level]").forEach((b) =>
+      b.addEventListener("click", () => {
+        toggleLevel(Number(b.dataset.level));
+        refresh(`[data-level="${b.dataset.level}"]`);
+      })
+    );
     els.examMatrix.querySelector("[data-action='all-exams']").addEventListener("click", () => {
       state.selectedExams.clear();
+      state.selectedLevels.clear();
       refresh(".mx-year");
     });
   }
@@ -543,7 +608,7 @@
     const examCnt = wObj.occurrences.length;
     const badges = [];
     if (wObj.is_exam_answer) {
-      badges.push(`<span class="pill-badge pill-ans" title="曾為歷屆考題推導答案（非官方）">★</span>`);
+      badges.push(`<span class="pill-badge pill-ans" title="曾為歷屆考題 LLM 答案（非官方）">★</span>`);
     }
     if (examCnt > 1) {
       badges.push(`<span class="pill-badge">×${examCnt}</span>`);
@@ -559,9 +624,12 @@
       renderMorphemeTable(state.activeTab);
     }
 
-    // Bind word clicks
+    // Bind word clicks & morpheme chip jumps
     els.listContainer.querySelectorAll("[data-word]").forEach((btn) => {
       btn.addEventListener("click", () => selectWord(btn.dataset.word, true));
+    });
+    els.listContainer.querySelectorAll("[data-jump-kind]").forEach((btn) => {
+      btn.addEventListener("click", () => jumpToMorpheme(btn.dataset.jumpKind, btn.dataset.jumpKey));
     });
   }
 
@@ -574,7 +642,7 @@
       // Filter words inside this morpheme by exam year AND CEEC level toggles
       let matchedWords = m.words.filter((w) => {
         const wObj = state.data.words[w];
-        return wordMatchesExam(wObj) && wordMatchesLevel(wObj);
+        return wordMatchesSource(wObj) && wordMatchesLevel(wObj);
       });
       if (matchedWords.length === 0) continue;
 
@@ -632,13 +700,36 @@
     `;
   }
 
+  function renderWordMorphChip(kind, key) {
+    const m = state.morphemeLookup[kind][key];
+    const canonical = m?.canonical || key;
+    const posTag = kind === "suffix" ? formatSuffixPos(m?.pos_effect) : "";
+    const gloss = compactMorphemeGloss(m?.meaning || "");
+    const fullTip = [
+      canonical,
+      posTag ? `[${posTag}]` : "",
+      m?.meaning ? m.meaning : m?.origin || "",
+      "（點擊查看同構詞家族）",
+    ]
+      .filter(Boolean)
+      .join(" · ");
+
+    return `
+      <button class="morph-chip ${kind}" data-jump-kind="${kind}" data-jump-key="${esc(key)}" title="${esc(fullTip)}">
+        <span class="morph-chip-head">
+          <span>${esc(canonical)}</span>
+          ${posTag ? `<span class="morph-chip-pos">${esc(posTag)}</span>` : ""}
+        </span>
+        ${gloss ? `<span class="morph-chip-gloss">${esc(gloss)}</span>` : ""}
+      </button>`;
+  }
+
   function renderAllWordsTable() {
     const q = state.query;
     const allWords = Object.values(state.data.words)
       .filter((wObj) => {
-        if (!wordMatchesExam(wObj)) return false;
+        if (!wordMatchesSource(wObj)) return false;
         if (!wordMatchesLevel(wObj)) return false;
-        if (state.answerOnly && !wObj.is_exam_answer) return false;
         if (!wordMatchesQuery(wObj, q) && !wordMatchesMorphemeMeta(wObj, q)) return false;
         return true;
       })
@@ -651,24 +742,30 @@
 
     const rowsHtml = allWords.map((wObj) => {
       const morphTags = [
-        ...wObj.prefixes.map((k) => `<span class="mini-tag prefix">${esc(state.morphemeLookup.prefix[k]?.canonical || k)}</span>`),
-        ...wObj.roots.map((k) => `<span class="mini-tag root">${esc(state.morphemeLookup.root[k]?.canonical || k)}</span>`),
-        ...wObj.suffixes.map((k) => `<span class="mini-tag suffix">${esc(state.morphemeLookup.suffix[k]?.canonical || k)}</span>`),
-        ...wObj.compounds.map((c) => `<span class="mini-tag neutral">${esc(c)}</span>`),
+        ...wObj.prefixes.map((k) => renderWordMorphChip("prefix", k)),
+        ...wObj.roots.map((k) => renderWordMorphChip("root", k)),
+        ...wObj.suffixes.map((k) => renderWordMorphChip("suffix", k)),
+        ...wObj.compounds.map((c) => `<span class="morph-chip neutral"><span class="morph-chip-head">${esc(c)}</span></span>`),
       ];
       const topDef = wObj.senses[0]?.def || "";
       const lvlTag = wObj.ceec_level
         ? `<span class="meta-tag ceec" title="高中英文參考詞彙表第 ${wObj.ceec_level} 級">L${wObj.ceec_level}</span>`
         : "";
+      const ansTag = wObj.is_exam_answer
+        ? `<span class="pill-badge pill-ans" title="曾為歷屆考題 LLM 答案（非官方）">★</span>`
+        : "";
       const examTags = [...new Set(wObj.occurrences.map((o) => formatCompactExamTag(o.exam_id)))].join(" · ");
 
       return `
-        <tr class="${state.selectedWord === wObj.word ? "row-highlight" : ""}">
-          <td style="white-space:nowrap">
-            <button class="word-row-btn" data-word="${esc(wObj.word)}">${esc(wObj.word)}</button>
-            <div style="margin-top:3px">${lvlTag}<span class="morph-origin" style="display:inline;${lvlTag ? "margin-left:5px" : ""}">${esc(examTags)}</span></div>
+        <tr data-row-word="${esc(wObj.word)}" class="${state.selectedWord === wObj.word ? "row-highlight" : ""}">
+          <td class="col-word-cell">
+            <div class="word-row-head">
+              <button class="word-row-btn" data-word="${esc(wObj.word)}">${esc(wObj.word)}</button>
+              ${ansTag}
+            </div>
+            <div class="word-row-meta">${lvlTag}${examTags ? `<span class="morph-origin">${esc(examTags)}</span>` : ""}</div>
           </td>
-          <td>
+          <td class="col-morph-cell">
             <div class="mini-morphs">${morphTags.length ? morphTags.join("") : '<span class="mini-tag neutral">simplex</span>'}</div>
           </td>
           <td class="col-meaning">${esc(topDef.slice(0, 90))}${topDef.length > 90 ? "…" : ""}</td>
@@ -680,8 +777,8 @@
       <table class="morpheme-table words-table">
         <thead>
           <tr>
-            <th>單字 / 高中詞彙分級 (L1–L6)</th>
-            <th>構詞拆解</th>
+            <th class="col-word-cell">單字 / 高中分級</th>
+            <th class="col-morph-cell">構詞拆解與詞素字義</th>
             <th class="col-meaning">高頻核心定義</th>
           </tr>
         </thead>
@@ -740,8 +837,9 @@
     for (const k of wObj.suffixes) {
       const m = state.morphemeLookup.suffix[k];
       if (m) {
-        formulaParts.push(`<button class="morph-badge suffix clickable" data-jump-kind="suffix" data-jump-key="${esc(k)}" title="點擊查看所有 ${esc(m.canonical)} 字尾單字">${esc(m.canonical)}</button>`);
-        if (m.meaning) formulaNotes.push(`<b>${esc(m.canonical)}</b> (${esc(m.pos_effect)}): ${esc(m.meaning)}`);
+        const posLabel = formatSuffixPos(m.pos_effect);
+        formulaParts.push(`<button class="morph-badge suffix clickable" data-jump-kind="suffix" data-jump-key="${esc(k)}" title="點擊查看所有 ${esc(m.canonical)} 字尾單字">${esc(m.canonical)}${posLabel ? `<span class="morph-chip-pos" style="margin-left:5px">${esc(posLabel)}</span>` : ""}</button>`);
+        if (m.meaning) formulaNotes.push(`<b>${esc(m.canonical)}</b> (${esc(posLabel || m.pos_effect)}): ${esc(m.meaning)}`);
       }
     }
     if (wObj.compounds.length) {
@@ -789,7 +887,7 @@
                   <div class="exam-opt-top">
                     <span class="exam-opt-label">(${esc(o.label)})</span>
                     <span>${esc(o.text)}</span>
-                    ${isAns ? '<span class="ans-check">✓ 推導答案（非官方）</span>' : ""}
+                    ${isAns ? '<span class="ans-check">✓ LLM 答案</span>' : ""}
                   </div>
                   ${optNote ? `<span class="exam-opt-note">${esc(optNote)}</span>` : ""}
                 </div>
@@ -835,7 +933,7 @@
           analysisHtml = `
             <div class="analysis-box">
               <div class="analysis-badges">
-                <span class="ans-badge">推導答案（非官方） (${esc(qa.answer)}) ${esc(qa.answer_lemma || "")}</span>
+                <span class="ans-badge">LLM 答案 (${esc(qa.answer)}) ${esc(qa.answer_lemma || "")}</span>
                 ${qa.pos ? `<span class="gram-pill">${esc(qa.pos)}</span>` : ""}
                 ${trapLabel ? `<span class="trap-badge">${esc(trapLabel)}</span>` : ""}
                 ${qa.collocation ? `<span class="colloc-badge">${esc(qa.collocation)}</span>` : ""}
@@ -978,10 +1076,10 @@
 
       <div class="detail-section">
         <h3 class="section-heading">
-          <span>歷屆考題（點擊其他選項可交互比較）</span>
+          <span>歷屆考題${wObj.occurrences.length ? "（點擊其他選項可交互比較）" : ""}</span>
           <span class="section-count">${wObj.occurrences.length} 題</span>
         </h3>
-        ${examCardsHtml}
+        ${examCardsHtml || `<div class="formula-note">收錄的考卷還沒有考過這個字。</div>`}
       </div>
 
       <div class="detail-section">

@@ -1,6 +1,7 @@
 """List an exam's new words with their word parts, and check data/processed/root_review.csv.
 
   python3 root_review.py list --exam-id NCCU_A_115 [NCCU_B_115 ...]
+  python3 root_review.py list --level 5 6
   python3 root_review.py check
 
 `list` prints words that appear only in the given exams, so each word is reviewed once.
@@ -51,7 +52,8 @@ def cmd_list(args):
     flagged = {r["word"] for r in read_review()}
     shown = 0
     for word, w in sorted(words.items()):
-        if not {o["exam_id"] for o in w["occurrences"]} <= wanted:
+        exams = {o["exam_id"] for o in w["occurrences"]}
+        if not (exams <= wanted if exams else w["ceec_level"] in args.level):
             continue
         shown += 1
         print(f"{word}{'  [already in root_review.csv]' if word in flagged else ''}")
@@ -59,7 +61,7 @@ def cmd_list(args):
         for (other, part, key), source in found.items():
             if other == word:
                 print(f"  {part}: {key}  <- {source}")
-    print(f"{shown} words appear only in {', '.join(sorted(wanted))}")
+    print(f"{shown} words appear only in {', '.join(sorted(wanted) + [f'L{n}' for n in args.level])}")
 
 
 def cmd_check(_):
@@ -84,7 +86,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(required=True)
     p = sub.add_parser("list")
-    p.add_argument("--exam-id", nargs="+", required=True)
+    p.add_argument("--exam-id", nargs="+", default=[])
+    p.add_argument("--level", nargs="+", type=int, default=[], help="imported reference-list words that no exam uses")
     p.set_defaults(run=cmd_list)
     sub.add_parser("check").set_defaults(run=cmd_check)
     args = parser.parse_args()

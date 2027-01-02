@@ -32,13 +32,36 @@ Use this skill to run the standardized **solve → grounded sense selection → 
 
 Run every command from the project root. Replace `NCCU_A_115` with the exam id. Work on one exam at a time, up to about 70 questions per batch.
 
-### Step 0: Make Sure Track A Contains the Exam's Words
+### Step 0: Settle the Verb Questions, Then Build Track A
 
-`vocab_master.sqlite` is built from the questions in `exam_questions.sqlite`, so after importing a new exam rebuild it **before** `prepare`:
+Many questions test four verbs and inflect them only because the sentence needs it (*The crop was _____*: deluded / required / endangered / **contaminated**). The word list must then hold the plain verbs: *contaminate*, not *contaminated*. The import keeps the printed form, and the build keeps any form that the dictionary also lists as an adjective or noun, so this decision is yours.
 
-```bash
-python3 src/build_site_data.py
-```
+1. List the questions whose options are all verb forms:
+
+   ```bash
+   python3 ".agents/skills/exam-vocab-analyzer/scripts/exam_bridge.py" verbs \
+     --exam-db "data/processed/past_exams/exam_questions.sqlite" --exam-id NCCU_A_115
+   ```
+
+2. Read each stem and decide whether it is a verb question:
+   - **Yes**: the blank is the verb of its clause or part of it, whatever the form: past tense, perfect, progressive, passive (*was _____ in a snowstorm*), gerund after a preposition or verb (*by _____ to these precautions*), *the* + -ing + *of* (*the _____ of vectors*: breeding), *become / get* + participle (*becoming _____*: commercialized), or participle phrase (*_____ by a UN representative, the talks…*).
+   - **No**: the blank is a noun that is not an -ing form (*the _____ are high*: stakes), part of a fixed expression (*a stepping stone*), or an adjective with a meaning of its own (*a distinguished professor*). Questions that mix verb forms with real adjectives or nouns are not listed and stay as printed.
+   - Passive or adjective? If *by* + agent, an adverb of manner or "someone did this to it" fits the sentence, it is a verb question.
+3. Record the verb questions. **All four options** become base verbs, distractors included:
+
+   ```bash
+   python3 ".agents/skills/exam-vocab-analyzer/scripts/exam_bridge.py" verbs \
+     --exam-db "data/processed/past_exams/exam_questions.sqlite" --set NCCU_A_115_Q13
+   ```
+
+   This writes `data/processed/verb_questions.json`. Check the base forms it prints in step 1, and correct a wrong one there by hand (*lambasting* → `lambast` or `lambaste`). Delete a line to undo it. The exam text itself is never changed.
+4. Build. `vocab_master.sqlite` comes from the questions in `exam_questions.sqlite`, so do this after every import or change above, **before** `prepare`:
+
+   ```bash
+   python3 src/build_site_data.py
+   ```
+
+**Questions that already have an analysis**: recording one changes its words, so its old sense link no longer fits and the build warns. Run `prepare` with `--include-analyzed --question-id <ids>`, align them again (Step 2), update them in the exam's `_results.json`, and import. Then run `root_review.py check` (Step 5), because notes and corrections on the old form (*strengthened*) do not carry over to the verb (*strengthen*).
 
 ### Step 1: Prepare Grounded Question + Candidate Sense Batch
 
@@ -62,7 +85,9 @@ Follow the standardized prompt rules in [solve_and_align_prompt.md](./resources/
 
 Reference a complete worked example in [sample_question_analysis.json](./examples/sample_question_analysis.json). Set `model_name` to the model that actually solved the questions, and save to `data/processed/analyses/NCCU_A_115_results.json`.
 
-Check the file and fix every `ERROR`:
+If you notice while solving that a question tests verbs but its `lemma`s are still inflected, go back to Step 0 and record it instead of picking an adjective sense.
+
+Check the file and fix every `ERROR`. It also reports verb questions that were not recorded:
 
 ```bash
 python3 ".agents/skills/exam-vocab-analyzer/scripts/check_results.py" \
@@ -105,6 +130,8 @@ The prefixes, roots and suffixes are picked automatically and some are wrong. Re
 python3 ".agents/skills/exam-vocab-analyzer/scripts/root_review.py" list --exam-id NCCU_A_115
 ```
 
+Reference-list words that no exam uses (L5–L6) are listed with `--level 5 6` instead; their `exams` value is `CEEC_L5` or `CEEC_L6`.
+
 Add one row per doubtful link to `data/processed/root_review.csv`:
 
 - `part` and `current`: exactly as `list` prints them (`root`, `latin:capio`). For a missing part, leave `current` blank.
@@ -124,11 +151,17 @@ Then run `root_review.py check`. It reports rows that do not match the database.
 
 **When the user asks to correct reviewed rows**, never edit `vocab_master.sqlite` or `vocab_data.json` (the next build overwrites them):
 
-1. Add the word to [word_part_corrections.json](../../../src/word_part_corrections.json): under `root`, `prefix`, `suffix` or `compound`, map the wrong key to the right one, or to `null` to drop it. Use a key that already exists where there is one, so the word joins that family; define a new one under `parts`. `drop_pie` and `drop_lineage` remove the wrong branch from the lineage. Native words keep no root, like the rest of the database.
+Before correcting word by word, look for the cause in `etymology_index.sqlite`; `src/pipeline.py` already handles the first three, so a new case of them is worth fixing there, and then every other word whose parts change needs a look too:
+- **Mention taken as origin**: `etymologically_related_to` only means the entry mentions that word (often a cognate).
+- **Another word with the same spelling**: etymology-db merges them into one entry, in page order; only the first etymology is used (`first_etymology`).
+- **Word ending taken as a suffix**: *con-sent*, *com-pile* (`suffix_is_part_of_root`).
+- **Source data**: merged Latin homographs (*ligō* / *legō*), loan translations listed as `derived_from`, wrong MorphyNet splits, and missing entries. Correct these by hand:
+
+1. Add the word to [word_part_corrections.json](../../../src/word_part_corrections.json): under `root`, `prefix`, `suffix` or `compound`, map the wrong key to the right one, or to `null` to drop it. Use a key that already exists where there is one, so the word joins that family; define a new one under `parts`. `add_root`, `add_prefix` and `add_suffix` list parts that are missing altogether. `drop_pie` and `drop_lineage` remove the wrong branch from the lineage. Native words keep no root, like the rest of the database.
 2. Record everything that `etymology_index.sqlite` or MorphyNet does not state, such as a root you supplied, a meaning you wrote or a part you split off, in `data/processed/root_review_manual.csv`, so the user can check it in a dictionary. The build reads this file (`words`, `part`, `key`) to label those parts 人工補充 instead of 人工更正, so fill it in first.
 3. Run `python3 src/build_site_data.py`. A `WARNING` means a correction no longer matches what was picked automatically.
 4. Set `status` to `已修正`, run `root_review.py check`, and confirm that only the intended words changed.
 
 ## Report
 
-Give the derived answers, labelled as derived (推導答案，非官方). List every question that needs review with its reason: uncertain answer, or no matching sense. Give the number of word parts added to `root_review.csv`.
+Give the derived answers, labelled as derived (推導答案，非官方). List the questions recorded as verb questions, and any you were unsure about. List every question that needs review with its reason: uncertain answer, or no matching sense. Give the number of word parts added to `root_review.csv`.
