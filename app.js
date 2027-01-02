@@ -28,7 +28,7 @@
     context_logic: "語境邏輯",
   };
 
-  const DATA_VERSION = "20270102-6";
+  const DATA_VERSION = "20270102-7";
 
   const els = {
     metaScope: document.getElementById("meta-scope"),

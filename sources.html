@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>資料來源與欄位說明｜研究所英文構詞與歷屆考題庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20270102-7" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand brand-home" href="./index.html">
+        <div class="brand-badge">MORPH · GRAD</div>
+        <div>
+          <h1 class="brand-title">資料來源與欄位說明</h1>
+          <p class="brand-subtitle">研究所英文 · 字源構詞與歷屆考題庫</p>
+        </div>
+      </a>
+      <a class="back-btn" href="./index.html">← 返回單字與考題查詢</a>
+    </div>
+  </header>
+
+  <main class="sources-main">
+    <section class="sources-hero">
+      <h2 class="sources-title">所有詞典與字源內容皆取自公開離線資料庫</h2>
+      <p class="sources-lead">
+        本站的字源路徑、詞素拆解、英文定義、現代例句、文法標記、同反義詞與音標，均由本地端程式直接自開源語料庫與詞典資料庫萃取整合，<strong>不由語言模型編造定義、例句或字源</strong>。大語言模型（LLM）僅用於歷屆考題作答推導、選項簡析，以及將正確選項對齊到資料庫既有的詞義編號（<code>sense_id</code> / <code>synset_id</code>）。
+      </p>
+      <div class="stats-strip sources-stats" id="live-stats">
+        <span class="stat-pill">單字總數 <strong id="st-words">—</strong></span>
+        <span class="stat-pill">英文義項 <strong id="st-senses">—</strong></span>
+        <span class="stat-pill">現代例句 <strong id="st-examples">—</strong></span>
+        <span class="stat-pill">字根／字首／字尾 <strong id="st-morphs">—</strong></span>
+        <span class="stat-pill">歷屆考題 <strong id="st-questions">—</strong></span>
+      </div>
+    </section>
+
+    <section class="sources-section" aria-labelledby="sec-mapping">
+      <div class="sources-sec-head">
+        <h2 id="sec-mapping">各欄位資料來源總覽</h2>
+        <span class="sources-sec-note">依網站顯示區塊分類</span>
+      </div>
+
+      <div class="sources-table-card">
+        <div class="sources-table-scroll">
+          <table class="mapping-table">
+            <thead>
+              <tr>
+                <th>資料項目</th>
+                <th>主要來源</th>
+                <th>輔助／後備來源</th>
+                <th>整理方式與說明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>字源路徑 &amp; PIE 詞根</strong>
+                  <span class="field-en">Etymology Lineage · PIE Roots</span>
+                </td>
+                <td><span class="src-tag src-etym">droher/etymology-db</span></td>
+                <td>—</td>
+                <td>沿著 Wiktionary 語源關係圖（<code>inherited_from</code>、<code>borrowed_from</code>、<code>derived_from</code> 等）向上追蹤至拉丁文、古希臘文、古法文與原始印歐語（PIE）詞根。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>字首／字根／字尾拆解</strong>
+                  <span class="field-en">Prefixes · Roots · Suffixes</span>
+                </td>
+                <td><span class="src-tag src-etym">droher/etymology-db</span></td>
+                <td>
+                  <span class="src-tag src-morph">MorphyNet</span>
+                  <span class="src-tag src-curation">詞素歸併表與人工修訂</span>
+                </td>
+                <td>由語源圖與 MorphyNet 衍生構詞表彙整，再透過構詞詞表將同語源異體（如 <code>-ced- / -ceed- / -cess-</code>）歸入同一家族並補上核心字義與字尾詞性（<code>N</code>/<code>V</code>/<code>Adj</code>/<code>Adv</code>）；另針對同形字誤連維護人工修訂表。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>英文定義 &amp; 頻率排序</strong>
+                  <span class="field-en">Definitions · tagcount / sensenum</span>
+                </td>
+                <td><span class="src-tag src-oewn">Open English WordNet 2026</span></td>
+                <td>
+                  <span class="src-tag src-wikt">Simple English Wiktionary</span>
+                  <span class="src-tag src-wikt">English Wiktionary (Kaikki)</span>
+                </td>
+                <td>核心英文定義取自 OEWN 2026，並依語料出現頻率（<code>tagcount</code> 由高至低、<code>sensenum</code> 由小至大）排序；搭配 Simple English Wiktionary 補充白話解釋，兩者皆缺時才由標準英文 Wiktionary 補齊。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>現代例句</strong>
+                  <span class="field-en">Example Sentences</span>
+                </td>
+                <td><span class="src-tag src-wikt">Simple English Wiktionary</span></td>
+                <td>
+                  <span class="src-tag src-oewn">Open English WordNet 2026</span>
+                  <span class="src-tag src-wikt">English Wiktionary (Kaikki)</span>
+                </td>
+                <td>優先選用簡明的 Simple Wiktionary 現代句，其次依序取自 OEWN 與標準 Wiktionary。程式嚴格過濾古文引句、不適宜語句，並確認例句實際包含目標單字（或其屈折詞形），避免 OEWN 同義詞集借句不含該字。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>同義詞／反義詞／衍生字族</strong>
+                  <span class="field-en">Synonyms · Antonyms · Word Family</span>
+                </td>
+                <td><span class="src-tag src-oewn">Open English WordNet 2026</span></td>
+                <td>—</td>
+                <td>直接由 OEWN 2026 的同義詞集（<code>synsets</code>）與詞彙關聯表（<code>lexrelations</code> 中的 <code>antonym</code>、<code>derivation</code>）建立連結；若關聯字亦在站內單字庫中，即可直接點擊跳轉。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>文法分類 &amp; 動詞句型</strong>
+                  <span class="field-en">n[C]/n[U] · vt/vi · Adj Position · Verb Patterns</span>
+                </td>
+                <td>
+                  <span class="src-tag src-wikt">English Wiktionary (Kaikki)</span>
+                  <span class="src-tag src-oewn">Open English WordNet 2026</span>
+                </td>
+                <td>—</td>
+                <td>名詞可數性（<code>n[C]</code>/<code>n[U]</code>/<code>n[S]</code>/<code>n[P]</code>）取自 Kaikki Wiktionary 詞頭與義項標籤；動詞及物性（<code>vt</code>/<code>vi</code>/<code>v[link]</code>）與句型框架（<code>vframes</code>）、形容詞位置（<code>attributive</code>/<code>predicate</code>/<code>immediately postnominal</code>）則整合 OEWN 與 Kaikki。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>國際音標</strong>
+                  <span class="field-en">IPA Pronunciation</span>
+                </td>
+                <td><span class="src-tag src-oewn">Open English WordNet 2026</span></td>
+                <td>
+                  <span class="src-tag src-wikt">English Wiktionary (Kaikki)</span>
+                  <span class="src-tag src-wikt">Simple English Wiktionary</span>
+                </td>
+                <td>優先採用 OEWN 音標，未收錄者依序由標準英文與簡易英文 Wiktionary 補齊。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>高中參考詞彙分級</strong>
+                  <span class="field-en">CEEC L1–L6</span>
+                </td>
+                <td><span class="src-tag src-ceec">大考中心《高中英文參考詞彙表》</span></td>
+                <td>—</td>
+                <td>依 108 課綱（111 學年度起適用）六級分級標示 <code>L1</code>–<code>L6</code>，並額外完整納入 <code>L5</code> 與 <code>L6</code> 全部詞彙供獨立篩選與構詞對照。</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>歷屆考題 &amp; LLM 答案解析</strong>
+                  <span class="field-en">Past Exams · LLM Answers</span>
+                </td>
+                <td><span class="src-tag src-exam">各校公開歷屆試卷</span></td>
+                <td><span class="src-tag src-llm">LLM 語境推導與義項對齊</span></td>
+                <td>考題原句與選項轉錄自公開研究所試題；標示為「LLM 答案（非官方）」的答案、語境線索與選項說明由語言模型生成並對齊至既有資料庫義項，僅供複習參考，請以官方公告解答為準。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section" aria-labelledby="sec-dbs">
+      <div class="sources-sec-head">
+        <h2 id="sec-dbs">核心資料庫與授權資訊</h2>
+        <span class="sources-sec-note">所有引用開源專案與公開詞表</span>
+      </div>
+
+      <div class="source-cards">
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>Open English WordNet 2026</h3>
+            <span class="license-pill">CC BY 4.0</span>
+          </div>
+          <p class="source-card-role">定義與頻率排序 · 同義詞 · 反義詞 · 衍生字 · 動詞句型 · 形容詞位置 · 例句 · IPA</p>
+          <p class="source-card-desc">
+            社群持續維護的開放式英語詞網（使用版本 <code>oewn-base-2026-sqlite-3.1.0</code>），承襲 Princeton WordNet 結構並持續更新當代詞彙。本站以其中的 <code>tagcount</code> 與 <code>sensenum</code> 作為高頻詞義排序依據，並以 <code>synset_id</code> 串連跨校、跨年度的「同概念類似題」。
+          </p>
+          <div class="source-card-foot">
+            <a href="https://en-word.net/" target="_blank" rel="noopener noreferrer">en-word.net ↗</a>
+            <a href="https://github.com/globalwordnet/english-wordnet" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <span class="source-live-metric" id="metric-oewn"></span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>droher/etymology-db</h3>
+            <span class="license-pill">CC BY-SA 4.0</span>
+          </div>
+          <p class="source-card-role">語源關係圖 · 拉丁／希臘／古法文詞根 · 字首與字尾關聯 · PIE 詞根</p>
+          <p class="source-card-desc">
+            由英文 Wiktionary 結構化解析而成的跨語言詞源圖譜（收錄逾 422 萬筆語源關係）。本站於離線建置索引後進行多層圖遍歷，自動將同一古典語源衍生出的不同拼法單字歸納為構詞家族。
+          </p>
+          <div class="source-card-foot">
+            <a href="https://github.com/droher/etymology-db" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <span class="source-live-metric" id="metric-etym"></span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>Kaikki.org (Wiktionary Extracts)</h3>
+            <span class="license-pill">CC BY-SA 4.0</span>
+          </div>
+          <p class="source-card-role">Simple English 白話定義與例句 · 名詞可數性 n[C]/n[U] · 動詞及物性 · 現代例句 · IPA</p>
+          <p class="source-card-desc">
+            由 Tatu Ylonen 的 <code>wiktextract</code> 工具定期自維基詞典萃取的結構化 JSON 資料集。本站同時整合 <strong>Simple English Wiktionary</strong>（提供平易近人的白話解釋與短句）與 <strong>Standard English Wiktionary</strong>（補足名詞可數性、動詞及物性、形容詞語法位置與額外現代例句）。
+          </p>
+          <div class="source-card-foot">
+            <a href="https://kaikki.org/dictionary/English/" target="_blank" rel="noopener noreferrer">English ↗</a>
+            <a href="https://kaikki.org/dictionary/Simple%20English/" target="_blank" rel="noopener noreferrer">Simple English ↗</a>
+            <span class="source-live-metric" id="metric-kaikki"></span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>MorphyNet</h3>
+            <span class="license-pill">CC BY-SA 4.0</span>
+          </div>
+          <p class="source-card-role">英文衍生構詞切分 · 詞綴補齊</p>
+          <p class="source-card-desc">
+            多語言衍生構詞資料庫（Batsuren et al., SIGMORPHON 2021），本站採用其英文衍生資料表（<code>eng.derivational.v1.tsv</code>）輔助切分現代英語常見字首與字尾，與 <code>etymology-db</code> 互補。
+          </p>
+          <div class="source-card-foot">
+            <a href="https://github.com/kbatsuren/MorphyNet" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>高中英文參考詞彙表 (L1–L6)</h3>
+            <span class="license-pill">大考中心公開詞表</span>
+          </div>
+          <p class="source-card-role">L1–L6 詞彙分級標記 · L5–L6 完整單字庫收錄</p>
+          <p class="source-card-desc">
+            採用財團法人大學入學考試中心（CEEC）公告之《高中英文參考詞彙表》（108 課綱／111 學年度起適用），標註每個單字的級別方便篩選排除基礎詞彙，並將 L5 與 L6 全部詞彙納入構詞索引，強化進階單字的同字根聯想。
+          </p>
+          <div class="source-card-foot">
+            <a href="https://www.ceec.edu.tw/" target="_blank" rel="noopener noreferrer">大考中心網站 ↗</a>
+            <span class="source-live-metric" id="metric-ceec"></span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-card-top">
+            <h3>研究所歷屆英文試題 &amp; LLM 義項對齊</h3>
+            <span class="license-pill">非官方參考整理</span>
+          </div>
+          <p class="source-card-role">考題原句與四選項 · LLM 答案推導 · 歷屆考點與類似題串連</p>
+          <p class="source-card-desc">
+            試題取自各校公開之歷屆研究所招生考試英文試卷（字彙大題）。LLM 僅負責判讀題幹語境、整理干擾項差異，並從本地詞典既有義項中選定對應的 <code>sense_id</code>／<code>synset_id</code>；若遇原題無完全對應詞條或把握度不足，考題卡片會主動標記「⚠ 需複查」。
+          </p>
+          <div class="source-card-foot">
+            <span class="source-live-metric" id="metric-exams"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="principle-box" aria-label="資料品質與修訂說明">
+      <h3>資料篩選與持續修訂原則</h3>
+      <ul>
+        <li><strong>嚴格來源落地</strong>：單字的英文解釋、例句與字源皆直接取自離線詞典與語料庫，不以生成式 AI 憑空撰寫字典內容。</li>
+        <li><strong>例句品質過濾</strong>：所有例句皆經目標字詞形驗證與年代／內容過濾，排除早期古英語引文、殘缺引句或不含該單字的同義詞集例句。</li>
+        <li><strong>同形字與詞素複核</strong>：由於自動語源圖偶爾會將拼法相同的古典詞條混在一起（例如拉丁文 <code>legō</code>「選擇」與 <code>lēgō</code>「委派」、<code>cadō</code>「落下」與 <code>caedō</code>「切割」），本站持續以人工複核清單校正並記錄來源依據。</li>
+      </ul>
+    </section>
+
+    <div class="sources-bottom-nav">
+      <a class="back-btn" href="./index.html">← 返回單字與考題查詢</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner footer-row">
+      <span>Data sources: Open English WordNet 2026 (CC BY 4.0) · Wiktionary / Kaikki.org (CC BY-SA 4.0) · droher/etymology-db · MorphyNet · 高中英文參考詞彙表 (L1–L6) · 研究所歷屆英文試題</span>
+      <a class="footer-link" href="./index.html">返回主頁</a>
+    </div>
+  </footer>
+
+  <script>
+    (async function () {
+      try {
+        const resp = await fetch("./assets/vocab_data.json?v=20270102-7");
+        if (!resp.ok) return;
+        const data = await resp.json();
+        const words = Object.values(data.words || {});
+        let oewnSenses = 0, swSenses = 0, wiktSenses = 0;
+        let oewnEx = 0, swEx = 0, wiktEx = 0;
+        let lineageCnt = 0, ceecCnt = 0;
+        for (const w of words) {
+          if (w.lineage && w.lineage.length) lineageCnt++;
+          if (w.ceec_level != null) ceecCnt++;
+          for (const s of w.senses || []) {
+            if (s.src === "OEWN") oewnSenses++;
+            else if (s.src === "SimpleWikt") swSenses++;
+            else wiktSenses++;
+          }
+          for (const ex of w.examples || []) {
+            if (ex.source === "Open English WordNet") oewnEx++;
+            else if (ex.source === "Simple English Wiktionary") swEx++;
+            else wiktEx++;
+          }
+        }
+        const totalSenses = oewnSenses + swSenses + wiktSenses;
+        const totalEx = oewnEx + swEx + wiktEx;
+        const m = data.meta || {};
+        const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+        document.getElementById("st-words").textContent = fmt(m.word_count);
+        document.getElementById("st-senses").textContent = fmt(totalSenses);
+        document.getElementById("st-examples").textContent = fmt(totalEx);
+        document.getElementById("st-morphs").textContent = `${fmt(m.root_count)} / ${fmt(m.prefix_count)} / ${fmt(m.suffix_count)}`;
+        document.getElementById("st-questions").textContent = `${fmt(m.exam_count)} 份 · ${fmt(m.question_count)} 題`;
+
+        document.getElementById("metric-oewn").textContent = `目前貢獻 ${fmt(oewnSenses)} 筆定義、${fmt(oewnEx)} 句例句`;
+        document.getElementById("metric-etym").textContent = `涵蓋 ${fmt(lineageCnt)} 字語源路徑`;
+        document.getElementById("metric-kaikki").textContent = `目前貢獻 ${fmt(swSenses + wiktSenses)} 筆定義、${fmt(swEx + wiktEx)} 句例句`;
+        document.getElementById("metric-ceec").textContent = `標記 ${fmt(ceecCnt)} 字分級`;
+        document.getElementById("metric-exams").textContent = `${fmt(m.exam_count)} 份試卷 · ${fmt(m.question_count)} 題（${fmt(m.exam_word_count)} 個考題單字）`;
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
