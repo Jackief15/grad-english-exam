@@ -27,7 +27,7 @@
     <section class="sources-hero">
       <h2 class="sources-title">所有詞典與字源內容皆取自公開離線資料庫</h2>
       <p class="sources-lead">
-        本站的字源路徑、詞素拆解、英文定義、現代例句、文法標記、同反義詞與音標，均由本地端程式直接自開源語料庫與詞典資料庫萃取整合，<strong>不由語言模型編造定義、例句或字源</strong>。大語言模型（LLM）僅用於歷屆考題作答推導、選項簡析，以及將正確選項對齊到資料庫既有的詞義編號（<code>sense_id</code> / <code>synset_id</code>）。
+        本站的字源路徑、詞素拆解、英文定義、現代例句、文法標記、同反義詞與音標，均由本地端程式直接自開源語料庫與詞典資料庫萃取整合，<strong>不由語言模型編造定義、例句或字源</strong>。大語言模型（LLM）僅用於歷屆考題作答推導、選項簡析、將正確選項對齊到資料庫既有的詞義編號（<code>sense_id</code> / <code>synset_id</code>），以及依原始語源條目複核同形字與詞素誤連。
       </p>
       <div class="stats-strip sources-stats" id="live-stats">
         <span class="stat-pill">單字總數 <strong id="st-words">—</strong></span>
@@ -73,9 +73,9 @@
                 <td><span class="src-tag src-etym">droher/etymology-db</span></td>
                 <td>
                   <span class="src-tag src-morph">MorphyNet</span>
-                  <span class="src-tag src-curation">詞素歸併表與人工修訂</span>
+                  <span class="src-tag src-curation">詞素歸併表與 LLM 複核修訂</span>
                 </td>
-                <td>由語源圖與 MorphyNet 衍生構詞表彙整，再透過構詞詞表將同語源異體（如 <code>-ced- / -ceed- / -cess-</code>）歸入同一家族並補上核心字義與字尾詞性（<code>N</code>/<code>V</code>/<code>Adj</code>/<code>Adv</code>）；另針對同形字誤連維護人工修訂表。</td>
+                <td>由語源圖與 MorphyNet 衍生構詞表彙整，再透過構詞詞表將同語源異體（如 <code>-ced- / -ceed- / -cess-</code>）歸入同一家族並補上核心字義與字尾詞性（<code>N</code>/<code>V</code>/<code>Adj</code>/<code>Adv</code>）；另針對同形字誤連維護 LLM 複核修訂表。</td>
               </tr>
               <tr>
                 <td>
@@ -262,7 +262,7 @@
       <ul>
         <li><strong>嚴格來源落地</strong>：單字的英文解釋、例句與字源皆直接取自離線詞典與語料庫，不以生成式 AI 憑空撰寫字典內容。</li>
         <li><strong>例句品質過濾</strong>：所有例句皆經目標字詞形驗證與年代／內容過濾，排除早期古英語引文、殘缺引句或不含該單字的同義詞集例句。</li>
-        <li><strong>同形字與詞素複核</strong>：由於自動語源圖偶爾會將拼法相同的古典詞條混在一起（例如拉丁文 <code>legō</code>「選擇」與 <code>lēgō</code>「委派」、<code>cadō</code>「落下」與 <code>caedō</code>「切割」），本站持續以人工複核清單校正並記錄來源依據。</li>
+        <li><strong>同形字與詞素複核</strong>：由於自動語源圖偶爾會將拼法相同的古典詞條混在一起（例如拉丁文 <code>legō</code>「選擇」與 <code>lēgō</code>「委派」、<code>cadō</code>「落下」與 <code>caedō</code>「切割」），本站持續以 LLM 對照原始語源條目進行複核校正並記錄依據。</li>
       </ul>
     </section>
 
